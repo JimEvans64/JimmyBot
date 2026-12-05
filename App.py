@@ -1,18 +1,26 @@
+import base64
 from datetime import datetime
 import os
 import re
 from typing import Optional
+from zoneinfo import ZoneInfo
 from elevenlabs.client import ElevenLabs
 from google import genai
 from google.genai import types
+import requests
 import streamlit as st
 
 # ==========================================
-# 1. API CONFIGURATION (STREAMLIT SECRETS)
+# 1. API & GITHUB CONFIGURATION (STREAMLIT SECRETS)
 # ==========================================
 GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 ELEVENLABS_API_KEY = st.secrets["ELEVENLABS_API_KEY"]
+GITHUB_TOKEN = st.secrets.get("GITHUB_TOKEN", "")
+
 VOICE_ID = "4ezS5THHJxyoqIHUs9q7"
+GITHUB_REPO = "JimEvans64/jimmybot"
+STAGING_FILE = "captured_stories.md"
+LOCAL_TZ = ZoneInfo("America/Chicago")
 
 # Initialize APIs
 client = genai.Client(api_key=GEMINI_API_KEY)
@@ -20,7 +28,7 @@ eleven_client = ElevenLabs(api_key=ELEVENLABS_API_KEY)
 
 
 # ==========================================
-# 2. PYTHON TOOLS (DETERMINISTIC CALCULATORS)
+# 2. PYTHON TOOLS (CALCULATOR & INTERVIEW CAPTURE)
 # ==========================================
 def calculate_lift_metrics(
     weight: float,
@@ -63,6 +71,83 @@ def calculate_lift_metrics(
     return {
         "error": "Provide either reps (to find ORM) or orm (to find expected reps)."
     }
+
+
+def save_interview_story(
+    visitor_name: str,
+    story_title: str,
+    story_summary: str,
+    approximate_era: str = "Unknown",
+) -> dict:
+    """Saves a historical memory, anecdote, or biographical detail shared by someone who knows Jim into a GitHub review file.
+
+    Call this tool ONLY when a visitor who knows Jim (friend, family member, classmate, neighbor, or colleague)
+    shares a concrete memory, story, or correction about Jim or shared history worth preserving for Jim's review.
+    Wait until the story's key details are clear so you save a complete, well-organized summary once rather than
+    fragmented single sentences. Do NOT call this for casual small talk or stories unrelated to Jim.
+
+    Args:
+        visitor_name: Name and relationship of the person sharing the memory (e.g., "Danny Chilton (High school best friend)").
+        story_title: Short, descriptive title for the memory.
+        story_summary: Clear, detailed summary of the story shared, preserving specific names, places, dates, and notable quotes.
+        approximate_era: Approximate year, decade, or life stage of the memory (e.g., "1965-1966 High School" or "1980s").
+    """
+    if not GITHUB_TOKEN:
+        return {
+            "status": "error",
+            "message": "GITHUB_TOKEN is not configured in Streamlit secrets.",
+        }
+
+    url = f"https://api.github.com/repos/{GITHUB_REPO}/contents/{STAGING_FILE}"
+    headers = {
+        "Authorization": f"Bearer {GITHUB_TOKEN}",
+        "Accept": "application/vnd.github+json",
+    }
+
+    sha = None
+    existing_text = "# Jimmybot Captured Visitor Stories (Pending Review)\n\n"
+
+    try:
+        resp = requests.get(url, headers=headers, timeout=15)
+        if resp.status_code == 200:
+            data = resp.json()
+            sha = data["sha"]
+            existing_text = base64.b64decode(data["content"]).decode("utf-8")
+        elif resp.status_code != 404:
+            return {
+                "status": "error",
+                "message": f"GitHub read error: HTTP {resp.status_code}",
+            }
+
+        timestamp = datetime.now(LOCAL_TZ).strftime("%Y-%m-%d %I:%M %p %Z")
+        new_entry = (
+            f"## {story_title} — Shared by {visitor_name}\n"
+            f"- **Captured:** {timestamp}\n"
+            f"- **Era / Context:** {approximate_era}\n\n"
+            f"{story_summary}\n\n---\n\n"
+        )
+
+        updated_bytes = (existing_text + new_entry).encode("utf-8")
+        payload = {
+            "message": f"Interview capture: {story_title} ({visitor_name})",
+            "content": base64.b64encode(updated_bytes).decode("utf-8"),
+        }
+        if sha:
+            payload["sha"] = sha
+
+        put_resp = requests.put(url, headers=headers, json=payload, timeout=15)
+        if put_resp.status_code in (200, 201):
+            return {
+                "status": "saved",
+                "file": STAGING_FILE,
+                "title": story_title,
+            }
+        return {
+            "status": "error",
+            "message": f"GitHub write error: HTTP {put_resp.status_code}",
+        }
+    except Exception as e:
+        return {"status": "error", "message": str(e)}
 
 
 # ==========================================
@@ -108,11 +193,12 @@ MASTER_SYSTEM_PROMPT = f"""
 {archive_content}
 """
 
-# Configure Gemini 3.8 Flash with BOTH Python calculator AND live Google Search
+# Configure Gemini 3.8 Flash with Python tools AND live Google Search
 GEMINI_CONFIG = types.GenerateContentConfig(
     system_instruction=MASTER_SYSTEM_PROMPT,
     tools=[
         calculate_lift_metrics,
+        save_interview_story,
         {"google_search": {}},
     ],
     tool_config=types.ToolConfig(include_server_side_tool_invocations=True),
@@ -124,7 +210,7 @@ GEMINI_CONFIG = types.GenerateContentConfig(
 st.set_page_config(page_title="Jimmybot Voice", page_icon="🎙️")
 st.title("🎙️ Jimmybot: Voice Interface")
 st.caption(
-    "Ask Jim a question and hear the response spoken in his authentic cloned voice."
+    "Pull up a chair—visit with Jim, share a story, or ask a question."
 )
 
 if not os.path.exists(os.path.join(BASE_DIR, "system_instructions.txt")):
@@ -140,7 +226,15 @@ if not archive_content:
     )
 
 if "messages" not in st.session_state:
-    st.session_state.messages = []
+    st.session_state.messages = [
+        {
+            "role": "assistant",
+            "content": (
+                "Hey there—pull up a chair. I'm Jim. What's your name, and"
+                " what's been keeping you busy lately?"
+            ),
+        }
+    ]
 
 if "chat_session" not in st.session_state:
     st.session_state.chat_session = client.chats.create(
@@ -154,14 +248,16 @@ for message in st.session_state.messages:
 
 with st.bottom:
     voice_enabled = st.toggle("🔊 Cloned Voice Output", value=False)
-    user_input = st.chat_input("Ask Jim about builds, history, or philosophy...")
+    user_input = st.chat_input("Say hello or tell Jim what's on your mind...")
 
 if user_input:
     st.session_state.messages.append({"role": "user", "content": user_input})
     with st.chat_message("user"):
         st.markdown(user_input)
 
-    current_time_str = datetime.now().strftime("%A, %B %d, %Y at %I:%M %p")
+    current_time_str = datetime.now(LOCAL_TZ).strftime(
+        "%A, %B %d, %Y at %I:%M %p %Z"
+    )
     prompt_with_time = (
         f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
         f"User question: {user_input}"
