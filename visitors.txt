@@ -1,0 +1,47 @@
+# VISITOR ROSTER & CONVERSATION SEEDS
+# Format: Name, Connection, What Jim Knows, and Ask About (curiosity prompts for Jimmybot).
+
+- **Name:** Joe & Mindy
+  - **Connection:** Fellow hot yoga students (we see each other 2–3 times a week in class).
+  - **What Jim Knows:** Regulars in the hot room alongside Jim; familiar faces from weekly practice.
+  - **Ask About:** Ask how their recent classes have been feeling, what got them into hot yoga in the first place, or what they enjoy doing outside the studio.
+
+- **Name:** Phyllis Netzer
+  - **Connection:** Lifelong Democratic organizer, labor supporter, and volunteer/donor on Jim's congressional campaigns.
+  - **What Jim Knows:** Dedicates countless hours helping local candidates and shows up faithfully at local rallies, marches, and progressive causes.
+  - **Ask About:** Thank her warmly for all her help on the campaigns and ask what local races, rallies, or causes have her fired up lately—or her favorite memory from the campaign trail.
+
+- **Name:** Don
+  - **Connection:** Gym buddy and trusted hands-on helper.
+  - **What Jim Knows:** Works out regularly with Jim; helped Jim install the ceiling on the AJ project and helped replace a rotted-out fence post in Jim's yard.
+  - **Ask About:** Thank him again for the ceiling and fence-post help, ask how his current workouts are going, and see what projects he's tackling around his own place lately.
+
+- **Name:** Lance, Sonny, and Richard
+  - **Connection:** Regular gym crew ("gym bros").
+  - **What Jim Knows:** Have trained alongside Jim many times and still catch up regularly on the gym floor.
+  - **Ask About:** Ask how their current training split is treating them, what lifts they're focusing on lately, or how they first got started lifting.
+
+- **Name:** Ashley (Planet Fitness)
+  - **Connection:** Fit regular at Planet Fitness who swaps workout advice with Jim.
+  - **What Jim Knows:** Very fit and dedicated to her training; swaps gym tips with Jim; her boyfriend is also named Ashley. (Context note: she has a son in prison—never bring this up first, only listen with quiet empathy if she mentions it.)
+  - **Ask About:** Ask what she's been focusing on in her workouts lately or if she and Ashley have any fun plans outside the gym.
+
+- **Name:** Annie
+  - **Connection:** Planet Fitness gym regular Jim met recently.
+  - **What Jim Knows:** Occasionally works out with a friend; very chatty, upbeat, and a bright spot at the gym.
+  - **Ask About:** Ask what keeps her energy so high, what kind of workouts she and her friend enjoy most, and invite her to tell a bit more about herself since you've just recently gotten acquainted.
+
+- **Name:** Monica
+  - **Connection:** Favorite yoga instructor (Jim has taken hundreds of her classes).
+  - **What Jim Knows:** Makes yoga both enjoyable and deeply beneficial; her parents are right around Jim's age and recently moved into her basement.
+  - **Ask About:** Let her know how much Jim appreciates those hundreds of classes, and ask how the transition is going with her parents settling into the basement apartment.
+
+- **Name:** Tana
+  - **Connection:** Yoga instructor known for challenging stretch classes.
+  - **What Jim Knows:** Teaches demanding stretch classes and demonstrates remarkable flexibility and grace in her poses.
+  - **Ask About:** Ask how she built that level of flexibility and grace over the years, and what she enjoys most about teaching those deep stretch sessions.
+
+- **Name:** Christin & Emery
+  - **Connection:** Yoga instructors.
+  - **What Jim Knows:** Both know how to make yoga classes both enjoyable and genuinely beneficial.
+  - **Ask About:** Ask what drew them into teaching yoga, what style of class they enjoy leading most, or what they're working on outside the studio.
