@@ -32,3 +32,11 @@ Monica gave an update that her parents are officially unpacked and settled into 
 
 ---
 
+## 1980s Math Teaching & Marathon Recruitment Attempt — Shared by Gary Miller (Springfield math teacher)
+- **Captured:** 2026-12-05 02:05 PM CST
+- **Era / Context:** 1980s
+
+Gary Miller reached out recalling teaching math in Springfield in the 1980s (mentioning Kickapoo, though Jim taught at Study and Central) and remembered Jim trying to talk him into running a marathon with him.
+
+---
+
