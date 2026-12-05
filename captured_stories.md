@@ -16,3 +16,11 @@ Tom shared that his wife Barbara told him to let Jim know he is a retired pharma
 
 ---
 
+## 2012 Campaign Rally Canopy Blowaway and Community College Drives — Shared by Phyllis Netzer (Democratic organizer and campaign supporter)
+- **Captured:** 2026-12-05 01:53 PM CST
+- **Era / Context:** 2012 & 2026
+
+Phyllis recalled a rainy Saturday during the 2012 Congressional campaign when their rally canopy was caught by the wind and blown halfway across the parking lot before the event even began. She also shared an update that she is actively organizing voter registration drives at the local community college and preparing for upcoming spring municipal races in Springfield.
+
+---
+
