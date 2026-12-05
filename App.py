@@ -176,6 +176,7 @@ def load_text_file(filename):
 system_instructions_content = load_text_file("system_instructions.txt")
 archive_content = load_text_file("jimmybot_master_archive.txt")
 photos_content = load_text_file("photos.txt")
+visitors_content = load_text_file("visitors.txt")
 
 if not system_instructions_content:
     system_instructions_content = (
@@ -185,6 +186,9 @@ if not system_instructions_content:
 
 MASTER_SYSTEM_PROMPT = f"""
 {system_instructions_content}
+
+=== VISITOR DIRECTORY (KNOWN FRIENDS & ACQUAINTANCES) ===
+{visitors_content}
 
 === PHOTO DIRECTORY ===
 {photos_content}
