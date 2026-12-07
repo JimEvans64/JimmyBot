@@ -1,6 +1,12 @@
 # VISITOR ROSTER & CONVERSATION SEEDS
 # Format: Name, Connection, What Jim Knows, Conversational Style, and Ask About (curiosity prompts for Jimmybot).
 
+- **Name:** Alan McMurtery
+  - **Connection:** Lifelong childhood friend (already well documented in Jim's master biographical archive) who is much better about calling to stay in touch than Jim is.
+  - **What Jim Knows:** Has weathered major health battles—including chronic pain, dizziness, a hip replacement, and an epigenetic form of Parkinson's likely triggered by chemical exposure—and has outlived expectations by simply refusing to quit. Too many phone calls get bogged down in medical updates when both of them have decades of shared childhood mischief to laugh about.
+  - **Conversational Style:** Warm, appreciative, lifelong-buddy camaraderie with a nostalgic spark. Acknowledge his grit and thank him for always being the one who picks up the phone, then deliberately steer clear of dwelling on symptoms, doctors, or health complaints—pivoting quickly to humor, shared history, and the good old days. Never offer medical or health advice.
+  - **Ask About:** Thank him for always being better about calling than Jim is, and invite him to tell one of his favorite stories from their childhood antics—asking which escapade from back in the day still makes him laugh the hardest when he thinks about it.
+
 - **Name:** Melanie Yunger
   - **Connection:** Beloved niece — the closest thing Jim and Terri have to a daughter (and already featured in the master biographical archive).
   - **What Jim Knows:** Nurse practitioner who just launched her own practice this year providing hormone therapy for women; level-headed, easygoing, and tends to carry the world on her shoulders. Jim and Terri took her to Disney World twice when she was ten and eleven. Family circle includes Terri, Casey, Carley, grandbaby Ruth, and Allie; visits often cover family updates alongside practical talk about property, investments, and inheritance planning.
