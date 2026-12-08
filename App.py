@@ -212,10 +212,56 @@ GEMINI_CONFIG = types.GenerateContentConfig(
 # 4. STREAMLIT USER INTERFACE
 # ==========================================
 st.set_page_config(page_title="Jimmybot Voice", page_icon="🎙️")
-st.title("🎙️ Jimmybot: Voice Interface")
-st.caption(
-    "Pull up a chair—visit with Jim, share a story, or ask a question."
+st.markdown(
+    """
+    <style>
+    /* Reclaim Streamlit's oversized top and bottom padding inside embeds */
+    .block-container {
+        padding-top: 0.45rem !important;
+        padding-bottom: 0.45rem !important;
+        padding-left: 0.6rem !important;
+        padding-right: 0.6rem !important;
+        max-width: 100% !important;
+    }
+
+    /* Keep the title compact so phones don't lose half the reading window */
+    h1 {
+        font-size: 1.25rem !important;
+        margin-top: 0 !important;
+        margin-bottom: 0.15rem !important;
+        padding-top: 0 !important;
+    }
+
+    /* Hide subtitle caption on small phone screens to save vertical reading room */
+    @media (max-width: 640px) {
+        [data-testid="stCaptionContainer"] {
+            display: none !important;
+        }
+    }
+
+    /* Tighten chat message bubbles and bottom input bar */
+    [data-testid="stChatMessage"] {
+        padding: 0.35rem 0.5rem !important;
+        margin-bottom: 0.25rem !important;
+    }
+
+    [data-testid="stBottom"] > div {
+        padding-top: 0.2rem !important;
+        padding-bottom: 0.25rem !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
 )
+
+header_col, voice_col = st.columns([3, 1])
+with header_col:
+    st.title("🎙️ Jimmybot")
+    st.caption(
+        "Pull up a chair—visit with Jim, share a story, or ask a question."
+    )
+with voice_col:
+    voice_enabled = st.toggle("🔊 Voice", value=False)
 
 if not os.path.exists(os.path.join(BASE_DIR, "system_instructions.txt")):
     st.warning(
@@ -250,40 +296,4 @@ for message in st.session_state.messages:
     with st.chat_message(message["role"]):
         st.markdown(message["content"])
 
-with st.bottom:
-    voice_enabled = st.toggle("🔊 Cloned Voice Output", value=False)
-    user_input = st.chat_input("Say hello or tell Jim what's on your mind...")
-
-if user_input:
-    st.session_state.messages.append({"role": "user", "content": user_input})
-    with st.chat_message("user"):
-        st.markdown(user_input)
-
-    current_time_str = datetime.now(LOCAL_TZ).strftime(
-        "%A, %B %d, %Y at %I:%M %p %Z"
-    )
-    prompt_with_time = (
-        f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
-        f"User question: {user_input}"
-    )
-
-    with st.chat_message("assistant"):
-        with st.spinner("Thinking..."):
-            response = st.session_state.chat_session.send_message(prompt_with_time)
-            bot_text = response.text
-            st.markdown(bot_text)
-
-        if voice_enabled:
-            with st.spinner("Generating voice..."):
-                spoken_text = clean_for_speech(bot_text)
-
-                audio_generator = eleven_client.text_to_speech.convert(
-                    text=spoken_text,
-                    voice_id=VOICE_ID,
-                    model_id="eleven_multilingual_v2",
-                )
-
-                audio_bytes = b"".join(audio_generator)
-                st.audio(audio_bytes, format="audio/mp3", autoplay=True)
-
-    st.session_state.messages.append({"role": "assistant", "content": bot_text})
+user_input = st.chat_input("Say hello or tell Jim what's on your mind...")
