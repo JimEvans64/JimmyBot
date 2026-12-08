@@ -224,15 +224,35 @@ st.markdown(
         max-width: 100% !important;
     }
 
-    /* Keep the title compact so phones don't lose half the reading window */
-    h1 {
-        font-size: 1.25rem !important;
-        margin-top: 0 !important;
-        margin-bottom: 0.15rem !important;
-        padding-top: 0 !important;
+    /* Force the title and Voice toggle to stay on ONE horizontal line on phones */
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        gap: 0.25rem !important;
     }
 
-    /* Hide subtitle caption on small phone screens to save vertical reading room */
+    [data-testid="stHorizontalBlock"] > div:first-child {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+    }
+
+    [data-testid="stHorizontalBlock"] > div:last-child {
+        flex: 0 0 auto !important;
+        width: auto !important;
+        min-width: fit-content !important;
+    }
+
+    /* Keep the title compact so it never wraps onto two lines on narrow screens */
+    h1 {
+        font-size: 1.2rem !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+        white-space: nowrap !important;
+    }
+
+    /* Hide subtitle caption on phone screens to save vertical reading room */
     @media (max-width: 640px) {
         [data-testid="stCaptionContainer"] {
             display: none !important;
@@ -297,3 +317,37 @@ for message in st.session_state.messages:
         st.markdown(message["content"])
 
 user_input = st.chat_input("Say hello or tell Jim what's on your mind...")
+
+if user_input:
+    st.session_state.messages.append({"role": "user", "content": user_input})
+    with st.chat_message("user"):
+        st.markdown(user_input)
+
+    current_time_str = datetime.now(LOCAL_TZ).strftime(
+        "%A, %B %d, %Y at %I:%M %p %Z"
+    )
+    prompt_with_time = (
+        f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
+        f"User question: {user_input}"
+    )
+
+    with st.chat_message("assistant"):
+        with st.spinner("Thinking..."):
+            response = st.session_state.chat_session.send_message(prompt_with_time)
+            bot_text = response.text
+            st.markdown(bot_text)
+
+        if voice_enabled:
+            with st.spinner("Generating voice..."):
+                spoken_text = clean_for_speech(bot_text)
+
+                audio_generator = eleven_client.text_to_speech.convert(
+                    text=spoken_text,
+                    voice_id=VOICE_ID,
+                    model_id="eleven_multilingual_v2",
+                )
+
+                audio_bytes = b"".join(audio_generator)
+                st.audio(audio_bytes, format="audio/mp3", autoplay=True)
+
+    st.session_state.messages.append({"role": "assistant", "content": bot_text})
