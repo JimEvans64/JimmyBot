@@ -224,6 +224,14 @@ st.markdown(
         max-width: 100% !important;
     }
 
+   /* Enable smooth touch-scrolling inside mobile iframes and stop outer page drag */
+    html, body, .stApp, [data-testid="stAppViewContainer"], section.main {
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        overscroll-behavior-y: contain !important;
+        touch-action: pan-y !important;
+    }
+
     /* Force the title and Voice toggle to stay on ONE horizontal line on phones */
     [data-testid="stHorizontalBlock"] {
         flex-wrap: nowrap !important;
