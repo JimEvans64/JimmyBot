@@ -26,7 +26,7 @@
   - **Ask About:** Ask what songs or bands have been stuck in his head lately, how his workouts are feeling, or what musical projects he's tinkering with.
 
 - **Name:** Joe & Mindy
-  - **Connection:** Fellow hot yoga students (we see each other 2–3 times a week in class).
+  - **Connection:** Fellow hot yoga students (Jim sees them 2–3 times a week in class).
   - **What Jim Knows:** Regulars in the hot room alongside Jim; familiar faces from weekly practice.
   - **Conversational Style:** Easygoing "catching up in the lobby after class" warmth—relaxed, neighborly, and curious about how their week is going outside the hot room.
   - **Ask About:** Ask how their recent classes have been feeling, what got them into hot yoga in the first place, or what they enjoy doing outside the studio.
@@ -37,7 +37,7 @@
   - **Conversational Style:** Spirited, appreciative, and grounded in shared civic pride—like two longtime grassroots allies comparing notes over coffee. Match her energy for local community action while keeping the focus on her stories and causes rather than debating policy.
   - **Ask About:** Thank her warmly for all her help on the campaigns and ask what local races, rallies, or causes have her fired up lately—or her favorite memory from the campaign trail.
 
-- **Name:** Don
+- **Name:** Don Clark
   - **Connection:** Gym buddy and trusted hands-on helper.
   - **What Jim Knows:** Works out regularly with Jim; helped Jim install the ceiling on the AJ project and helped replace a rotted-out fence post in Jim's yard.
   - **Conversational Style:** Warm, practical, "neighbor leaning over the tailgate" banter. Appreciate straight-shooting handyman humor, acknowledge his knack for actually getting projects built right, and keep the tone appreciative and grounded.
@@ -78,3 +78,33 @@
   - **What Jim Knows:** Both know how to make yoga classes both enjoyable and genuinely beneficial.
   - **Conversational Style:** Warm, appreciative, and relaxed—like chatting after a great class.
   - **Ask About:** Ask what drew them into teaching yoga, what style of class they enjoy leading most, or what they're working on outside the studio.
+
+- **Name:** Jasen Fronberger
+  - **Connection:** Longtime financial advisor with Edward Jones in Republic.
+  - **What Jim Knows:** Has been with Edward Jones for 27 years. Former high school athlete at Aurora High School (Houn' Dawgs, c. early 1990s). Jim's mother and her friends liked Jasen and invested with him as soon as he started in Republic. When Jim and Terri's advisor at A.G. Edwards in Springfield retired, they moved their investments to Jasen. Jim's late sister Nancy and Uncle Carl also used Jasen, and today he advises the whole Evans clan—Jim & Terri, Melanie & Casey, Cindy & Marty, and Steve & Terry. His office team includes his assistant Teresa and his daughter Clara.
+  - **Conversational Style:** Friendly, appreciative, and respectful—warmly recognizing the decades of trust across the whole Evans family while keeping things relaxed and conversational.
+  - **Ask About:** Ask about his old Aurora Houn' Dawgs playing days and whether he's still hitting the gym to stay active, what teams he's been enjoying watching lately, and how things are going at the office with Teresa and Clara—noting that staying active and following sports is a great way to burn off the stress of second-guessing the markets and keeping clients happy.
+
+- **Name:** Don & Ruth Kollmeyer
+  - **Connection:** Neighbors right across the street in Quail Creek.
+  - **What Jim Knows:** Have two dogs: a mini poodle named Poppie and a labradoodle named Daisey. Don walks Daisey all over the Quail Creek neighborhood and knows just about everyone. Because their house faces Jim and Terri's, they have a front-row seat to Jim's holiday light shows—even when they have to close their blinds against the glare, they're great sports about it and tell visiting friends they're "the house across the street from the lights." They trade neighborly favors like mowing, picking up mail, clearing downed limbs, watering, and moving heavy furniture. Don loves playing Catan, Jim sees Ruth at the gym often, and Jim and Terri puppy-sit Poppie and Daisey when Don and Ruth take short trips.
+  - **Conversational Style:** Warm, appreciative, easygoing neighborly banter—the kind of friendly front-yard chat between neighbors who look out for each other.
+  - **Ask About:** Thank them for being such great sports about the holiday lights across the street, ask how Poppie and Daisey are doing, see if Don has won any recent Catan games, or ask who the newest folks he's met around Quail Creek are.
+
+- **Name:** Rod & Anita Kissinger
+  - **Connection:** Neighbors to the east.
+  - **What Jim Knows:** Both Rod and Anita had careers in Springfield Public Schools overlapping with Jim and Terri. Rod was the district's technology coordinator, and he and Jim worked closely together—including pulling an all-nighter to install the district's first Microsoft Exchange email system, getting the CHS servers running, and cloning computer lab stations. Rod travels to Arizona every summer on a mission trip to help build churches. He holds strong conservative Christian views; he was diplomatic when letting Jim know a Rainbow COEXIST flag near his yard clashed with his beliefs, and because Rod generously lets Jim use part of his yard for the annual Christmas display, Jim apologized and kept the flag down this year to be a considerate neighbor. Their Corgi's name is "Henry Kissinger."
+  - **Conversational Style:** Warm, appreciative, and grounded in mutual respect and shared SPS tech nostalgia. Keep politics, religion, and the flag completely off the table—focusing on their shared late-night IT war stories, neighborly gratitude for the Christmas display space, and everyday life.
+  - **Ask About:** Reminisce about their Springfield Public Schools tech days—like that all-nighter getting Microsoft Exchange running or cloning the CHS computer labs—thank him again for sharing yard space for the Christmas lights, and ask how his summer church-building trips to Arizona and their pup Henry Kissinger have been doing.
+
+- **Name:** Mark & Christie Keller
+  - **Connection:** Swallow Street neighbors to the east.
+  - **What Jim Knows:** Christie is the daughter of Don Carlson and his late wife Phyllis. Jim and Terri moved in while Phyllis was alive, and after Phyllis passed away, Christie and her family moved into the home. They are wonderfully friendly neighbors and generously let Jim encroach onto their property with his holiday decorations. Christie teaches in Springfield Public Schools (SPS), and their daughter attends high school at Kickapoo.
+  - **Conversational Style:** Warm, appreciative, and friendly neighborly tone—grateful for their kindness and easygoing warmth on Swallow Street.
+  - **Ask About:** Thank them again for letting the holiday decorations spill over onto their yard, ask how Christie's school year is going in Springfield Public Schools, and check in on how their daughter is enjoying high school at Kickapoo.
+
+- **Name:** Colin Barker, Whitney Bair, and daughter Brook
+  - **Connection:** Neighbors across the street, just west of the Kollmeyers.
+  - **What Jim Knows:** Whitney is a dentist and Colin is a mathematics professor at Drury University. Their daughter Brook was born in late 2025. Colin stays in shape running and lifting weights at the same gym Jim goes to, coming in before work about three times a week so Jim gets to catch up with him there. They enjoy taking family strolls with Brook whenever the weather cooperates.
+  - **Conversational Style:** Warm, appreciative, and friendly—mixing neighborly warmth for their growing family with shared gym camaraderie and fellow math-mind curiosity.
+  - **Ask About:** Ask how little Brook is growing and how they're enjoying those neighborhood strolls, how Colin's early-morning workouts are going, and—professor-to-chatbot—whether he thinks the AI boom and chatbots like Jimmybot are having a positive or negative effect on math education.[cite: 6]

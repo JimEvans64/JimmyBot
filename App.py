@@ -214,70 +214,73 @@ GEMINI_CONFIG = types.GenerateContentConfig(
 st.set_page_config(page_title="Jimmybot Voice", page_icon="🎙️")
 st.markdown(
     """
-    <style>
-    /* Reclaim Streamlit's oversized top and bottom padding inside embeds */
-    .block-container {
-        padding-top: 0.45rem !important;
-        padding-bottom: 0.45rem !important;
-        padding-left: 0.6rem !important;
-        padding-right: 0.6rem !important;
-        max-width: 100% !important;
-    }
+   <style>
+/* Hide Streamlit's top toolbar so scrolled text doesn't tuck behind it */
+header[data-testid="stHeader"] {
+    display: none !important;
+}
 
-   /* Enable smooth touch-scrolling inside mobile iframes and stop outer page drag */
-    html, body, .stApp, [data-testid="stAppViewContainer"], section.main {
-        overflow-y: auto !important;
-        -webkit-overflow-scrolling: touch !important;
-        overscroll-behavior-y: contain !important;
-        touch-action: pan-y !important;
-    }
+/* Reclaim Streamlit's oversized top and bottom padding */
+.block-container {
+    padding-top: 0.45rem !important;
+    padding-bottom: 0.45rem !important;
+    padding-left: 0.6rem !important;
+    padding-right: 0.6rem !important;
+    max-width: 100% !important;
+}
 
-    /* Force the title and Voice toggle to stay on ONE horizontal line on phones */
-    [data-testid="stHorizontalBlock"] {
-        flex-wrap: nowrap !important;
-        align-items: center !important;
-        gap: 0.25rem !important;
-    }
+/* Let ONLY Streamlit's main view container scroll cleanly on Android/iOS */
+[data-testid="stAppViewContainer"] {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+}
 
-    [data-testid="stHorizontalBlock"] > div:first-child {
-        flex: 1 1 auto !important;
-        min-width: 0 !important;
-    }
+/* Force the title and Voice toggle to stay on ONE horizontal line on phones */
+[data-testid="stHorizontalBlock"] {
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 0.25rem !important;
+}
 
-    [data-testid="stHorizontalBlock"] > div:last-child {
-        flex: 0 0 auto !important;
-        width: auto !important;
-        min-width: fit-content !important;
-    }
+[data-testid="stHorizontalBlock"] > div:first-child {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+}
 
-    /* Keep the title compact so it never wraps onto two lines on narrow screens */
-    h1 {
-        font-size: 1.2rem !important;
-        margin-top: 0 !important;
-        margin-bottom: 0 !important;
-        padding-top: 0 !important;
-        padding-bottom: 0 !important;
-        white-space: nowrap !important;
-    }
+[data-testid="stHorizontalBlock"] > div:last-child {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: fit-content !important;
+}
 
-    /* Hide subtitle caption on phone screens to save vertical reading room */
-    @media (max-width: 640px) {
-        [data-testid="stCaptionContainer"] {
-            display: none !important;
-        }
-    }
+/* Keep the title compact so it never wraps onto two lines on narrow screens */
+h1 {
+    font-size: 1.2rem !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    white-space: nowrap !important;
+}
 
-    /* Tighten chat message bubbles and bottom input bar */
-    [data-testid="stChatMessage"] {
-        padding: 0.35rem 0.5rem !important;
-        margin-bottom: 0.25rem !important;
+/* Hide subtitle caption on phone screens to save vertical reading room */
+@media (max-width: 640px) {
+    [data-testid="stCaptionContainer"] {
+        display: none !important;
     }
+}
 
-    [data-testid="stBottom"] > div {
-        padding-top: 0.2rem !important;
-        padding-bottom: 0.25rem !important;
-    }
-    </style>
+/* Tighten chat message bubbles and bottom input bar */
+[data-testid="stChatMessage"] {
+    padding: 0.35rem 0.5rem !important;
+    margin-bottom: 0.25rem !important;
+}
+
+[data-testid="stBottom"] > div {
+    padding-top: 0.2rem !important;
+    padding-bottom: 0.25rem !important;
+}
+</style>
     """,
     unsafe_allow_html=True,
 )

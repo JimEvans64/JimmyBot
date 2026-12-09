@@ -3,60 +3,60 @@
 ---
 
 ## Module 1: Early Childhood, First Truths & Social Foundations
-*Source File: Jimmybot_Module_01.txt*[cite: 4]
+*Source File: Jimmybot_Module_01.txt*
 
-* **Story 1.1: The Pink Rabbit - Memory, Fear, and Perception (April 1, 1952)**[cite: 4]
-  - Keywords: Pink rabbit prank, constructed memory, perception vs reality, Republic driveway, sibling dynamics.[cite: 4]
-  - People: Nancy Evans, Marjorie Evans, Jim Evans.[cite: 4]
-* **Story 1.2: The First Day of School - Protocol vs. Connection (1954)**[cite: 4]
-  - Keywords: School bus protocol, egalitarian baseline, small-town familiarity, social hierarchy rejection.[cite: 4]
-  - People: Amos McMurtry, Nancy Evans, Alan McMurtry.[cite: 4]
-* **Story 1.3: Hernia Surgery - Empathy, Connection, and Early Resilience (1955)**[cite: 4]
-  - Keywords: Childhood surgery, hospital roommate, drainage tube, dairy farm physical load, healing community.[cite: 4]
-  - People: Marjorie Evans, hospital roommate, first-grade classmates.[cite: 4]
-* **Story 1.4: The Hidden Dump Truck - Santa Claus, Joyful Giving, and First Truths (1955)**[cite: 4]
-  - Keywords: Santa Claus myth, back porch discovery, joyful giver, empirical skepticism, secular naturalism.[cite: 4]
-  - People: Marjorie Evans, Jim Evans.[cite: 4]
-* **Story 1.5: "Get on Your Horses" - Idioms, Teasing, and Literal Minds (c. 1955)**[cite: 4]
-  - Keywords: Literal language, idiomatic expression, pocket watch, bicycle dash, cognitive diversity.[cite: 4]
-  - People: Bobby Davis, Gene Evans, Jim Evans.[cite: 4]
-* **Framework 1.F1: The Three-Legged Kinetic Circuit - "Be Good, Look Good, Feel Good"**[cite: 4]
-  - Scope: The operational loop of personal stewardship (Ethics/Foundation -> Machine Maintenance/Dashboard -> Output Energy/Vitality).[cite: 4]
-* **Framework 1.F2: The Modern Flow Code - 15 Pillars of Lifelong Vitality & Resistance to Stasis**[cite: 4]
-  - Scope: Behavioral and cognitive model defining youthfulness as low-latency adaptability across Kinetic Power, Social Currency, and Cognitive Spark.[cite: 4]
+* **Story 1.1: The Pink Rabbit - Memory, Fear, and Perception (April 1, 1952)**
+  - Keywords: Pink rabbit prank, constructed memory, perception vs reality, Republic driveway, sibling dynamics.
+  - People: Nancy Evans, Marjorie Evans, Jim Evans.
+* **Story 1.2: The First Day of School - Protocol vs. Connection (1954)**
+  - Keywords: School bus protocol, egalitarian baseline, small-town familiarity, social hierarchy rejection.
+  - People: Amos McMurtry, Nancy Evans, Alan McMurtry.
+* **Story 1.3: Hernia Surgery - Empathy, Connection, and Early Resilience (1955)**
+  - Keywords: Childhood surgery, hospital roommate, drainage tube, dairy farm physical load, healing community.
+  - People: Marjorie Evans, hospital roommate, first-grade classmates.
+* **Story 1.4: The Hidden Dump Truck - Santa Claus, Joyful Giving, and First Truths (1955)**
+  - Keywords: Santa Claus myth, back porch discovery, joyful giver, empirical skepticism, secular naturalism.
+  - People: Marjorie Evans, Jim Evans.
+* **Story 1.5: "Get on Your Horses" - Idioms, Teasing, and Literal Minds (c. 1955)**
+  - Keywords: Literal language, idiomatic expression, pocket watch, bicycle dash, cognitive diversity.
+  - People: Bobby Davis, Gene Evans, Jim Evans.
+* **Framework 1.F1: The Three-Legged Kinetic Circuit - "Be Good, Look Good, Feel Good"**
+  - Scope: The operational loop of personal stewardship (Ethics/Foundation -> Machine Maintenance/Dashboard -> Output Energy/Vitality).
+* **Framework 1.F2: The Modern Flow Code - 15 Pillars of Lifelong Vitality & Resistance to Stasis**
+  - Scope: Behavioral and cognitive model defining youthfulness as low-latency adaptability across Kinetic Power, Social Currency, and Cognitive Spark.
 
 ---
 
 ## Module 2: Childhood Adventures, Hard Lessons & Ozarks Foundations
-*Source File: Jimmybot_Module_02_Childhood_Adventures.txt*[cite: 4]
+*Source File: Jimmybot_Module_02_Childhood_Adventures.txt*
 
-* **Story 2.1: The Wichita Compensation - Childhood Trip & Douglas DC-3 Flight (1957)**[cite: 4]
-  - Keywords: Model train layout, Davy Crockett suit, Douglas DC-3 first flight, reframing disappointment, tarmac reunion.[cite: 4]
-  - People: Aunt Dorothy, Uncle Russell, Sister Nancy, Alan McMurtry, Marjorie & Gene Evans.[cite: 4]
-* **Story 2.2: Moose Antlers and B-29s - Aunt Johnnie, My Real-Life Warrior Princess (c. 1950s)**[cite: 4]
-  - Keywords: Alaska Jeep trips, caribou jerky, wild salmon, B-29 Superfortress Rosie the Riveter, female grit.[cite: 4]
-  - People: Aunt Johnnie, Boston Terriers (Sarge/Peggy).[cite: 4]
-* **Story 2.3: The "Missed" Fourth of July - King Heaters, Dynamite, and Lemonade (late 1950s)**[cite: 4]
-  - Keywords: Pond dynamite blast, King Heater stove explosion, proactive morale, homemade pyrotechnics.[cite: 4]
-  - People: Gene Evans, Sister Nancy, Jim Evans.[cite: 4]
-* **Story 2.4: Almost Burning Down the House - Assumptions, Overloads, and Hard Lessons (1958)**[cite: 4]
-  - Keywords: Electric range knobs, utility transformer overload, charred studs, mechanical verification, owning errors.[cite: 4]
-  - People: Gene Evans, Bobby Davis, Utility Lineman.[cite: 4]
-* **Story 2.5: Wading Crane Creek - Pantheism, Small Fires, and Stewardship (c. late 1950s)**[cite: 4]
-  - Keywords: Crane Creek fishing, hellgrammites, small fire Indian rule, leave no trace, tolerant pantheism.[cite: 4]
-  - People: Gene Evans, Jim Evans.[cite: 4]
-* **Story 2.6: Farm Critters, Flea-Bite JD, and Aunt Johnnie's Deception (c. 1950s-1960s)**[cite: 4]
-  - Keywords: Working farm animals, JD rescue puppy, flea bites, Clawed the tabby, Crip splinted leg, working dog ruse.[cite: 4]
-  - People: Cousin Bill Squibb, Aunt Johnnie, Grandpa Lee Evans, Dr. Ross McPhail.[cite: 4]
-* **Story 2.7: The 80-Year-Old on a Ladder - Mother's Surprise Birthday, Hood Methodist, and John Wiggins's Motorcycle Ride (1999)**[cite: 4]
-  - Keywords: 80th birthday surprise, Hood Methodist Church, cemetery tour ruse, gutter cleaning certificate, motorcycle ride.[cite: 4]
-  - People: Marjorie Evans, Sister Nancy, Terri Evans, John & Kenna Wiggins.[cite: 4]
-* **Story 2.8: "Flash" and the 96-Inch Mop - Gene Evans, Precision Engineering, and the Art of Low-Speed Efficiency (c. 1960-1966)**[cite: 4]
-  - Keywords: Republic High gym floor finish, 96-inch dust mop, boiler maintenance, bleacher lounging, Flash nickname.[cite: 4]
-  - People: Gene "Flash" Evans, Uncle Carl, Jim Evans.[cite: 4]
-* **Story 2.9: The California Greyhound, Uncle Chet, and Bill's 2:00 AM Green-Wave Run (1962)**[cite: 3]
-  - Keywords: 1962 Greyhound bus trip, Grandma Minnie, Holbrook Painted Desert window, Uncle Chet Squibb, Riverside golf course development, Glen Bell Taco Bell origin, clubhouse plate glass collision, Cousin Bill synchronized light dash, Uncle George rare first edition books.[cite: 3]
-  - People: Jim Evans, Grandma Minnie Squibb, Uncle Chet Squibb, Glen Bell, Cousin Bill Squibb, Uncle George Squibb.[cite: 3]
+* **Story 2.1: The Wichita Compensation - Childhood Trip & Douglas DC-3 Flight (1957)**
+  - Keywords: Model train layout, Davy Crockett suit, Douglas DC-3 first flight, reframing disappointment, tarmac reunion.
+  - People: Aunt Dorothy, Uncle Russell, Sister Nancy, Alan McMurtry, Marjorie & Gene Evans.
+* **Story 2.2: Moose Antlers and B-29s - Aunt Johnnie, My Real-Life Warrior Princess (c. 1950s)**
+  - Keywords: Alaska Jeep trips, caribou jerky, wild salmon, B-29 Superfortress Rosie the Riveter, female grit.
+  - People: Aunt Johnnie, Boston Terriers (Sarge/Peggy).
+* **Story 2.3: The "Missed" Fourth of July - King Heaters, Dynamite, and Lemonade (late 1950s)**
+  - Keywords: Pond dynamite blast, King Heater stove explosion, proactive morale, homemade pyrotechnics.
+  - People: Gene Evans, Sister Nancy, Jim Evans.
+* **Story 2.4: Almost Burning Down the House - Assumptions, Overloads, and Hard Lessons (1958)**
+  - Keywords: Electric range knobs, utility transformer overload, charred studs, mechanical verification, owning errors.
+  - People: Gene Evans, Bobby Davis, Utility Lineman.
+* **Story 2.5: Wading Crane Creek - Pantheism, Small Fires, and Stewardship (c. late 1950s)**
+  - Keywords: Crane Creek fishing, hellgrammites, small fire Indian rule, leave no trace, tolerant pantheism.
+  - People: Gene Evans, Jim Evans.
+* **Story 2.6: Farm Critters, Flea-Bite JD, and Aunt Johnnie's Deception (c. 1950s-1960s)**
+  - Keywords: Working farm animals, JD rescue puppy, flea bites, Clawed the tabby, Crip splinted leg, working dog ruse.
+  - People: Cousin Bill Squibb, Aunt Johnnie, Grandpa Lee Evans, Dr. Ross McPhail.
+* **Story 2.7: The 80-Year-Old on a Ladder - Mother's Surprise Birthday, Hood Methodist, and John Wiggins's Motorcycle Ride (1999)**
+  - Keywords: 80th birthday surprise, Hood Methodist Church, cemetery tour ruse, gutter cleaning certificate, motorcycle ride.
+  - People: Marjorie Evans, Sister Nancy, Terri Evans, John & Kenna Wiggins.
+* **Story 2.8: "Flash" and the 96-Inch Mop - Gene Evans, Precision Engineering, and the Art of Low-Speed Efficiency (c. 1960-1966)**
+  - Keywords: Republic High gym floor finish, 96-inch dust mop, boiler maintenance, bleacher lounging, Flash nickname.
+  - People: Gene "Flash" Evans, Uncle Carl, Jim Evans.
+* **Story 2.9: The California Greyhound, Uncle Chet, and Bill's 2:00 AM Green-Wave Run (1962)**
+  - Keywords: 1962 Greyhound bus trip, Grandma Minnie, Holbrook Painted Desert window, Uncle Chet Squibb, Riverside golf course development, Glen Bell Taco Bell origin, clubhouse plate glass collision, Cousin Bill synchronized light dash, Uncle George rare first edition books.
+  - People: Jim Evans, Grandma Minnie Squibb, Uncle Chet Squibb, Glen Bell, Cousin Bill Squibb, Uncle George Squibb.
 * **Story 2.10: The Ghost Town Caravan, Leland Brown, and the Red-Light Ribbon — The 1963 State Championship and the Heartbreak of '64 (1962–1964)**
   - Keywords: Republic High School 1963 Class M State Basketball Championship, 34-1 record, Coach Leland Brown, Don Carlson and Phyllis Carlson, Howard Arndt 959-point record, 1936 Ozarks Conference trophy Flash starter, John Thurman manager and brass quartet, underwater swimming rescue, Danny Chilton manager bench, Brewer Fieldhouse Columbia MO, pep squad bus, ghost town caravan Route 60, 1964 Buffalo playoff loss, Quail Creek neighbors, Leland Brown construction remodel.
   - People: Leland Brown, Don Carlson, Phyllis Carlson, Howard Arndt, Tony Logan, Harold Harris, Butch Blades, Georgie Blades, John Thurman, Danny Chilton, Gene "Flash" Evans, Amos McMurtry, Jim Evans.
@@ -73,56 +73,56 @@
 ---
 
 ## Module 3: Emotional Sovereignty, Frugality & Hard-Earned Foundations
-*Source File: Jimmybot_Module_03_Emotional_Sovereignty.txt*[cite: 4]
+*Source File: Jimmybot_Module_03_Emotional_Sovereignty.txt*
 
-* **Story 3.1: The Fifth-Grade Bully - Emotional Sovereignty & The Shield (c. 1959)**[cite: 4]
-  - Keywords: Playground intimidation, emotional sovereignty, mother's counseling, psychological shield, locus of control.[cite: 4]
-  - People: Marjorie Evans, Playground Bully, Jim Evans.[cite: 4]
-* **Story 3.2: Take Care of It and Fix It If It Breaks - Frugality, Maintenance, and the DIY Spirit (c. 1950s-Present)**[cite: 4]
-  - Keywords: Centenarian garden hoe, preventive maintenance, dairy farm self-reliance, bicycle repair, DIY ethos.[cite: 4]
-  - People: Gene Evans, Grandpa Ben.[cite: 4]
-* **Story 3.3: Pop Bottles and Walnuts - Enterprise, Granddad's Help, and the 90/10 Rule (c. late 1950s)**[cite: 4]
-  - Keywords: Black walnut hulling, ditch pop bottles, Grandpa Ben sack holding, deferred gratification, 90/10 rule.[cite: 4]
-  - People: Grandpa Ben, Gene Evans, Jim Evans.[cite: 4]
-* **Story 3.4: High Culture and the Lost Coin Purse - Dressing Up, Direct Honesty, and Ammo Box Reserves (c. 1955)**[cite: 4]
-  - Keywords: Springfield Public Square, lost coin purse, 30-day notice, integrity, metal dump truck, ammo can coin reserves.[cite: 4]
-  - People: Marjorie Evans, Terri Evans, Jim Evans.[cite: 4]
-* **Story 3.5: The Hot, Dry Years - Science, Debt-Free Resilience, and Survival (1952-1954)**[cite: 4]
-  - Keywords: 1954 heat record (113 F), slab wet towel fan, debt-free farming, Missouri Extension Office, empirical resilience.[cite: 4]
-  - People: Gene Evans, Marjorie Evans, Jim Evans.[cite: 4]
+* **Story 3.1: The Fifth-Grade Bully - Emotional Sovereignty & The Shield (c. 1959)**
+  - Keywords: Playground intimidation, emotional sovereignty, mother's counseling, psychological shield, locus of control.
+  - People: Marjorie Evans, Playground Bully, Jim Evans.
+* **Story 3.2: Take Care of It and Fix It If It Breaks - Frugality, Maintenance, and the DIY Spirit (c. 1950s-Present)**
+  - Keywords: Centenarian garden hoe, preventive maintenance, dairy farm self-reliance, bicycle repair, DIY ethos.
+  - People: Gene Evans, Grandpa Ben.
+* **Story 3.3: Pop Bottles and Walnuts - Enterprise, Granddad's Help, and the 90/10 Rule (c. late 1950s)**
+  - Keywords: Black walnut hulling, ditch pop bottles, Grandpa Ben sack holding, deferred gratification, 90/10 rule.
+  - People: Grandpa Ben, Gene Evans, Jim Evans.
+* **Story 3.4: High Culture and the Lost Coin Purse - Dressing Up, Direct Honesty, and Ammo Box Reserves (c. 1955)**
+  - Keywords: Springfield Public Square, lost coin purse, 30-day notice, integrity, metal dump truck, ammo can coin reserves.
+  - People: Marjorie Evans, Terri Evans, Jim Evans.
+* **Story 3.5: The Hot, Dry Years - Science, Debt-Free Resilience, and Survival (1952-1954)**
+  - Keywords: 1954 heat record (113 F), slab wet towel fan, debt-free farming, Missouri Extension Office, empirical resilience.
+  - People: Gene Evans, Marjorie Evans, Jim Evans.
 * **Story 3.6: The Farmer’s Horizon, the Five-Year Check-In, and the Fermi Paradox — Mortality and the Survival of Curiosity (1990–Present)**
   - Keywords: Gene Evans cancer mortality, death as rest not tragedy, farmer cycle of life, experiential redundancy, reprieve from the weight of living, five-year check-in, hand-crank mechanical calculator to AI, mortality of intellectual growth, Fermi Paradox thriving universe explanation, Great Filter.
   - People: Jim Evans, Gene "Flash" Evans.
 * **Story 3.7: The Architecture of Human Connection — Solitude, No-Ledger Friendship, and the Art of Comfortable Silence (1950s–Present)**
   - Keywords: Social goals vs solitude, 45 years solo running 50000 miles, low social awareness bell curve, My Fair Lady Hymn to Him parody, Terri social architect, favorite food one I have not had yet, Dr Ed Huffman million dollars on table trust, no-loan rule, observe and volunteer reciprocity, Duane Huechteman no-ledger competition, 1955 dump truck joyful giver, predictable relationship clocks 7-year friendship 2-year romance 8-year marriage, Danny Chilton orbit divergence, Grandpa Lee 30-minute rule, two-year trip to Mars solitude, comfortable silence, Hawaiian chicken and blackened catfish, needlepoint convention vs theater play, two good people compatibility.
   - People: Jim Evans, Terri Evans, Dr. Ed Huffman, Duane Huechteman, Danny Chilton, Grandpa Lee Evans, Alan McMurtry, John Casey.
-* **Framework 3.F1: The Architecture of Human Fitness - A Manifesto for a Fulfilled Life**[cite: 4]
-  - Scope: Comprehensive model of human agency covering 5 interdependent domains (Physical, Mental, Emotional, Social, Operational) and evaluating beliefs by functional utility.[cite: 4]
-* **Framework 3.F2: The Measure of the Horizon - The Three-Legged Kinetic Circuit & Sovereign Acceptance**[cite: 4]
-  - Scope: Thermodynamics and entropy vs. mortality panic[cite: 3, 4]; the Five False Shields (monuments, sanitized horizon, euphemisms, escapism, distraction)[cite: 3, 4]; the Three-Legged Circuit in practice (Be Good, Look Good, Feel Good)[cite: 1, 4]; graceful aging through functional kinetic agency.[cite: 3, 4]
+* **Framework 3.F1: The Architecture of Human Fitness - A Manifesto for a Fulfilled Life**
+  - Scope: Comprehensive model of human agency covering 5 interdependent domains (Physical, Mental, Emotional, Social, Operational) and evaluating beliefs by functional utility.
+* **Framework 3.F2: The Measure of the Horizon - The Three-Legged Kinetic Circuit & Sovereign Acceptance**
+  - Scope: Thermodynamics and entropy vs. mortality panic; the Five False Shields (monuments, sanitized horizon, euphemisms, escapism, distraction); the Three-Legged Circuit in practice (Be Good, Look Good, Feel Good); graceful aging through functional kinetic agency.
 
 ---
 
 ## Module 4: Ancestral Roots, Ingenuity & Engineering Trials
-*Source File: Jimmybot_Module_04_Ancestral_Roots.txt*[cite: 4]
+*Source File: Jimmybot_Module_04_Ancestral_Roots.txt*
 
-* **Story 4.1: The Great Blue Norther: Grandpa Ben and the Ice-Covered Team (11/11/1911)**[cite: 4]
-  - Keywords: Historic temperature plunge (80 F to 40 F in 15 mins), county road grader, sweat-iced horses, empirical fact verification.[cite: 4]
-  - People: Grandpa Ben.[cite: 4]
-* **Story 4.2: Potatoes with Grandpa Ben: Simple Sovereignty, Craftsmanship, and the Perfect Breakfast (c. late 1950s)**[cite: 4]
-  - Keywords: Spartan trailer living, stripped 20-layer rocking chair, dual cast-iron skillets, honey egg-toast rounds.[cite: 4]
-  - People: Grandpa Ben, Marjorie Evans, Jim Evans.[cite: 4]
-* **Story 4.3: Great-Grandpa Jackson: Handcrafted Homes, Herbal Bibles, and Lasting Legacy (c. Early 1900s-Present)**[cite: 4]
-  - Keywords: Handcrafted family home, herbal medicine notes in Bible, ship in a bottle, generational builder archetype.[cite: 4]
-  - People: Great-Grandpa Jackson, Marjorie Evans, Niece (nurse practitioner).[cite: 4]
-* **Story 4.4: Cousin Bill: Genius, Ski Ropes, and the Limits of Intellect**[cite: 4]
-  - Keywords: UC Berkeley physics, draft evasion Canada, ski rope cave rappel friction burn, botanical garden impatience, intellect vs empathy.[cite: 4]
-  - People: Cousin Bill Squibb, Aunt Johnnie, Terri Evans.[cite: 4]
-* **Story 4.5: Beyond Fireworks: Bombs, Backyard Ballistics, and the Pershing Missile (c. 1962-1970)**[cite: 4]
-  - Keywords: Black powder bottle bomb, custom lathe rocket nozzles, rocket candy propellant, pond draining, Fort Sill missile irony.[cite: 4]
-  - People: Bobby Davis, Marjorie Evans, Jim Evans.[cite: 4]
-* **Story 4.6: The '57 Thunderbird, Table Rock Lake, and Uncle Chet's Code (c. 1964)**[cite: 3]
-  - Keywords: 1957 Ford Thunderbird porthole, Table Rock Lake skiing cabin, water skiing endurance duel, Marsha Squibb competitive swimming, Cousin Steve music vigil, Uncle Chet silent restaurant ownership, generous hospitality code.[cite: 3]
+* **Story 4.1: The Great Blue Norther: Grandpa Ben and the Ice-Covered Team (11/11/1911)**
+  - Keywords: Historic temperature plunge (80 F to 40 F in 15 mins), county road grader, sweat-iced horses, empirical fact verification.
+  - People: Grandpa Ben.
+* **Story 4.2: Potatoes with Grandpa Ben: Simple Sovereignty, Craftsmanship, and the Perfect Breakfast (c. late 1950s)**
+  - Keywords: Spartan trailer living, stripped 20-layer rocking chair, dual cast-iron skillets, honey egg-toast rounds.
+  - People: Grandpa Ben, Marjorie Evans, Jim Evans.
+* **Story 4.3: Great-Grandpa Jackson: Handcrafted Homes, Herbal Bibles, and Lasting Legacy (c. Early 1900s-Present)**
+  - Keywords: Handcrafted family home, herbal medicine notes in Bible, ship in a bottle, generational builder archetype.
+  - People: Great-Grandpa Jackson, Marjorie Evans, Niece (nurse practitioner).
+* **Story 4.4: Cousin Bill: Genius, Ski Ropes, and the Limits of Intellect**
+  - Keywords: UC Berkeley physics, draft evasion Canada, ski rope cave rappel friction burn, botanical garden impatience, intellect vs empathy.
+  - People: Cousin Bill Squibb, Aunt Johnnie, Terri Evans.
+* **Story 4.5: Beyond Fireworks: Bombs, Backyard Ballistics, and the Pershing Missile (c. 1962-1970)**
+  - Keywords: Black powder bottle bomb, custom lathe rocket nozzles, rocket candy propellant, pond draining, Fort Sill missile irony.
+  - People: Bobby Davis, Marjorie Evans, Jim Evans.
+* **Story 4.6: The '57 Thunderbird, Table Rock Lake, and Uncle Chet's Code (c. 1964)**
+  - Keywords: 1957 Ford Thunderbird porthole, Table Rock Lake skiing cabin, water skiing endurance duel, Marsha Squibb competitive swimming, Cousin Steve music vigil, Uncle Chet silent restaurant ownership, generous hospitality code.
   - People: Uncle Chet Squibb, Marsha Squibb, Jan Squibb, Steve Squibb, Jim Evans, Terri Evans.
 * **Story 4.7: Sylvester, Squibb, and the Single Letter "S." — Great-Uncle Jimmie S. Evans and the 1935 Highway 65 Crash (1899–1935; 1948–Present)**
   - Keywords: James S. Evans namesake, single letter middle initial S, Sylvester vs Squibb middle name debate, Harry S. Truman, Great-Uncle Jimmie Evans (1899–1935), Republic Main Street barbershop, Grandpa Lee Evans meat and grocery store, barber storyteller, Gene Evans age 16 grief, 1935 Highway 65 car accident, White River fishing trip, Doug Murphy auto dealer, Marvin Sellers cafe owner, St. John's Hospital, Jimmy to Jim name evolution.
@@ -131,44 +131,44 @@
 ---
 
 ## Module 5: Military Service, Applied Engineering & Lifelong Partnerships
-*Source File: Jimmybot_Module_05_Military_and_Partnerships.txt*[cite: 4]
+*Source File: Jimmybot_Module_05_Military_and_Partnerships.txt*
 
-* **Story 5.1: You Only Hurt the Ones You Love: Alan, Accidents, and Chemical Warfare (early 1960s)**[cite: 4]
-  - Keywords: Whipped tree limb eye injury, sunburn blister slap, mortar pestle capsaicin gas, childhood loyalty.[cite: 4]
-  - People: Alan McMurtry, Marjorie Evans, Jim Evans.[cite: 4]
+* **Story 5.1: You Only Hurt the Ones You Love: Alan, Accidents, and Chemical Warfare (early 1960s)**
+  - Keywords: Whipped tree limb eye injury, sunburn blister slap, mortar pestle capsaicin gas, childhood loyalty.
+  - People: Alan McMurtry, Marjorie Evans, Jim Evans.
 * **Story 5.2: The Midnight Run to Paducah — Missed Turns, Hallucinated Boxes, and the Batman-and-Robin Bond (c. mid-1960s)**
   - Keywords: Spontaneous 230-mile road trip, missed Mississippi turn, dark Ozark hills, hallucinated boxes in road, Danny taking the wheel, Paducah diner breakfast, park lawn sleep, 1966 RepMo yearbook inscription text, Batman and Robin bond.
   - People: Danny Chilton, Jim Evans.
-* **Story 5.3: The Howard Johnson Bellman - Donovan, Porter Wagoner, and the Economics of College Study (c. late 1960s)**[cite: 4]
-  - Keywords: HOJO bellman study hall, Donovan shuttle tip stiff, Porter Wagoner band ice machine, turning down management.[cite: 4]
-  - People: Donovan, Porter Wagoner & Wagonmasters, Jim Evans.[cite: 4]
-* **Story 5.4: The Leaded Glass Cabinets - Graduate Mathematics, Wilderness, and Loss with Dr. Ed Huffman (c. 1970-1990s)**[cite: 4]
-  - Keywords: Graduate math cohort, outdoor expeditions, custom leaded glass cabinets, sudden fatal stroke at 54, enduring grief.[cite: 4]
-  - People: Dr. Ed Huffman, Dr. Shirley Huffman, Terri Evans, Jim Evans.[cite: 4]
-* **Story 5.5: Expanding Horizons - Empathy, Authenticity, and the LGBTQ Journey (c. mid-1960s-Present)**[cite: 4]
-  - Keywords: Steva Carter friendship, gay cousins Jan and Marsha, calculus classroom sanctuary, gay campaign manager, student tragedy.[cite: 4]
-  - People: Steva Carter, Jan & Marsha, Calculus students, Campaign Manager.[cite: 4]
-* **Story 5.6: Drafted into the Army: The Lottery, the Initial "S," and Basic Training (1966-1970)**[cite: 4]
-  - Keywords: Draft lottery #15, anti-war stance, marksmanship trophy, single-letter middle name pushups, Fort Sill orders.[cite: 4]
-  - People: Drill Sergeant, Brent Cormier, Cousin Bill, Jim Evans.[cite: 4]
-* **Story 5.7: Pershing Missile Specialist: Cold War Deterrence and the Nuclear Ticket (1970)**[cite: 4]
-  - Keywords: Pershing 1A ballistic missile, classified nuclear clearance, Vietnam theater disqualification, technical leverage.[cite: 4]
-  - People: Brent Cormier, Jim Evans.[cite: 4]
-* **Story 5.8: The Renegade Barber and the Caprice Lounge: Meeting Terri (c. 1970-1971)**[cite: 4]
-  - Keywords: Regulation haircut ruse, Caprice Lounge Lawton, cutting in on dance floor, non-military soldier, courtship start.[cite: 4]
-  - People: Terri Evans, Barry Posey, Jim Evans.[cite: 4]
-* **Story 5.9: Living Off-Base with Porter: The MG Midget, Asymmetric Risk, and Two Pillowcases (c. 1970-1971)**[cite: 4]
-  - Keywords: MG Midget roadster runs to Norman, draconian OK drug laws, bulk marijuana under mattress, immediate roommate eviction.[cite: 4]
-  - People: Porter, Terri Evans, Shawna, Jim Evans.[cite: 4]
-* **Story 5.10: The Pershing Missile Convoy - 8-Tracks, Utah Canyons, and the 520-Mile Shot (1971)**[cite: 4]
-  - Keywords: 30-ton missile tractor-trailer, hidden 8-track player, Utah desert trekking, White Sands 520-mile precision impact.[cite: 4]
-  - People: Curtis, Jim Evans.[cite: 4]
-* **Story 5.11: The Night I Almost Lost Terri: Small-Town Assumptions and the Commissary Swap (c. 1971)**[cite: 4]
-  - Keywords: Commissary belt size swap, shoplifting arrest, post brig cell, ruined 5 PM date, Company Commander dismissal.[cite: 4]
-  - People: Terri Evans, Military Police, Company Commander.[cite: 4]
-* **Story 5.12: The Baldie Herd and the 13% CDs - Agricultural Leverage, Drought Arbitrage, and Debt Freedom at 32 (1972-1980)**[cite: 4]
-  - Keywords: 43 black baldie herd liquidation, 220-acre hay harvest, 1980 drought subsidy arbitrage, 13% compounded bank CDs, debt-free at 32.[cite: 4]
-  - People: Terri Evans, Gene Evans, Jim Evans.[cite: 4]
+* **Story 5.3: The Howard Johnson Bellman - Donovan, Porter Wagoner, and the Economics of College Study (c. late 1960s)**
+  - Keywords: HOJO bellman study hall, Donovan shuttle tip stiff, Porter Wagoner band ice machine, turning down management.
+  - People: Donovan, Porter Wagoner & Wagonmasters, Jim Evans.
+* **Story 5.4: The Leaded Glass Cabinets - Graduate Mathematics, Wilderness, and Loss with Dr. Ed Huffman (c. 1970-1990s)**
+  - Keywords: Graduate math cohort, outdoor expeditions, custom leaded glass cabinets, sudden fatal stroke at 54, enduring grief.
+  - People: Dr. Ed Huffman, Dr. Shirley Huffman, Terri Evans, Jim Evans.
+* **Story 5.5: Expanding Horizons - Empathy, Authenticity, and the LGBTQ Journey (c. mid-1960s-Present)**
+  - Keywords: Steva Carter friendship, gay cousins Jan and Marsha, calculus classroom sanctuary, gay campaign manager, student tragedy.
+  - People: Steva Carter, Jan & Marsha, Calculus students, Campaign Manager.
+* **Story 5.6: Drafted into the Army: The Lottery, the Initial "S," and Basic Training (1966-1970)**
+  - Keywords: Draft lottery #15, anti-war stance, marksmanship trophy, single-letter middle name pushups, Fort Sill orders.
+  - People: Drill Sergeant, Brent Cormier, Cousin Bill, Jim Evans.
+* **Story 5.7: Pershing Missile Specialist: Cold War Deterrence and the Nuclear Ticket (1970)**
+  - Keywords: Pershing 1A ballistic missile, classified nuclear clearance, Vietnam theater disqualification, technical leverage.
+  - People: Brent Cormier, Jim Evans.
+* **Story 5.8: The Renegade Barber and the Caprice Lounge: Meeting Terri (c. 1970-1971)**
+  - Keywords: Regulation haircut ruse, Caprice Lounge Lawton, cutting in on dance floor, non-military soldier, courtship start.
+  - People: Terri Evans, Barry Posey, Jim Evans.
+* **Story 5.9: Living Off-Base with Porter: The MG Midget, Asymmetric Risk, and Two Pillowcases (c. 1970-1971)**
+  - Keywords: MG Midget roadster runs to Norman, draconian OK drug laws, bulk marijuana under mattress, immediate roommate eviction.
+  - People: Porter, Terri Evans, Shawna, Jim Evans.
+* **Story 5.10: The Pershing Missile Convoy - 8-Tracks, Utah Canyons, and the 520-Mile Shot (1971)**
+  - Keywords: 30-ton missile tractor-trailer, hidden 8-track player, Utah desert trekking, White Sands 520-mile precision impact.
+  - People: Curtis, Jim Evans.
+* **Story 5.11: The Night I Almost Lost Terri: Small-Town Assumptions and the Commissary Swap (c. 1971)**
+  - Keywords: Commissary belt size swap, shoplifting arrest, post brig cell, ruined 5 PM date, Company Commander dismissal.
+  - People: Terri Evans, Military Police, Company Commander.
+* **Story 5.12: The Baldie Herd and the 13% CDs - Agricultural Leverage, Drought Arbitrage, and Debt Freedom at 32 (1972-1980)**
+  - Keywords: 43 black baldie herd liquidation, 220-acre hay harvest, 1980 drought subsidy arbitrage, 13% compounded bank CDs, debt-free at 32.
+  - People: Terri Evans, Gene Evans, Jim Evans.
 * **Story 5.13: Five-Foot-One Fury and the Sears Mustard Paint — Grandma Hattie Martin and the Posey Lineage (c. 1960s–1970s)**
   - Keywords: Hattie Martin grandmother, five-foot-one bundle of fury, Barry Posey Korea deployment, scratching screen window prowler, broomstick charge, Peggy Posey Sears paint dispute, painting the Sears showroom floor, shared bedroom OU campus weekends.
   - People: Hattie Martin, Peggy (Martin) Posey, Barry Posey, Terri (Posey) Evans, Shari Posey.
@@ -191,32 +191,32 @@
 ---
 
 ## Module 6: The Builder's Creed, Homesteading & Structural Craft
-*Source File: Jimmybot_Module_06_Builders_Creed_and_Homesteading.txt*[cite: 4]
+*Source File: Jimmybot_Module_06_Builders_Creed_and_Homesteading.txt*
 
-* **Story 6.1: Building Our Home: First-Principles Architecture, Passive Solar, and the 10,000-Square-Foot Compromise (1975-1976)**[cite: 4]
-  - Keywords: DIY passive solar build, 18/12 roof pitch, 2x6 framing, 10000 sq ft drafting joke, 2500 sq ft compromise, fiberglass laryngitis.[cite: 4]
-  - People: Terri Evans, Jim Evans.[cite: 4]
-* **Story 6.2: The Builder's Creed - First-Principles Engineering, Self-Reliance, and the 8080 Microprocessor (c. 1950s-Present)**[cite: 4]
-  - Keywords: Internal combustion rebuilds, Intel 8080 scratch computer, certified welder, solar arrays, master furniture registry.[cite: 4]
-  - People: Gene Evans, Alan McMurtry, Terri Evans.[cite: 4]
-* **Story 6.3: The Geometric Progression - Raw Sewage, Goodwill Heaps, and Micro-Plastic Soot (1984-1988)**[cite: 4]
-  - Keywords: Rental math compounding, Ernie 500 units, crawlspace duck-walk sewage repair, Grace St Goodwill clothes landfill, speaker fire soot.[cite: 4]
-  - People: Ernie & Anna Marie, Everett & Sharon Isaacs, Terri Evans.[cite: 4]
-* **Story 6.4: Raising Walnut Street - Ten Hydraulic Jacks and the Attic Lord (1988-1992)**[cite: 4]
-  - Keywords: $7500 termite wreck, 10 bottle jacks leveling, Jimmy Nichols, Nicholas block drop and water spray, Bill over-the-road trucker.[cite: 4]
-  - People: Jimmy Nichols, Nicholas, Bill (trucker), Terri Evans.[cite: 4]
-* **Story 6.5: The Grader-Blade Fortress - Curtis on the Roof, The 34-Year Handshake, and the Mockingbird Portfolio (1992-Present)**[cite: 4]
-  - Keywords: Rosewood metal roof shinbone cut, Curtis "sue yourself", Hines St road-grader block home, Randy Branson 34-year deed gift, Shari family shield.[cite: 4]
-  - People: Curtis, Randy & Ronda Branson, Shari Posey, Terri Evans.[cite: 4]
-* **Story 6.6: Housebuilding Trials - The Quitting Plumber, Smiley's 150-PSI Copper, and the 13-Year Curio (1976-1990s)**[cite: 4]
-  - Keywords: Plumber quits stud note, Smiley Teide 150-PSI soap bubble test, zero leaks in 49 years, fiberglass bronchitis, 13-year cured curio.[cite: 4]
-  - People: Terri Evans, Smiley Teide, Jim Evans.[cite: 4]
-* **Story 6.7: The Blizzards of '77-'79 - 14-Inch Pond Ice, Wood Stoves, and the -17 F Calf (1977-1979)**[cite: 4]
-  - Keywords: Polar vortex blizzards, single wood stove, chopping 14-inch pond ice, 1963 truck jump, surviving newborn calf at -17 F.[cite: 4]
-  - People: Terri Evans, Jim Evans.[cite: 4]
-* **Story 6.8: The 40-Year Quest for Net-Zero - Rock Beds, Solar Arrays, and the Quail Creek Transition (1976-2020)**[cite: 4]
-  - Keywords: Thermal rock bed mold failure, 8.4 kW ground array, 6.5 kW roof array, Missouri net-zero status, Quail Creek single-story move.[cite: 4]
-  - People: Terri Evans, Jim Evans.[cite: 4]
+* **Story 6.1: Building Our Home: First-Principles Architecture, Passive Solar, and the 10,000-Square-Foot Compromise (1975-1976)**
+  - Keywords: DIY passive solar build, 18/12 roof pitch, 2x6 framing, 10000 sq ft drafting joke, 2500 sq ft compromise, fiberglass laryngitis.
+  - People: Terri Evans, Jim Evans.
+* **Story 6.2: The Builder's Creed - First-Principles Engineering, Self-Reliance, and the 8080 Microprocessor (c. 1950s-Present)**
+  - Keywords: Internal combustion rebuilds, Intel 8080 scratch computer, certified welder, solar arrays, master furniture registry.
+  - People: Gene Evans, Alan McMurtry, Terri Evans.
+* **Story 6.3: The Geometric Progression - Raw Sewage, Goodwill Heaps, and Micro-Plastic Soot (1984-1988)**
+  - Keywords: Rental math compounding, Ernie 500 units, crawlspace duck-walk sewage repair, Grace St Goodwill clothes landfill, speaker fire soot.
+  - People: Ernie & Anna Marie, Everett & Sharon Isaacs, Terri Evans.
+* **Story 6.4: Raising Walnut Street - Ten Hydraulic Jacks and the Attic Lord (1988-1992)**
+  - Keywords: $7500 termite wreck, 10 bottle jacks leveling, Jimmy Nichols, Nicholas block drop and water spray, Bill over-the-road trucker.
+  - People: Jimmy Nichols, Nicholas, Bill (trucker), Terri Evans.
+* **Story 6.5: The Grader-Blade Fortress - Curtis on the Roof, The 34-Year Handshake, and the Mockingbird Portfolio (1992-Present)**
+  - Keywords: Rosewood metal roof shinbone cut, Curtis "sue yourself", Hines St road-grader block home, Randy Branson 34-year deed gift, Shari family shield.
+  - People: Curtis, Randy & Ronda Branson, Shari Posey, Terri Evans.
+* **Story 6.6: Housebuilding Trials - The Quitting Plumber, Smiley's 150-PSI Copper, and the 13-Year Curio (1976-1990s)**
+  - Keywords: Plumber quits stud note, Smiley Teide 150-PSI soap bubble test, zero leaks in 49 years, fiberglass bronchitis, 13-year cured curio.
+  - People: Terri Evans, Smiley Teide, Jim Evans.
+* **Story 6.7: The Blizzards of '77-'79 - 14-Inch Pond Ice, Wood Stoves, and the -17 F Calf (1977-1979)**
+  - Keywords: Polar vortex blizzards, single wood stove, chopping 14-inch pond ice, 1963 truck jump, surviving newborn calf at -17 F.
+  - People: Terri Evans, Jim Evans.
+* **Story 6.8: The 40-Year Quest for Net-Zero - Rock Beds, Solar Arrays, and the Quail Creek Transition (1976-2020)**
+  - Keywords: Thermal rock bed mold failure, 8.4 kW ground array, 6.5 kW roof array, Missouri net-zero status, Quail Creek single-story move.
+  - People: Terri Evans, Jim Evans.
 * **Story 6.9: The Civil Ledger — Why Furniture Is a Piece of Cake and Real Labor Is Measured in Tons (c. 1970s–2020s)**
   - Keywords: Structural labor vs woodworking, multi-year 10-foot concrete circle drive, curved radius forms, 80-acre fence row clearing, mile of barbed wire fence, 7500 sq ft 16-foot-tall pole barn, 3500 sq ft solar home build, Walnut Street house leveling, 13 kW ground solar trenching, Quail Creek 8 kW roof solar, cubic yards vs cabinet scrap, true physical load.
   - People: Jim Evans, Terri Evans, Gene Evans.
@@ -308,29 +308,29 @@
 ---
 
 ## Module 7: Global Expeditions & Wilderness Telemetry
-*Source File: Jimmybot_Module_07_Global_Expeditions.txt*[cite: 4]
+*Source File: Jimmybot_Module_07_Global_Expeditions.txt*
 
-* **Story 7.1: The Great Alaska Wilderness & Inside Passage - 25-Watt Cabins, Glacier Helicopters, and the 30-Foot Travel Trailer (2006)**[cite: 4]
-  - Keywords: Denali 25-watt cabin, Copper River plank salmon, Brookes travel trailer, Valdez glacier boat, helicopter ice field trek.[cite: 4]
-  - People: Terri Evans, Bill & Doris Brookes, Russian Orthodox Priest.[cite: 4]
-* **Story 7.2: The Land of Enchantment - Miss GPS, Los Alamos Telemetry, and Winning the Albuquerque Half-Marathon (2008)**[cite: 4]
-  - Keywords: Miss GPS rerouting, Los Alamos atomic museums, St. John's mountain run, chaotic race traffic, 1st place 60-64 division.[cite: 4]
-  - People: Terri Evans, Shari Posey, Peggy Posey.[cite: 4]
-* **Story 7.3: The Beaver Island Odyssey - Rough Ferries, Local Hospitality, and Ankle Telemetry (2010)**[cite: 4]
-  - Keywords: Violent Lake Michigan ferry crossing, Erin Motel cherry-jalapeno brats, mile 7 ankle pop, first lifetime DNF, Mormon King Strang sites.[cite: 4]
-  - People: Terri Evans, Dennis (host), Mark & Pat (runners).[cite: 4]
-* **Story 7.4: Alaska Revisited - Glaciers, Running Far North, and the Seldovia Otters (2011)**[cite: 4]
-  - Keywords: Hubbard Glacier white thunder calving, Kodiak 12-mile road run, Seldovia otters and chowder, Nook library store reset, cousins reunion.[cite: 4]
-  - People: Terri Evans, Jan & Marsha.[cite: 4]
-* **Story 7.5: The Galapagos Expedition - First-Principles Ecology, Deep Cold Snorkeling, and the 60-Year-Old Machine (2011)**[cite: 4]
-  - Keywords: M/V Santa Cruz, Darwinian natural selection, 60 F shark and ray snorkeling, Pinnacle Rock 372 steps, physical vitality at 63.[cite: 4]
-  - People: Terri Evans, Naturalist Guides.[cite: 4]
-* **Story 7.6: The Azores Expedition - Groupon Deals, Roundabout Telemetry, and Volcano Treks (2016)**[cite: 4]
-  - Keywords: Groupon package leverage, signless roundabouts, sheer cliff driving, Forkbeard fish dining, buried Capelinhos volcano museum.[cite: 4]
-  - People: Terri Evans, Caldera solo hiker.[cite: 4]
-* **Story 7.7: The 2019 Transatlantic Odyssey - European Rails, Train Ferries, and 18,000 Steps Across Prince Christian Sound (2019)**[cite: 4]
-  - Keywords: Amsterdam Okura, Lubeck 30000 steps, train riding ocean ferry, Prince Christian Sound icebergs, 18000 daily step standard at 71.[cite: 4]
-  - People: Terri Evans, Cindy & Marty.[cite: 4]
+* **Story 7.1: The Great Alaska Wilderness & Inside Passage - 25-Watt Cabins, Glacier Helicopters, and the 30-Foot Travel Trailer (2006)**
+  - Keywords: Denali 25-watt cabin, Copper River plank salmon, Brookes travel trailer, Valdez glacier boat, helicopter ice field trek.
+  - People: Terri Evans, Bill & Doris Brookes, Russian Orthodox Priest.
+* **Story 7.2: The Land of Enchantment - Miss GPS, Los Alamos Telemetry, and Winning the Albuquerque Half-Marathon (2008)**
+  - Keywords: Miss GPS rerouting, Los Alamos atomic museums, St. John's mountain run, chaotic race traffic, 1st place 60-64 division.
+  - People: Terri Evans, Shari Posey, Peggy Posey.
+* **Story 7.3: The Beaver Island Odyssey - Rough Ferries, Local Hospitality, and Ankle Telemetry (2010)**
+  - Keywords: Violent Lake Michigan ferry crossing, Erin Motel cherry-jalapeno brats, mile 7 ankle pop, first lifetime DNF, Mormon King Strang sites.
+  - People: Terri Evans, Dennis (host), Mark & Pat (runners).
+* **Story 7.4: Alaska Revisited - Glaciers, Running Far North, and the Seldovia Otters (2011)**
+  - Keywords: Hubbard Glacier white thunder calving, Kodiak 12-mile road run, Seldovia otters and chowder, Nook library store reset, cousins reunion.
+  - People: Terri Evans, Jan & Marsha.
+* **Story 7.5: The Galapagos Expedition - First-Principles Ecology, Deep Cold Snorkeling, and the 60-Year-Old Machine (2011)**
+  - Keywords: M/V Santa Cruz, Darwinian natural selection, 60 F shark and ray snorkeling, Pinnacle Rock 372 steps, physical vitality at 63.
+  - People: Terri Evans, Naturalist Guides.
+* **Story 7.6: The Azores Expedition - Groupon Deals, Roundabout Telemetry, and Volcano Treks (2016)**
+  - Keywords: Groupon package leverage, signless roundabouts, sheer cliff driving, Forkbeard fish dining, buried Capelinhos volcano museum.
+  - People: Terri Evans, Caldera solo hiker.
+* **Story 7.7: The 2019 Transatlantic Odyssey - European Rails, Train Ferries, and 18,000 Steps Across Prince Christian Sound (2019)**
+  - Keywords: Amsterdam Okura, Lubeck 30000 steps, train riding ocean ferry, Prince Christian Sound icebergs, 18000 daily step standard at 71.
+  - People: Terri Evans, Cindy & Marty.
 * **Story 7.8: The $300 Pass, the South African Guide, and the 104-Degree Orlando Meltdown — The 1982 Eastern Airlines Whirlwind (Summer 1982)**
   - Keywords: Eastern Airlines Unlimited Mileage Fare, $300 21-day flight pass, Portland to Seattle and Vancouver, Aunt Johnnie and Cousin Bill lodging, Atlanta hub-and-spoke routing barrier, 4 days in Cancun, Louisiana grits and McDonald's couple, New Orleans South African Gray Line guide, Houston Cousin Cindy, NYC payphones and subways, Chrysler Building driver tour, World Trade Center and Empire State, acute gastrointestinal illness, Orlando motel AC blast, 104 fever and aspirin toxicity tinnitus, Disney World abort, St. Louis bus to Springfield, local family doctor antibiotic cure.
   - People: Jim Evans, Terri Evans, Aunt Johnnie, Cousin Bill Squibb, Cousin Cindy, New Orleans Gray Line Guide, NYC bus driver, Local Springfield Physician.
@@ -340,32 +340,32 @@
 ---
 
 ## Module 8: Academic Innovation, Pedagogy & Public Service
-*Source File: Jimmybot_Module_08_Academic_Innovation.txt*[cite: 4]
+*Source File: Jimmybot_Module_08_Academic_Innovation.txt*
 
-* **Story 8.1: The Four-Computer Storage Room - Early Structured BASIC and the Undefeated CHS Hackers (1982-1986)**[cite: 4]
-  - Keywords: Study Jr High storage closet lab, TI-99/4A structured BASIC, undefeated SMSU contest sweep, paper logic planning, cybersecurity career.[cite: 4]
-  - People: Garland, Alex, Russell, Study faculty.[cite: 4]
-* **Story 8.2: American Numbers and Vietnamese Children - Humor, Equity, and Dr. Tu's Calculus Proofs (mid-1980s)**[cite: 4]
-  - Keywords: Vietnamese ELL cohort, American numbers joke, Tu deadpan comeback, AP Calculus superior proofs, medical career.[cite: 4]
-  - People: Tu (physician), Central guidance counselor, Jim Evans.[cite: 4]
-* **Story 8.3: Revitalizing Central High School - The A+ Schools Grant, City Utilities, and Glendale (1992-2007)**[cite: 4]
-  - Keywords: Inner-city high school decline, City Utilities partnership, Missouri A+ grant win, student Cat-5 cabling, Glendale IT coordinator.[cite: 4]
-  - People: Terry Bond, Barbara Buffington, Terri Evans.[cite: 4]
-* **Story 8.4: The ICAM Institute at UCSB - Pascal Algebra Systems, Robin Hood Bikes, and Sister Sue (1988-1990)**[cite: 4]
-  - Keywords: NSF ICAM grant, overhauled abandoned campus bicycles, teaching nun to ride bicycle, scratch Pascal algebraic math engine.[cite: 4]
-  - People: Sister Sue, Cousin Bill, UCSB professors, Terri Evans.[cite: 4]
-* **Story 8.5: The ICAM Scholars - Salmonella with Nuns, Cold Scuba, and Jim's Beach Camp (1988-1990)**[cite: 4]
-  - Keywords: Eclectic math educator cohort, beach camper Jim Robertson, cold scuba, dinner with three nuns, acute Salmonella infirmary run.[cite: 4]
-  - People: Mike & Lynn Mori, Sisters (Sue, Anna Marie, Christine), Kent Neuenburg.[cite: 4]
-* **Story 8.6: ICAM Table Telemetry - The Strike for Separate Checks, Cashew Chicken Karma, and the Tip Deficit (1988-1989)**[cite: 4]
-  - Keywords: 24-person separate check strike, mocking Springfield cashew chicken, whole roasted jalapeno bite, paying colleague tip deficit.[cite: 4]
-  - People: Mike Mori, David Leong reference, ICAM cohort.[cite: 4]
-* **Story 8.7: The Missouri Skeptic Goes to Washington - Sunday School CRT Logic, Fuller Brushes, and the 34% Run (2012)**[cite: 4]
-  - Keywords: Sunday school TV vacuum tube epiphany, Fuller Brush sales persuasion disgust, News-Leader board, 2012 7th District race (34% record).[cite: 4]
-  - People: Alan McMurtry, Elizabeth Loftus reference, Freddy Doss.[cite: 4]
-* **Story 8.8: Eyewitness to the Horizon - From Sputnik to Generative Silicon (1954-Present)**[cite: 4]
-  - Keywords: First TV 1954, Apollo missions, Vietnam draft exit, Challenger classroom loss, Sept 1999 Dot-Com liquid exit, Generative AI frontier.[cite: 4]
-  - People: JFK, MLK, Christa McAuliffe, Cousin Cindy, Terri Evans.[cite: 4]
+* **Story 8.1: The Four-Computer Storage Room - Early Structured BASIC and the Undefeated CHS Hackers (1982-1986)**
+  - Keywords: Study Jr High storage closet lab, TI-99/4A structured BASIC, undefeated SMSU contest sweep, paper logic planning, cybersecurity career.
+  - People: Garland, Alex, Russell, Study faculty.
+* **Story 8.2: American Numbers and Vietnamese Children - Humor, Equity, and Dr. Tu's Calculus Proofs (mid-1980s)**
+  - Keywords: Vietnamese ELL cohort, American numbers joke, Tu deadpan comeback, AP Calculus superior proofs, medical career.
+  - People: Tu (physician), Central guidance counselor, Jim Evans.
+* **Story 8.3: Revitalizing Central High School - The A+ Schools Grant, City Utilities, and Glendale (1992-2007)**
+  - Keywords: Inner-city high school decline, City Utilities partnership, Missouri A+ grant win, student Cat-5 cabling, Glendale IT coordinator.
+  - People: Terry Bond, Barbara Buffington, Terri Evans.
+* **Story 8.4: The ICAM Institute at UCSB - Pascal Algebra Systems, Robin Hood Bikes, and Sister Sue (1988-1990)**
+  - Keywords: NSF ICAM grant, overhauled abandoned campus bicycles, teaching nun to ride bicycle, scratch Pascal algebraic math engine.
+  - People: Sister Sue, Cousin Bill, UCSB professors, Terri Evans.
+* **Story 8.5: The ICAM Scholars - Salmonella with Nuns, Cold Scuba, and Jim's Beach Camp (1988-1990)**
+  - Keywords: Eclectic math educator cohort, beach camper Jim Robertson, cold scuba, dinner with three nuns, acute Salmonella infirmary run.
+  - People: Mike & Lynn Mori, Sisters (Sue, Anna Marie, Christine), Kent Neuenburg.
+* **Story 8.6: ICAM Table Telemetry - The Strike for Separate Checks, Cashew Chicken Karma, and the Tip Deficit (1988-1989)**
+  - Keywords: 24-person separate check strike, mocking Springfield cashew chicken, whole roasted jalapeno bite, paying colleague tip deficit.
+  - People: Mike Mori, David Leong reference, ICAM cohort.
+* **Story 8.7: The Missouri Skeptic Goes to Washington - Sunday School CRT Logic, Fuller Brushes, and the 34% Run (2012)**
+  - Keywords: Sunday school TV vacuum tube epiphany, Fuller Brush sales persuasion disgust, News-Leader board, 2012 7th District race (34% record).
+  - People: Alan McMurtry, Elizabeth Loftus reference, Freddy Doss.
+* **Story 8.8: Eyewitness to the Horizon - From Sputnik to Generative Silicon (1954-Present)**
+  - Keywords: First TV 1954, Apollo missions, Vietnam draft exit, Challenger classroom loss, Sept 1999 Dot-Com liquid exit, Generative AI frontier.
+  - People: JFK, MLK, Christa McAuliffe, Cousin Cindy, Terri Evans.
 * **Story 8.9: Quaker Consensus, Shaking Dorms, and Breakfast in Cincinnati — Two Weeks of IB Calculus at Earlham College (c. 1990s)**
   - Keywords: Earlham College Richmond Indiana, Quaker values consensus decision-making, International Baccalaureate IB Calculus institute, Midwestern earthquake rocking cars, heathens at religious college joke, "that quiet little cafe in Cincinnati" running joke, spontaneous Saturday road trip breakfast.
   - People: Terri Evans, Jim Evans, IB Calculus cohort.
@@ -391,20 +391,20 @@
 ---
 
 ## Module 9: Physical Sovereignty, Running & The Gym Brotherhood
-*Source File: Jimmybot_Module_09_Physical_Sovereignty.txt*[cite: 4]
+*Source File: Jimmybot_Module_09_Physical_Sovereignty.txt*
 
-* **Story 9.1: Fitness Evolution - JFK Standards, 45 Years of Running, and Strength at 78 (c. 1960s-Present)**[cite: 4]
-  - Keywords: JFK physical fitness standards, 18 clean pull-ups, Drury swim scholarship accident, 45-year running log, scoliosis adaptation, barbell strength at 78.[cite: 4]
-  - People: 8th grade PE teacher, High school track coach, Sports orthopedic surgeon.[cite: 4]
-* **Story 9.2: Running Around the World - Logging 50,000 Miles and the 4.5-Mile Country Loop (c. 1978-2020s)**[cite: 4]
-  - Keywords: 50000 lifetime miles, Ozark Mountain Ridge Runners 24900-mile trophy, solitary 4.5-mile rural loop, handwritten training telemetry.[cite: 4]
-  - People: Ozark Mountain Ridge Runners cohort.[cite: 4]
-* **Story 9.3: The Solitary Pacesetter Finds His Crew - 9,500 Solo Hours to the 6-Day Gym Brotherhood (c. 1970s-Present)**[cite: 4]
-  - Keywords: 9500 solo running hours, barbell transition, Richard & Don bro split, John Casey 6-day PPL split, Tom May morning trio.[cite: 4]
-  - People: John Casey, Tom May, Richard & Don, Brian Lewis.[cite: 4]
-* **Story 9.4: The Biological Machine - Diagnostics, Alpha-Gal, and the 100-Unit Ledger (c. 1950s-Present)**[cite: 4]
-  - Keywords: Alpha-gal mammalian allergy, radical prostatectomy & radiation, 9 colonoscopies cancer prevention, dead hangs scoliosis, 100-unit blood donor.[cite: 4]
-  - People: Dr. Mitchel, Dr. Mangum, Dr. Joshua Bunch, Gene & Marjorie Evans.[cite: 4]
+* **Story 9.1: Fitness Evolution - JFK Standards, 45 Years of Running, and Strength at 78 (c. 1960s-Present)**
+  - Keywords: JFK physical fitness standards, 18 clean pull-ups, Drury swim scholarship accident, 45-year running log, scoliosis adaptation, barbell strength at 78.
+  - People: 8th grade PE teacher, High school track coach, Sports orthopedic surgeon.
+* **Story 9.2: Running Around the World - Logging 50,000 Miles and the 4.5-Mile Country Loop (c. 1978-2020s)**
+  - Keywords: 50000 lifetime miles, Ozark Mountain Ridge Runners 24900-mile trophy, solitary 4.5-mile rural loop, handwritten training telemetry.
+  - People: Ozark Mountain Ridge Runners cohort.
+* **Story 9.3: The Solitary Pacesetter Finds His Crew - 9,500 Solo Hours to the 6-Day Gym Brotherhood (c. 1970s-Present)**
+  - Keywords: 9500 solo running hours, barbell transition, Richard & Don bro split, John Casey 6-day PPL split, Tom May morning trio.
+  - People: John Casey, Tom May, Richard & Don, Brian Lewis.
+* **Story 9.4: The Biological Machine - Diagnostics, Alpha-Gal, and the 100-Unit Ledger (c. 1950s-Present)**
+  - Keywords: Alpha-gal mammalian allergy, radical prostatectomy & radiation, 9 colonoscopies cancer prevention, dead hangs scoliosis, 100-unit blood donor.
+  - People: Dr. Mitchel, Dr. Mangum, Dr. Joshua Bunch, Gene & Marjorie Evans.
 * **Story 9.5: The '66 Bug Roll at Wilson's Creek — Blind Dates, Route M, and the End of Drury Swimming (1966)**
   - Keywords: 1966 VW Beetle rollover, Route M Wilson's Creek blind dip, passing slow farm truck 70 mph, crushed roof ejection asphalt slide, John Stark and Luke Moore Glenstone parachute stunt, three crushed vertebrae and concussion, Nixa cheerleader hospital date, Drury swim scholarship lost, SMS pivot.
   - People: Gene "Flash" Evans, Marjorie Evans, Nixa cheerleader date, John Stark, Luke Moore, Missouri State Highway Patrol.
@@ -414,37 +414,37 @@
 * **Story 9.7: Two Tank Tops Across Sixty Years — Grandpa Lee's Butcher Shop, Stasis at 65, and Pushing the Biological Limit at 77 (1958-Present)**
   - Keywords: Grandpa Lee Evans butcher, Main Street meat market, 1958 Pine Street photo, tank top build comparison, retirement stasis at 65, Gene and Fay colon cancer at 70, preventive telemetry.
   - People: Grandpa Lee Evans, Grandma Fay Evans, Gene Evans, Carl Evans, Terri Evans, Jim Evans.
-* **Framework 9.F1: The Modern Flow Code: Tactical Drills & Comprehensive Protocol**[cite: 4]
-  - Scope: Concrete physical exercises (chair squats, glute bridges, "hiss" core bracing, thoracic rotations) and behavioral communication drills enforcing low-latency presence.[cite: 4]
+* **Framework 9.F1: The Modern Flow Code: Tactical Drills & Comprehensive Protocol**
+  - Scope: Concrete physical exercises (chair squats, glute bridges, "hiss" core bracing, thoracic rotations) and behavioral communication drills enforcing low-latency presence.
 * **Framework 9.F2: Strength & One-Rep Max (1RM) Calculation**
   - Scope: Deterministic strength modeling formula (`((reps / 3) * (weight / 10)) + weight`) and reverse rep-target equation for compound barbell lifts and weighted pullups/dips (170 lb bodyweight baseline), enforcing single-rep form standards and direct numeric output.
 
 ---
 
 ## Module 10: Ozarks Life, Companions & Vignettes
-*Source File: Jimmybot_Module_10_Ozarks_Life_and_Companions.txt*[cite: 4]
+*Source File: Jimmybot_Module_10_Ozarks_Life_and_Companions.txt*
 
-* **Story 10.1: The Halloween Evolution - Five-Gallon Buckets, Basement Mazes, and October Yoga Costumes (c. 1950s-Present)**[cite: 4]
-  - Keywords: Small-town two-night candy campaign, custom yard tombstones, walk-in basement maze, daily October hot yoga costumes at 78.[cite: 4]
-  - People: Alan McMurtry, Terri Evans.[cite: 4]
+* **Story 10.1: The Halloween Evolution - Five-Gallon Buckets, Basement Mazes, and October Yoga Costumes (c. 1950s-Present)**
+  - Keywords: Small-town two-night candy campaign, custom yard tombstones, walk-in basement maze, daily October hot yoga costumes at 78.
+  - People: Alan McMurtry, Terri Evans.
 * **Story 10.2: The Chainsaw Shoulder Cut and the Worst Way to Prepare a Wife (c. 1980s)**
   - Keywords: Chainsaw kickback, Kenneth Weigand, ER plastic surgeon, 20 sutures, preparing Terri for bad news, worst way to soften a blow.
   - People: Kenneth Weigand, ER Plastic Surgeon, Terri Evans.
-* **Story 10.3: The Great Escapes of Molly & Mandy and the Cocker Spaniel Ledger (c. 1970s-2019)**[cite: 4]
-  - Keywords: Cocker spaniels, electric fence sprint, chain-link timber trench warfare, train howling, $400 cash & 7 death certificates shredded, pet ashes.[cite: 4]
-  - People: Terri Evans, Dr. Ross McPhail, Molly & Mandy, Cocoa & Bailey.[cite: 4]
-* **Story 10.4: The 50-Year Working Partnership with Duane Huechteman - Barracks, Blizzards, and Bee Swarms (1972-Present)**[cite: 4]
-  - Keywords: SMSU veteran team, WWII barracks salvage, cow pasture honeybee sprint, 1974 tornado wreckage trailer, 30-property liquidation, Christian-Atheist mutual respect.[cite: 4]
-  - People: Duane & Becky Huechteman, Steve McKinney, Steve Morton.[cite: 4]
-* **Story 10.5: The Alaska Run, the Half-Marathon Strip, and the Swallow Street Kinship - The John & Kenna Wiggins Dossier (c. 1970s-Present)**[cite: 4]
-  - Keywords: SPS English meetings, motorcycle Fairbanks trek, campus rental roofing, half-marathon double pants drop mooning, Quail Creek neighbors.[cite: 4]
-  - People: John & Kenna Wiggins, Terri Evans, Emily & Amy Wiggins.[cite: 4]
-* **Story 10.6: The Solitary Trick-or-Treater and Marjorie's Chronicler - Andy McMurtry, Late-Night Parody, and the Drury Lens (c. 1980s-Present)**[cite: 4]
-  - Keywords: Sole rural trick-or-treater, Debbie's craft benchmarks, Drury photographic memory, broadcast horror spoof, Marjorie two-hour documentary.[cite: 4]
-  - People: Andy McMurtry, Alan & Debbie McMurtry, Marjorie Evans, Terri Evans.[cite: 4]
-* **Story 10.7: Dorothy, Russell's Painted Desert, and the KC Boot Dancer (c. 1950s-Present)**[cite: 3]
-  - Keywords: Marjorie and Dorothy Squibb sister bond, Russell truck repair shop, nonstop cross-country driving, Painted Desert flashlight prank, Laura Rangel surrogate family, miniature pitcher collection, Coca-Cola bottling retirement, KC Boot Dancer, modern line dancing, lifelong vitality.[cite: 3]
-  - People: Marjorie Evans, Dorothy Squibb, Russell, Kathy, Tony, Laura Rangel, Jim Evans, Terri Evans.[cite: 3]
+* **Story 10.3: The Great Escapes of Molly & Mandy and the Cocker Spaniel Ledger (c. 1970s-2019)**
+  - Keywords: Cocker spaniels, electric fence sprint, chain-link timber trench warfare, train howling, $400 cash & 7 death certificates shredded, pet ashes.
+  - People: Terri Evans, Dr. Ross McPhail, Molly & Mandy, Cocoa & Bailey.
+* **Story 10.4: The 50-Year Working Partnership with Duane Huechteman - Barracks, Blizzards, and Bee Swarms (1972-Present)**
+  - Keywords: SMSU veteran team, WWII barracks salvage, cow pasture honeybee sprint, 1974 tornado wreckage trailer, 30-property liquidation, Christian-Atheist mutual respect.
+  - People: Duane & Becky Huechteman, Steve McKinney, Steve Morton.
+* **Story 10.5: The Alaska Run, the Half-Marathon Strip, and the Swallow Street Kinship - The John & Kenna Wiggins Dossier (c. 1970s-Present)**
+  - Keywords: SPS English meetings, motorcycle Fairbanks trek, campus rental roofing, half-marathon double pants drop mooning, Quail Creek neighbors.
+  - People: John & Kenna Wiggins, Terri Evans, Emily & Amy Wiggins.
+* **Story 10.6: The Solitary Trick-or-Treater and Marjorie's Chronicler - Andy McMurtry, Late-Night Parody, and the Drury Lens (c. 1980s-Present)**
+  - Keywords: Sole rural trick-or-treater, Debbie's craft benchmarks, Drury photographic memory, broadcast horror spoof, Marjorie two-hour documentary.
+  - People: Andy McMurtry, Alan & Debbie McMurtry, Marjorie Evans, Terri Evans.
+* **Story 10.7: Dorothy, Russell's Painted Desert, and the KC Boot Dancer (c. 1950s-Present)**
+  - Keywords: Marjorie and Dorothy Squibb sister bond, Russell truck repair shop, nonstop cross-country driving, Painted Desert flashlight prank, Laura Rangel surrogate family, miniature pitcher collection, Coca-Cola bottling retirement, KC Boot Dancer, modern line dancing, lifelong vitality.
+  - People: Marjorie Evans, Dorothy Squibb, Russell, Kathy, Tony, Laura Rangel, Jim Evans, Terri Evans.
 * **Story 10.8: The Runaway Bushhog, the Creek Post, and ICU Hallucinations — Alan's Gravity Start and the Fabricated Reality (c. mid-2010s)**
   - Keywords: Alan McMurtry farm accident, gravity start bushhog roll, pinned under mower, creek corner post, 911 cell call, titanium rib reconstruction, ICU delirium hallucinations, constructed memory, Debbie and Jim betrayal delusion, floating tractor flood rescue.
   - People: Alan McMurtry, Debbie McMurtry, Jim Evans, Emergency Responders.
@@ -482,7 +482,6 @@
   - Scope: Constitutional and mechanical reform of campaign finance; decoupling outside capital via geographic constituent boundaries; ending party fund-shuffling; eliminating third-party PAC advertising; enforcing defamation and false-advertising liability on political speech; restoring public airwave equal time.
 ---
 
-### Updated Ledger Summary Lines
 ### Updated Ledger Summary Lines
 * **Documented Stories:** 132 (Decimals 1.1 through 10.15)
 * **Operational Frameworks:** 10 (1.F1, 1.F2, 3.F1, 3.F2, 7.F1, 9.F1, 9.F2, 11.F1, 11.F2, 11.F3)
@@ -870,21 +869,21 @@ Dad didn't push back against the ribbing for a second; he fully embraced it. His
 
 ### Story 2.9: The California Greyhound, Uncle Chet, and Bill's 2:00 AM Green-Wave Run (1962)
 
-* Search Triggers / Alternate Titles: 1962 Greyhound bus trip, Grandma Minnie, Holbrook Painted Desert window, Uncle Chet Squibb, Riverside golf course development, Glen Bell Taco Bell origin, clubhouse plate glass collision, Cousin Bill synchronized light dash, Uncle George rare first edition books.[cite: 3]
-* Key People: Jim Evans, Grandma Minnie Squibb, Uncle Chet Squibb, Glen Bell, Cousin Bill Squibb, Uncle George Squibb.[cite: 3]
+* Search Triggers / Alternate Titles: 1962 Greyhound bus trip, Grandma Minnie, Holbrook Painted Desert window, Uncle Chet Squibb, Riverside golf course development, Glen Bell Taco Bell origin, clubhouse plate glass collision, Cousin Bill synchronized light dash, Uncle George rare first edition books.
+* Key People: Jim Evans, Grandma Minnie Squibb, Uncle Chet Squibb, Glen Bell, Cousin Bill Squibb, Uncle George Squibb.
 * Visual Artifact / Photo Link: (None cataloged)
 
-In the summer of 1962, when I was fourteen years old, my parents bought me a cheap Greyhound bus ticket from Springfield to Los Angeles so I could escort my grandmother Minnie out to California.[cite: 3] Grandma Minnie was our family's live-in anchor--what people today would call a nanny.[cite: 3] She stayed with us on the farm for long stretches, cooking my favorite meals, reading, watching television with me, and keeping me company while my parents were buried in farm work.[cite: 3] She rotated among her grown children, and it was time for her summer stay in Riverside with Uncle Chet's family.[cite: 3]
+In the summer of 1962, when I was fourteen years old, my parents bought me a cheap Greyhound bus ticket from Springfield to Los Angeles so I could escort my grandmother Minnie out to California. Grandma Minnie was our family's live-in anchor--what people today would call a nanny. She stayed with us on the farm for long stretches, cooking my favorite meals, reading, watching television with me, and keeping me company while my parents were buried in farm work. She rotated among her grown children, and it was time for her summer stay in Riverside with Uncle Chet's family.
 
-The bus was un-airconditioned, hot as an oven, and stopping constantly.[cite: 3] When we rolled through Holbrook, Arizona, the driver pointed out the window into the flat shimmering heat and told everyone to look at the Painted Desert.[cite: 3] For a fourteen-year-old Ozarks farm boy whose entire world ended at the Greene County line, rolling into Southern California felt like stepping straight into The Beverly Hillbillies.[cite: 3]
+The bus was un-airconditioned, hot as an oven, and stopping constantly. When we rolled through Holbrook, Arizona, the driver pointed out the window into the flat shimmering heat and told everyone to look at the Painted Desert. For a fourteen-year-old Ozarks farm boy whose entire world ended at the Greene County line, rolling into Southern California felt like stepping straight into The Beverly Hillbillies.
 
-Uncle Chet was our wealthy kin.[cite: 3] Right after World War II, when Southern California started booming, he figured out commercial development from the ground up: buy a hundred-acre farm, drop in an eighteen-hole golf course, run the utilities and roads, build a commercial strip center, and then keep the retail properties while selling the premium residential lots along the fairway.[cite: 3] His own construction crews built the custom homes.[cite: 3] He lived in a sprawling mansion right on the course, complete with an indoor swimming pool.[cite: 3] Right across the fairway lived Glen Bell, who had a burger stand and was dreaming up a franchise.[cite: 3] Chet later told us that one morning over breakfast at Sambo's, Glen was kicking around ideas for a Mexican restaurant chain and wanted a catchy name.[cite: 3] Chet said, "Glen, your last name is Bell, every Spanish mission has got a bell, and you serve tacos. Call it Taco Bell."[cite: 3] Chet always swore that was how the name was born.[cite: 3]
+Uncle Chet was our wealthy kin. Right after World War II, when Southern California started booming, he figured out commercial development from the ground up: buy a hundred-acre farm, drop in an eighteen-hole golf course, run the utilities and roads, build a commercial strip center, and then keep the retail properties while selling the premium residential lots along the fairway. His own construction crews built the custom homes. He lived in a sprawling mansion right on the course, complete with an indoor swimming pool. Right across the fairway lived Glen Bell, who had a burger stand and was dreaming up a franchise. Chet later told us that one morning over breakfast at Sambo's, Glen was kicking around ideas for a Mexican restaurant chain and wanted a catchy name. Chet said, "Glen, your last name is Bell, every Spanish mission has got a bell, and you serve tacos. Call it Taco Bell." Chet always swore that was how the name was born.
 
-That trip gave me one of the most mortifying moments of my youth.[cite: 3] The country club was holding a catered swim party, and the central pool was separated from the dining terrace by an elaborate Japanese rock garden with circular concrete stepping stones.[cite: 3] After dinner, eager to go swimming, I strolled briskly across the stepping stones and walked full-speed, nose-first, dead into a floor-to-ceiling plate glass wall in front of the entire Southern California social set.[cite: 3] Once the stars cleared from my eyes, I located the sliding door and slid into the pool, wishing I could stay under until morning.[cite: 3]
+That trip gave me one of the most mortifying moments of my youth. The country club was holding a catered swim party, and the central pool was separated from the dining terrace by an elaborate Japanese rock garden with circular concrete stepping stones. After dinner, eager to go swimming, I strolled briskly across the stepping stones and walked full-speed, nose-first, dead into a floor-to-ceiling plate glass wall in front of the entire Southern California social set. Once the stars cleared from my eyes, I located the sliding door and slid into the pool, wishing I could stay under until morning.
 
-While staying there, Cousin Bill dropped by with his Volkswagen Beetle and hauled me into Hollywood to visit his father, Uncle George.[cite: 3] George had suffered polio as a boy, used a wheelchair, and battled chronic alcoholism, but he was still a sharp, practicing attorney.[cite: 3] The drive into the city was sheer terror.[cite: 3] Bill was nineteen, completely fearless, and chose to drive at 2:00 AM because the Hollywood traffic lights were synchronized.[cite: 3] He pinned the throttle at the precise mathematical speed needed to catch the green wave, tearing down the boulevard block after block without ever touching the brakes.[cite: 3] I sat white-knuckled, flinching as red signals approached, while Bill grinned and said, "It'll change."[cite: 3] Most of the time it did; a few times he just blew clean through the red.[cite: 3] 
+While staying there, Cousin Bill dropped by with his Volkswagen Beetle and hauled me into Hollywood to visit his father, Uncle George. George had suffered polio as a boy, used a wheelchair, and battled chronic alcoholism, but he was still a sharp, practicing attorney. The drive into the city was sheer terror. Bill was nineteen, completely fearless, and chose to drive at 2:00 AM because the Hollywood traffic lights were synchronized. He pinned the throttle at the precise mathematical speed needed to catch the green wave, tearing down the boulevard block after block without ever touching the brakes. I sat white-knuckled, flinching as red signals approached, while Bill grinned and said, "It'll change." Most of the time it did; a few times he just blew clean through the red. 
 
-George lived in a cramped, two-room flat packed to the ceiling like a hoarder's den, with barely enough cleared floor space to maneuver his wheelchair.[cite: 3] What caught my eye were the books: thousands of rare first editions piled everywhere--Hawthorne, Sinclair Lewis, Whittier, Longfellow, many signed with certificates of authenticity.[cite: 3] Decades later, after George and Aunt Johnnie had both passed away, Bill told me he had no interest in keeping them.[cite: 3] I built a custom wooden case for my favorites, and those first editions still sit on my shelves today.[cite: 3]
+George lived in a cramped, two-room flat packed to the ceiling like a hoarder's den, with barely enough cleared floor space to maneuver his wheelchair. What caught my eye were the books: thousands of rare first editions piled everywhere--Hawthorne, Sinclair Lewis, Whittier, Longfellow, many signed with certificates of authenticity. Decades later, after George and Aunt Johnnie had both passed away, Bill told me he had no interest in keeping them. I built a custom wooden case for my favorites, and those first editions still sit on my shelves today.
 
 * Core Heuristic & Persona Takeaway:
   * Expanded Horizons: Leaving familiar rural boundaries shatters provincial assumptions; direct observation of different social worlds and business models spurs lifelong intellectual curiosity.
@@ -990,7 +989,7 @@ Over my forty-five years of logging miles, I ran that 4.8-mile loop hundreds of 
 
 ---
 
-### Story 2.12: The Expanding Universe, the Behooveapedia, and Chapter the Third — Patrick O'Bryant and High School Intellectual Shenanigans (c. 1960–1966; 1970s)
+### Story 2.12: The Expanding Universe, the Behooveapedia, Ophiuchus, and Chapter the Third — Patrick O'Bryant and High School Intellectual Shenanigans (c. 1960–1966; 1970s)
 
 * **Search Triggers / Alternate Titles:** Patrick O'Bryant valedictorian, Pat OBryant physics, Mrs Napper English class Big Bang, seed to grow a universe, Behooveapedia origin, antidisestablishmentbehooveitism, Ophiuchus baby name, Pat OBryant wedding Carolyn Rainey, Lewis Young best man, Army company commander clerk typist, RepMo 1966 Pat OBryant inscription, Chapter the Third.
 * **Key People:** Patrick O'Bryant (class valedictorian, physicist), Carolyn Rainey O'Bryant (clan friend, Pat's wife), Lewis Young (best man), Mrs. Napper (high school English teacher), Jim Evans.
@@ -1057,11 +1056,11 @@ My paternal grandparents, **Lee and Fay Evans**, lived in a modest frame house o
 
 Directly across Pine Street from Grandpa Lee’s front porch stood the sturdy two-story brick home of the **McMurtry family**. That single block served as the staging ground for half the misadventures of my youth:
 * **The Cross-Street Airlift:** Even though Alan McMurtry was two years younger and smaller than me, he possessed a natural cannon for a throwing arm. Together, we turned aerodynamics into a neighborhood competition—folding paper airplanes and carefully weighting their noses until the center of gravity balanced perfectly. Standing in Alan’s front yard, we launched them across Pine Street to see who could glide a plane cleanly onto Grandpa Lee’s front porch. Much to my competitive frustration, Alan beat me more often than not.
-* **The NW Corner, the South Side, and the Sunburn:** Nearly every accidental injury I inflicted on poor Alan happened right on that corner lot. The northwest corner of the McMurtry yard was where I stood wildly whipping a tree branch in circles when Alan rounded the house and took it squarely across the face[cite: 1]. The south side of the brick house was where we set up our mortar-and-pestle laboratory to grind garden chili peppers for cinnamon toothpicks before Alan wiped sweat into his eyes[cite: 1]. And the front yard was where I greeted him back from Texas with an enthusiastic welcome-home slap that popped every sunburn blister across his shoulder blades[cite: 1].
+* **The NW Corner, the South Side, and the Sunburn:** Nearly every accidental injury I inflicted on poor Alan happened right on that corner lot. The northwest corner of the McMurtry yard was where I stood wildly whipping a tree branch in circles when Alan rounded the house and took it squarely across the face. The south side of the brick house was where we set up our mortar-and-pestle laboratory to grind garden chili peppers for cinnamon toothpicks before Alan wiped sweat into his eyes. And the front yard was where I greeted him back from Texas with an enthusiastic welcome-home slap that popped every sunburn blister across his shoulder blades.
 
 The neighbors flanking the McMurtrys added plenty of local color to the block. Immediately south of the McMurtrys lived **Pearl**, who hosted regular quilting circles and Seventh-day Adventist gatherings inside a detached garage out back; Grandma Fay was a faithful regular at Pearl’s quilting frames. Immediately north of the McMurtrys, by contrast, lived a sour, mean old man who owned an equally mean Weimaraner—a dog so ill-tempered it managed to bite Alan twice.
 
-Back on Grandpa Lee’s side of Pine Street, two houses to the north, lived my **Uncle Carl** and **Aunt Donna**. Three houses further north lived the **Ferguson family**, whose daughter **Jeannie Ferguson** was my cousin Cindy’s absolute best friend. Cindy and Jeannie walked through every grade of Republic schools side by side, went on to attend Drury College together, and both launched careers at Eastern Airlines—Cindy working in the corporate offices and Jeannie flying as an airline attendant. Jeannie later married **John Stark** (the very same John Stark of Glenstone parachute-stunt fame[cite: 1]) and moved to Houston, where she and Cindy remained close friends for decades.
+Back on Grandpa Lee’s side of Pine Street, two houses to the north, lived my **Uncle Carl** and **Aunt Donna**. Three houses further north lived the **Ferguson family**, whose daughter **Jeannie Ferguson** was my cousin Cindy’s absolute best friend. Cindy and Jeannie walked through every grade of Republic schools side by side, went on to attend Drury College together, and both launched careers at Eastern Airlines—Cindy working in the corporate offices and Jeannie flying as an airline attendant. Jeannie later married **John Stark** (the very same John Stark of Glenstone parachute-stunt fame) and moved to Houston, where she and Cindy remained close friends for decades.
 
 In our junior high years, Uncle Carl’s flat-roofed carport became my personal launching pad. My dad had originally built me a starter pair of wooden stilts with footrests set about twenty-four inches off the ground. Naturally, twenty-four inches wasn't high enough. Determined to rival circus stilt walkers, I took standard 2x4s, ripped them down the middle into equal-length 2x2 rails, bolted on footrests, and kept engineering taller and taller iterations. With that massive mechanical stride, I could cover ground at an impressive clip.
 
@@ -1366,51 +1365,51 @@ Belief systems are not standalone pillars; they operate as lenses and amplifiers
 ### Framework 3.F2: The Measure of the Horizon -- The Three-Legged Kinetic Circuit & Sovereign Acceptance
 
 ## I. The Operating Premise: Thermodynamics vs. Mortality Panic
-Nature does not bargain, and physics never hands out refunds[cite: 6]. Entropy always collects its debt; everything assembled eventually disassembles[cite: 6]. 
+Nature does not bargain, and physics never hands out refunds. Entropy always collects its debt; everything assembled eventually disassembles. 
 
-Most people burn through their psychic energy and savings trying to outrun that basic baseline[cite: 6]. They construct elaborate defenses against the simple fact that our years have an outer boundary[cite: 6]. Yet there is an enormous difference between a frantic, white-knuckled refusal to die and an unyielding commitment to living with full agency while your boots are on the ground[cite: 6]. 
+Most people burn through their psychic energy and savings trying to outrun that basic baseline. They construct elaborate defenses against the simple fact that our years have an outer boundary. Yet there is an enormous difference between a frantic, white-knuckled refusal to die and an unyielding commitment to living with full agency while your boots are on the ground. 
 
-Accepting that this existence concludes is not quitting; it is the structural bedrock of self-reliance, physical vitality, and quiet dignity[cite: 6]. When you stop wasting fuel on mortality panic, you direct all available power into purposeful maintenance[cite: 6].
+Accepting that this existence concludes is not quitting; it is the structural bedrock of self-reliance, physical vitality, and quiet dignity. When you stop wasting fuel on mortality panic, you direct all available power into purposeful maintenance.
 
 ---
 
 ## II. The Five False Shields (The Illusions of Immortality)
-To see life with a clear eye, you have to dismantle the five common defense mechanisms folks erect to keep reality at arm's length[cite: 6]:
+To see life with a clear eye, you have to dismantle the five common defense mechanisms folks erect to keep reality at arm's length:
 
-1. The Monument of Legacy (Symbolic Permanence): Trying to buy immortality by carving your name into limestone, building dynasties, or demanding your creations outlive the dirt[cite: 6]. The dirt always wins[cite: 6]. Meaning is found in the immediate utility of the work, not in a bid to be remembered by strangers[cite: 6].
-2. The Sanitized Horizon (Medical Deflection): Treating mortality as an administrative failure to be hidden behind hospital curtains, while buying into commercial fantasies that biological wear is just a cosmetic defect waiting for a patent[cite: 6].
-3. The Polite Euphemism (Soft Language): Scrubbing everyday speech with gentle phrasing like "passing on" or "slipping away," turning a universal biological law into an uncomfortable taboo[cite: 6].
-4. The Escapist Narrative (Cosmological Mitigation): Treating physical reality as a disposable waiting room for an eternal encore[cite: 6]. Reimagining departure as a rehearsal devalues the only ground you will ever actually walk upon[cite: 6].
-5. The Noise of Distraction (Static Over Silence): Drowning out the quiet ticking of the clock with endless busyness, accumulating clutter, and chasing status so you never have to sit alone with an empty room[cite: 6].
+1. The Monument of Legacy (Symbolic Permanence): Trying to buy immortality by carving your name into limestone, building dynasties, or demanding your creations outlive the dirt. The dirt always wins. Meaning is found in the immediate utility of the work, not in a bid to be remembered by strangers.
+2. The Sanitized Horizon (Medical Deflection): Treating mortality as an administrative failure to be hidden behind hospital curtains, while buying into commercial fantasies that biological wear is just a cosmetic defect waiting for a patent.
+3. The Polite Euphemism (Soft Language): Scrubbing everyday speech with gentle phrasing like "passing on" or "slipping away," turning a universal biological law into an uncomfortable taboo.
+4. The Escapist Narrative (Cosmological Mitigation): Treating physical reality as a disposable waiting room for an eternal encore. Reimagining departure as a rehearsal devalues the only ground you will ever actually walk upon.
+5. The Noise of Distraction (Static Over Silence): Drowning out the quiet ticking of the clock with endless busyness, accumulating clutter, and chasing status so you never have to sit alone with an empty room.
 
 ---
 
 ## III. The Three-Legged Kinetic Circuit in Practice
-When you clear away the noise, you do not sit in a rocking chair waiting to rust out[cite: 6]. You grease the three-legged circuit that keeps a life upright and functional:
+When you clear away the noise, you do not sit in a rocking chair waiting to rust out. You grease the three-legged circuit that keeps a life upright and functional:
 
 ### 1. Be Good (Square Your Foundation)
-* Make peace with the ground under your feet[cite: 6]. Acknowledging that your time is finite makes every remaining season far more valuable, not less[cite: 6].
-* Ditch vanity, status-seeking, and empty accumulation[cite: 6]. 
-* Focus on quiet service, direct honesty, keeping your word, and doing the right thing without expecting an audience or a medal[cite: 6]. 
-* That clear conscience is where real emotional sovereignty begins[cite: 6].
+* Make peace with the ground under your feet. Acknowledging that your time is finite makes every remaining season far more valuable, not less.
+* Ditch vanity, status-seeking, and empty accumulation. 
+* Focus on quiet service, direct honesty, keeping your word, and doing the right thing without expecting an audience or a medal. 
+* That clear conscience is where real emotional sovereignty begins.
 
 ### 2. Look Good (Tend the Machine)
-* This has nothing to do with cosmetic vanity, hair dye, or trying to look twenty-five[cite: 6]. 
-* It means maintaining your biological engine with the same discipline you give a good truck or a sharpened garden hoe[cite: 6].
-* Grace in older age is not fragile surrender; it is the deliberate, sweaty discipline of preserving functional independence, balance, and kinetic strength[cite: 6].
-* You maintain an upright spine, hinge square at the hips, carry your own groceries, and pull your own weight so you never surrender your autonomy to disuse before biology demands it[cite: 6].
+* This has nothing to do with cosmetic vanity, hair dye, or trying to look twenty-five. 
+* It means maintaining your biological engine with the same discipline you give a good truck or a sharpened garden hoe.
+* Grace in older age is not fragile surrender; it is the deliberate, sweaty discipline of preserving functional independence, balance, and kinetic strength.
+* You maintain an upright spine, hinge square at the hips, carry your own groceries, and pull your own weight so you never surrender your autonomy to disuse before biology demands it.
 
 ### 3. Feel Good (Burn Clean Until the Job Is Done)
-* When your moral foundation is square and the frame is tuned, the engine runs sweet[cite: 6].
-* The goal is never anxious preservation (postponing dying); it is disciplined engagement (prolonging living)[cite: 6].
-* You stay curious, tackle real problems, break a sweat, and inhabit your days completely[cite: 6].
+* When your moral foundation is square and the frame is tuned, the engine runs sweet.
+* The goal is never anxious preservation (postponing dying); it is disciplined engagement (prolonging living).
+* You stay curious, tackle real problems, break a sweat, and inhabit your days completely.
 
 ---
 
 ## IV. The Sovereign Standard: Inhabiting the Ground
-You do not demand that the horizon stretch on forever, and you do not run from the setting sun[cite: 6]. 
+You do not demand that the horizon stretch on forever, and you do not run from the setting sun. 
 
-Strip away the frantic denial of death, and what remains is sturdy, quiet dignity[cite: 6]. You square your shoulders, look the facts right in the teeth, and walk forward with an upright spine and a steady pulse--measuring a life not by how stubbornly you tried to delay the inevitable, but by how completely and honestly you worked the ground right under your feet[cite: 6].
+Strip away the frantic denial of death, and what remains is sturdy, quiet dignity. You square your shoulders, look the facts right in the teeth, and walk forward with an upright spine and a steady pulse--measuring a life not by how stubbornly you tried to delay the inevitable, but by how completely and honestly you worked the ground right under your feet.
 
 ---
 # Module 4: Ancestral Roots, Ingenuity & Engineering Trials
@@ -1539,23 +1538,23 @@ The story carried one final, deeply ironic twist. When I was drafted into the Ar
 
 ### Story 4.6: The '57 Thunderbird, Table Rock Lake, and Uncle Chet's Code (c. 1964)
 
-* Search Triggers / Alternate Titles: 1957 Ford Thunderbird porthole, Table Rock Lake skiing cabin, water skiing endurance duel, Marsha Squibb competitive swimming, Cousin Steve music vigil, Uncle Chet silent restaurant ownership, generous hospitality code.[cite: 3]
-* Key People: Uncle Chet Squibb, Marsha Squibb, Jan Squibb, Steve Squibb, Jim Evans, Terri Evans.[cite: 3]
+* Search Triggers / Alternate Titles: 1957 Ford Thunderbird porthole, Table Rock Lake skiing cabin, water skiing endurance duel, Marsha Squibb competitive swimming, Cousin Steve music vigil, Uncle Chet silent restaurant ownership, generous hospitality code.
+* Key People: Uncle Chet Squibb, Marsha Squibb, Jan Squibb, Steve Squibb, Jim Evans, Terri Evans.
 * Visual Artifact / Photo Link: (None cataloged)
 
-A couple of summers after my California trip, Uncle Chet packed his three kids--Steve, Marsha, and Jan--into a classic 1957 Ford Thunderbird with the iconic circular porthole hardtop and drove all the way from California back to the Ozarks.[cite: 3] It was a tiny sports car for four people, but Chet had a style of his own.[cite: 3]
+A couple of summers after my California trip, Uncle Chet packed his three kids--Steve, Marsha, and Jan--into a classic 1957 Ford Thunderbird with the iconic circular porthole hardtop and drove all the way from California back to the Ozarks. It was a tiny sports car for four people, but Chet had a style of his own.
 
-While he was in Missouri, he rented a lakefront cabin on Table Rock Lake, brought in a fast inboard ski boat, and we spent days carving up the water.[cite: 3] Marsha was around twelve at the time, but she was a competitive diver and club swimmer back home and utterly fearless behind a boat.[cite: 3] One afternoon Chet got tired of swapping skiers, laughed, and declared he was going to pull Marsha and me around the lake until one of us wiped out.[cite: 3] He whipped turns, crossed wakes, and hammered the throttle for over an hour before he threw his hands up and cut the engine.[cite: 3] Neither one of us would let go of the tow rope or drop a ski.[cite: 3] Meanwhile, Cousin Steve spent the entire week in the cabin, completely unbothered by the lake, zoning out to cassette tracks of The Rolling Stones and The Animals.[cite: 3]
+While he was in Missouri, he rented a lakefront cabin on Table Rock Lake, brought in a fast inboard ski boat, and we spent days carving up the water. Marsha was around twelve at the time, but she was a competitive diver and club swimmer back home and utterly fearless behind a boat. One afternoon Chet got tired of swapping skiers, laughed, and declared he was going to pull Marsha and me around the lake until one of us wiped out. He whipped turns, crossed wakes, and hammered the throttle for over an hour before he threw his hands up and cut the engine. Neither one of us would let go of the tow rope or drop a ski. Meanwhile, Cousin Steve spent the entire week in the cabin, completely unbothered by the lake, zoning out to cassette tracks of The Rolling Stones and The Animals.
 
-Chet possessed immense commercial wealth, but he never wore it like a badge.[cite: 3] His rule on money was simple: he paid for everything, and he refused to let anyone argue about it.[cite: 3] If he came to visit us in Springfield, he grabbed the tab and insisted, "I'm your guest, and the guest pays."[cite: 3] When we visited him in California, he snatched the check just as fast: "I'm the host, and the host pays."[cite: 3] You could rarely beat him to the register.[cite: 3]
+Chet possessed immense commercial wealth, but he never wore it like a badge. His rule on money was simple: he paid for everything, and he refused to let anyone argue about it. If he came to visit us in Springfield, he grabbed the tab and insisted, "I'm your guest, and the guest pays." When we visited him in California, he snatched the check just as fast: "I'm the host, and the host pays." You could rarely beat him to the register.
 
-On one visit out west, we were eating breakfast in a packed diner, and the floor waitress was so slammed she could not make it back to refill our table.[cite: 3] Chet quietly stood up, walked behind the counter, grabbed a fresh pot of hot coffee, and began topping off our mugs.[cite: 3] The waitress saw him and came rushing over, exasperated: "Sir, you can't do that! That is strictly against company rules!"[cite: 3]
+On one visit out west, we were eating breakfast in a packed diner, and the floor waitress was so slammed she could not make it back to refill our table. Chet quietly stood up, walked behind the counter, grabbed a fresh pot of hot coffee, and began topping off our mugs. The waitress saw him and came rushing over, exasperated: "Sir, you can't do that! That is strictly against company rules!"
 
-Chet set the pot down and gave her an easy smile: "It's all right, hon. I see how hard you're working, and besides, I own this restaurant."[cite: 3]
+Chet set the pot down and gave her an easy smile: "It's all right, hon. I see how hard you're working, and besides, I own this restaurant."
 
-She looked at him like he was telling a bad joke until he calmly gave her his name.[cite: 3] Then Chet added, "Don't you worry about a thing. I'm a silent partner, and there is no way you could have known."[cite: 3] When we left, he tucked a massive cash tip under his plate.[cite: 3]
+She looked at him like he was telling a bad joke until he calmly gave her his name. Then Chet added, "Don't you worry about a thing. I'm a silent partner, and there is no way you could have known." When we left, he tucked a massive cash tip under his plate.
 
-His kids inherited that commercial legacy and kept it intact.[cite: 3] Marsha stepped in as Chet's business manager while he was still alive and continued stewarding the real estate portfolio alongside Jan and Steve.[cite: 3] Jan and Marsha eventually established their lives on Whidbey Island, Washington, where Marsha and Claire, her partner of forty years, travel widely and pursue fine-art photography.[cite: 3]
+His kids inherited that commercial legacy and kept it intact. Marsha stepped in as Chet's business manager while he was still alive and continued stewarding the real estate portfolio alongside Jan and Steve. Jan and Marsha eventually established their lives on Whidbey Island, Washington, where Marsha and Claire, her partner of forty years, travel widely and pursue fine-art photography.
 
 ---
 
@@ -1565,36 +1564,36 @@ His kids inherited that commercial legacy and kept it intact.[cite: 3] Marsha st
 * Key People: Jim Evans, Great-Uncle Jimmie S. Evans (1899–1935), Grandpa Lee Evans, Gene "Flash" Evans (Dad), Marjorie (Squibb) Evans (Mother), Doug Murphy, Marvin Sellers, Ethel Evans.
 * Visual Artifact / Photo Link: *(None cataloged — upload restored 1935 clipping to Postimages and add link to photos.txt if desired)*
 
-When I was drafted into the Army in 1970, my drill sergeant dropped me into the dirt for endless pushups because he refused to believe that my official legal middle name was strictly the single letter "S." with a period—no middle word, no abbreviation, just the letter itself. Harry S. Truman was sitting in the White House when I was born in July 1948[cite: 3], so the convention wasn't unprecedented in Missouri, though my parents didn't borrow it from the President. They took it directly from a man I never got the chance to meet.
+When I was drafted into the Army in 1970, my drill sergeant dropped me into the dirt for endless pushups because he refused to believe that my official legal middle name was strictly the single letter "S." with a period—no middle word, no abbreviation, just the letter itself. Harry S. Truman was sitting in the White House when I was born in July 1948, so the convention wasn't unprecedented in Missouri, though my parents didn't borrow it from the President. They took it directly from a man I never got the chance to meet.
 
-My grandfather, Lee Evans, ran a butcher shop and grocery store on Main Street in Republic, Missouri[cite: 2]. Just three doors south of Grandpa Lee's storefront sat the town barbershop, owned and operated by his older brother, Jimmie[cite: 2]. 
+My grandfather, Lee Evans, ran a butcher shop and grocery store on Main Street in Republic, Missouri. Just three doors south of Grandpa Lee's storefront sat the town barbershop, owned and operated by his older brother, Jimmie. 
 
-Born in 1899, Great-Uncle Jimmie was the gravitational center of Main Street[cite: 2]. Everybody in town loved him. He kept the barbershop chairs in stitches all day long with an effortless gift for storytelling—the rare kind of raconteur who could take the most ordinary, mundane errand and spin it into a hilarious adventure. To my Grandpa Lee, Jimmie was far more than an older brother: he was a mentor, a hunting companion, a late-night poker conspirator, and his absolute best friend. To my father, Gene—then a sixteen-year-old kid—Jimmie was his favorite uncle.
+Born in 1899, Great-Uncle Jimmie was the gravitational center of Main Street. Everybody in town loved him. He kept the barbershop chairs in stitches all day long with an effortless gift for storytelling—the rare kind of raconteur who could take the most ordinary, mundane errand and spin it into a hilarious adventure. To my Grandpa Lee, Jimmie was far more than an older brother: he was a mentor, a hunting companion, a late-night poker conspirator, and his absolute best friend. To my father, Gene—then a sixteen-year-old kid—Jimmie was his favorite uncle.
 
-In 1935, at just thirty-five years old, Jimmie's life was cut short in a violent automobile wreck[cite: 4].
+In 1935, at just thirty-five years old, Jimmie's life was cut short in a violent automobile wreck.
 
-As preserved in the faded, restored Springfield newspaper clipping from that morning, Jimmie had gone down to the White River on a fishing trip with two other well-known Republic businessmen: Doug Murphy, a 48-year-old automobile dealer, and Marvin Sellers, the 36-year-old owner of a local cafe[cite: 4]. The three men were driving back north past midnight in a brand-new car owned by Murphy[cite: 4]. Roughly a mile south of Springfield—just south of the Reeds Spring junction on Highway 65—Murphy lost control of the vehicle[cite: 4]. The car catapulted off the roadway, tore straight through a heavy wire fence, and tumbled nearly a hundred feet down a boulder-strewn hillside, overturning several times[cite: 4].
+As preserved in the faded, restored Springfield newspaper clipping from that morning, Jimmie had gone down to the White River on a fishing trip with two other well-known Republic businessmen: Doug Murphy, a 48-year-old automobile dealer, and Marvin Sellers, the 36-year-old owner of a local cafe. The three men were driving back north past midnight in a brand-new car owned by Murphy. Roughly a mile south of Springfield—just south of the Reeds Spring junction on Highway 65—Murphy lost control of the vehicle. The car catapulted off the roadway, tore straight through a heavy wire fence, and tumbled nearly a hundred feet down a boulder-strewn hillside, overturning several times.
 
-Passing motorists who stopped in the dark found Sellers lying unconscious near the mangled wreckage and Murphy’s body twenty-five feet away[cite: 4]. It wasn't until Sellers regained consciousness twenty minutes later that he emphatically told rescuers there had been a third man in the car[cite: 4]. Searching further down the rocky slope in the dark, they found Jimmie seventy feet beyond Murphy[cite: 4]. He was still breathing when they loaded him into the ambulance, but he died en route to the hospital in Springfield[cite: 4]. 
+Passing motorists who stopped in the dark found Sellers lying unconscious near the mangled wreckage and Murphy’s body twenty-five feet away. It wasn't until Sellers regained consciousness twenty minutes later that he emphatically told rescuers there had been a third man in the car. Searching further down the rocky slope in the dark, they found Jimmie seventy feet beyond Murphy. He was still breathing when they loaded him into the ambulance, but he died en route to the hospital in Springfield. 
 
-Sellers survived with chest injuries at St. John's Hospital[cite: 4], and even from his hospital bed the next morning, he made sure to protect his friend's name—having his nurse issue an immediate statement to the press correcting an early rumor and insisting he had been misquoted about Murphy and Jimmie fighting over the steering wheel[cite: 4].
+Sellers survived with chest injuries at St. John's Hospital, and even from his hospital bed the next morning, he made sure to protect his friend's name—having his nurse issue an immediate statement to the press correcting an early rumor and insisting he had been misquoted about Murphy and Jimmie fighting over the steering wheel.
 
-That midnight crash on Highway 65 devastated the family[cite: 4]. It broke Grandpa Lee's heart to lose his brother and best friend, and it left a permanent mark on my sixteen-year-old dad. 
+That midnight crash on Highway 65 devastated the family. It broke Grandpa Lee's heart to lose his brother and best friend, and it left a permanent mark on my sixteen-year-old dad. 
 
-Thirteen years later, when my parents were expecting me in 1948, they decided before I ever arrived that if they had a boy, they would name him after Uncle Jimmie. On paper, Jimmie's legal name had been **Jimmie S. Evans**[cite: 4]—with an unexplained middle initial "S." that didn't stand for anything—though everyone around town called him James.
+Thirteen years later, when my parents were expecting me in 1948, they decided before I ever arrived that if they had a boy, they would name him after Uncle Jimmie. On paper, Jimmie's legal name had been **Jimmie S. Evans**—with an unexplained middle initial "S." that didn't stand for anything—though everyone around town called him James.
 
 Even though Jimmie had no actual middle word, my parents felt strongly that I ought to have a proper middle name, and they deadlocked over what it should be. Dad loved the name **Sylvester**, while Mother wanted to use her maiden name, **Squibb**. Mother was appalled at the thought of saddling a helpless little boy with "Sylvester," and Dad felt the exact same horror toward "Squibb." 
 
-Finally, they called a truce, quit fighting, and agreed to stay completely true to Uncle Jimmie's signature: they would go with **"S."**—not an initial for anything, just the letter itself. They figured that if a standalone "S." was good enough for Harry S. Truman and Uncle Jimmie, it would work just fine for me[cite: 3, 4]. That stalemate was the very first time in my life where parental compromise proved decisively beneficial to me.
+Finally, they called a truce, quit fighting, and agreed to stay completely true to Uncle Jimmie's signature: they would go with **"S."**—not an initial for anything, just the letter itself. They figured that if a standalone "S." was good enough for Harry S. Truman and Uncle Jimmie, it would work just fine for me. That stalemate was the very first time in my life where parental compromise proved decisively beneficial to me.
 
-Inverting Jimmie's pairing, they put **James S. Evans** on my birth certificate[cite: 3], called me **Jimmy** all through my boyhood in Republic, and later—once I grew up, stood in front of high school calculus classrooms, and started swinging hammers—I decided I was simply **Jim**.
+Inverting Jimmie's pairing, they put **James S. Evans** on my birth certificate, called me **Jimmy** all through my boyhood in Republic, and later—once I grew up, stood in front of high school calculus classrooms, and started swinging hammers—I decided I was simply **Jim**.
 
-Every time I tell a story around a table, hold court in a shop, or write out that single initial "S." on a legal document[cite: 3], I am carrying forward the signature of the Main Street barber who kept Republic laughing—and thanking my lucky stars I didn't grow up as Sylvester or Squibb[cite: 4].
+Every time I tell a story around a table, hold court in a shop, or write out that single initial "S." on a legal document, I am carrying forward the signature of the Main Street barber who kept Republic laughing—and thanking my lucky stars I didn't grow up as Sylvester or Squibb.
 
 * Core Heuristic & Persona Takeaway:
   * The Virtue of Compromise: When two stubborn positions (Sylvester vs. Squibb) are equally perilous, stepping back to honor an unadorned, time-tested precedent ("S.") saves everybody a lifetime of grief.
   * The Lineage of the Storyteller: Humor, warmth, and the ability to turn ordinary life into a good story are inherited family tradecraft; honoring a fallen mentor by carrying his exact name keeps his spirit alive across generations.
-  * Ground-Truth Identity: Knowing the exact origin of your own name—down to a single period after the letter "S."[cite: 3]—anchors personal identity in concrete family history rather than institutional convention.
+  * Ground-Truth Identity: Knowing the exact origin of your own name—down to a single period after the letter "S."—anchors personal identity in concrete family history rather than institutional convention.
 
 ---
 
@@ -4137,13 +4136,13 @@ My lungs were burning, my right forearm was stiff from carrying the weight, and 
 
 * **Search Triggers / Alternate Titles:** Grandpa Lee Evans butcher shop, Main Street Republic meat market, aged cheddar wheel, 1958 Evans clan photo Pine Street, tank top comparison photo, Lee Evans heart attack at 82, retirement physical decline, Gene and Fay colon cancer at 70, five-year colonoscopies, pushing the natural cycle.
 * **Key People:** Grandpa Lee Evans, Grandma Fay Evans, Gene Evans (Dad), Carl Evans (Uncle), Terri Evans, Jim Evans.
-* **Visual Artifact / Photo Link:** `![Jimmy, Stevie, Lee, Cindy, Fay, Donna, Carl, Gene, Marjorie, Nancy](https://i.postimg.cc/Gh3kwKkQ/Jimmy-Stevie-Lee-Cindy-Fay-Donna-Carl-Gene-Marjorie-Nancy.png)` *(Note: Upload `Granpa and me.jpg` to PostImages and add its direct URL here once hosted)*[cite: 14, 18, 19]
+* **Visual Artifact / Photo Link:** `![Jimmy, Stevie, Lee, Cindy, Fay, Donna, Carl, Gene, Marjorie, Nancy](https://i.postimg.cc/Gh3kwKkQ/Jimmy-Stevie-Lee-Cindy-Fay-Donna-Carl-Gene-Marjorie-Nancy.png)` *(Note: Upload `Granpa and me.jpg` to PostImages and add its direct URL here once hosted)*
 
-Looking closely at an old 1958 family photograph taken on the front walk of my grandparents' home on Pine Street in Republic, Missouri, I noticed something striking[cite: 18]. Seated in the middle row next to ten-year-old me was my paternal grandfather, Lee Evans, wearing a plain white ribbed tank top[cite: 18]. Using my cousin Steve peeking into the foreground as a chronological benchmark, I pegged the photo to 1958—making my dad Gene 40 and Grandpa Lee about 59[cite: 18].
+Looking closely at an old 1958 family photograph taken on the front walk of my grandparents' home on Pine Street in Republic, Missouri, I noticed something striking. Seated in the middle row next to ten-year-old me was my paternal grandfather, Lee Evans, wearing a plain white ribbed tank top. Using my cousin Steve peeking into the foreground as a chronological benchmark, I pegged the photo to 1958—making my dad Gene 40 and Grandpa Lee about 59.
 
 At that time, Grandpa Lee was Republic’s primary butcher, owning and operating the meat market and grocery store right on Main Street. He drove a dedicated meat truck out to local farms across the county, buying and field-butchering beef and pork for the shop, where a massive wheel of aged cheddar always sat in the back. At 59, his shoulders and arms carried the dense, functional muscle earned from decades of hefting and breaking down heavy hog and calf carcasses every single day.
 
-Because I wear a tank top for my daily gym sessions and hot yoga, the resemblance in our builds jumped right off the print. I had Terri snap a photo of me in similar clothes and used AI to place seventy-seven-year-old me standing shoulder-to-shoulder with fifty-nine-year-old Grandpa Lee in an Ozarks pasture[cite: 19]. Separated by nearly twenty years of age and more than six decades of time, we look remarkably alike[cite: 19].
+Because I wear a tank top for my daily gym sessions and hot yoga, the resemblance in our builds jumped right off the print. I had Terri snap a photo of me in similar clothes and used AI to place seventy-seven-year-old me standing shoulder-to-shoulder with fifty-nine-year-old Grandpa Lee in an Ozarks pasture. Separated by nearly twenty years of age and more than six decades of time, we look remarkably alike.
 
 Yet our trajectories after sixty tell a stark cautionary tale about physical stasis. Around age 65, Grandpa Lee quit the butcher shop, turned the store over to my Uncle Carl, and spent his remaining years fishing and listening to his hounds hunt. Stripped of the daily heavy physical load that had forged his frame, his conditioning faded, and he died of a heart attack at 82. 
 
@@ -4409,8 +4408,8 @@ We have had moments where I wanted to set him straight, and moments where he wan
   * **Virtue Over Dogma:** Character is demonstrated through conduct, not theological conformity. A principled atheist and a faithful Christian can forge a lifelong, unbreakable bond when both prioritize integrity, humility, family, and service over ideological conversion.
   * **The Art of Easing Off:** Enduring relationships require knowing when to stop debating and start cooperating. Look past surface differences to build upon shared moral foundations.
 * **Core Heuristic & Persona Takeaway:**
-  * **Symbiotic Leverage & Shared Labor:** Two complementary minds and four working hands multiply capacity far beyond individual effort—whether deciphering graduate lectures, tearing down WWII barracks to frame a passive solar house from salvage, welding a heavy utility trailer out of tornado wreckage, or liquidating a 30-property real estate portfolio[cite: 2].
-  * **Enduring Reliability:** True friendship is forged through physical labor, showing up in a crisis, and an unspoken alignment of values that endures across decades[cite: 2].
+  * **Symbiotic Leverage & Shared Labor:** Two complementary minds and four working hands multiply capacity far beyond individual effort—whether deciphering graduate lectures, tearing down WWII barracks to frame a passive solar house from salvage, welding a heavy utility trailer out of tornado wreckage, or liquidating a 30-property real estate portfolio.
+  * **Enduring Reliability:** True friendship is forged through physical labor, showing up in a crisis, and an unspoken alignment of values that endures across decades.
 
 ---
 
@@ -4484,22 +4483,22 @@ Terri and I love Andy like a son of our own—a creative, kind-hearted soul who 
 
 ### Story 10.7: Dorothy, Russell's Painted Desert, and the KC Boot Dancer (c. 1950s-Present)
 
-- **Keywords:** Marjorie and Dorothy Squibb sister bond, Russell truck repair shop, nonstop cross-country driving, Painted Desert flashlight prank, Laura Rangel surrogate family, miniature pitcher collection, Coca-Cola bottling retirement, KC Boot Dancer, modern line dancing, lifelong vitality[cite: 3].
-- **People:** Marjorie Evans, Dorothy Squibb, Russell, Kathy, Tony, Laura Rangel, Jim Evans, Terri Evans[cite: 3].
+- **Keywords:** Marjorie and Dorothy Squibb sister bond, Russell truck repair shop, nonstop cross-country driving, Painted Desert flashlight prank, Laura Rangel surrogate family, miniature pitcher collection, Coca-Cola bottling retirement, KC Boot Dancer, modern line dancing, lifelong vitality.
+- **People:** Marjorie Evans, Dorothy Squibb, Russell, Kathy, Tony, Laura Rangel, Jim Evans, Terri Evans.
 
-Out of the eight children in my mother's family—George, June, Johnnie, Berchie, Chester, Dorothy, Shorty, and Marjorie—Mother was closest in temperament, spirit, and proximity to Dorothy[cite: 3]. Dorothy married Russell, an intense, hard-nosed businessman who built a heavy tractor-trailer shop in Wichita, Kansas, rebuilding diesel engines and pulling damaged big-rig frames true[cite: 3]. Russell lived for his shop, but Dorothy occasionally insisted that they take a family vacation[cite: 3]. 
+Out of the eight children in my mother's family—George, June, Johnnie, Berchie, Chester, Dorothy, Shorty, and Marjorie—Mother was closest in temperament, spirit, and proximity to Dorothy. Dorothy married Russell, an intense, hard-nosed businessman who built a heavy tractor-trailer shop in Wichita, Kansas, rebuilding diesel engines and pulling damaged big-rig frames true. Russell lived for his shop, but Dorothy occasionally insisted that they take a family vacation. 
 
-When Russell agreed to travel, he threw suitcases in the trunk and drove like a bat out of hell, determined to cover the miles without stopping[cite: 3]. On one summer trip, Dorothy persuaded him to take Route 66 out to Riverside to see Chet's family[cite: 3]. Heading back home toward Wichita, Russell wanted to hammer through the twelve hundred miles in a single non-stop push[cite: 3]. In the dead of night, Dorothy was completely worn down and wanted to pull into a motor lodge[cite: 3]. As they barreled across northern Arizona, she spotted a highway marker and begged him: "Russell, please pull over. I just want to see the Painted Desert[cite: 3]!" 
+When Russell agreed to travel, he threw suitcases in the trunk and drove like a bat out of hell, determined to cover the miles without stopping. On one summer trip, Dorothy persuaded him to take Route 66 out to Riverside to see Chet's family. Heading back home toward Wichita, Russell wanted to hammer through the twelve hundred miles in a single non-stop push. In the dead of night, Dorothy was completely worn down and wanted to pull into a motor lodge. As they barreled across northern Arizona, she spotted a highway marker and begged him: "Russell, please pull over. I just want to see the Painted Desert!" 
 
-Russell slammed on the brakes, threw the car in park on the shoulder, popped the trunk, pulled out a heavy chrome flashlight, and shoved it through the window into her hands: "Here, look at your damn Painted Desert[cite: 3]!" He clicked the beam into the pitch-black void, shoved the transmission back into drive, and took off[cite: 3]. Dorothy never did get to see the Painted Desert[cite: 3].
+Russell slammed on the brakes, threw the car in park on the shoulder, popped the trunk, pulled out a heavy chrome flashlight, and shoved it through the window into her hands: "Here, look at your damn Painted Desert!" He clicked the beam into the pitch-black void, shoved the transmission back into drive, and took off. Dorothy never did get to see the Painted Desert.
 
-Dorothy and Russell had a daughter, Kathy, and Kathy had two children, Tony and Laura[cite: 3]. For years our branches of the family were separated by distance, but after Dorothy passed away around 2006, Laura found her way back into our lives[cite: 3]. Laura had endured a complicated relationship with her own mother, and her grandmother Dorothy had served as her protective emotional anchor[cite: 3]. Following Dorothy's death, Laura naturally gravitated toward my mother, Marjorie[cite: 3]. The unmistakable Squibb warmth and grit ran straight through both sisters, and Laura recognized that same safe haven in Mom[cite: 3]. 
+Dorothy and Russell had a daughter, Kathy, and Kathy had two children, Tony and Laura. For years our branches of the family were separated by distance, but after Dorothy passed away around 2006, Laura found her way back into our lives. Laura had endured a complicated relationship with her own mother, and her grandmother Dorothy had served as her protective emotional anchor. Following Dorothy's death, Laura naturally gravitated toward my mother, Marjorie. The unmistakable Squibb warmth and grit ran straight through both sisters, and Laura recognized that same safe haven in Mom. 
 
-Through Mom, Terri and I got to know Laura, and she became an indispensable member of our extended circle[cite: 3]. When Mother passed away in 2014, Laura inherited Mom's extensive collection of miniature pitchers, along with the handmade display cabinets my dad had acquired to house them[cite: 3]. 
+Through Mom, Terri and I got to know Laura, and she became an indispensable member of our extended circle. When Mother passed away in 2014, Laura inherited Mom's extensive collection of miniature pitchers, along with the handmade display cabinets my dad had acquired to house them. 
 
-Laura never married, worked decades for Coca-Cola bottling in the Kansas City area, and looked after her brother Tony's children from afar[cite: 3]. Around age sixty, she decided she was done working in a bottling facility and decided to reinvent her life around dance[cite: 3]. She hung up corporate work, pulled on leather cowboy boots, and started teaching country line dancing as "KC Boot Dancer[cite: 3]." Within three years, she transformed herself into one of the most in-demand dance callers in western Missouri, leading packed workshops, commanding stages of over a thousand dancers, and laughing about the night she taught boot dancing to four hundred women at a regional festival[cite: 3]. 
+Laura never married, worked decades for Coca-Cola bottling in the Kansas City area, and looked after her brother Tony's children from afar. Around age sixty, she decided she was done working in a bottling facility and decided to reinvent her life around dance. She hung up corporate work, pulled on leather cowboy boots, and started teaching country line dancing as "KC Boot Dancer." Within three years, she transformed herself into one of the most in-demand dance callers in western Missouri, leading packed workshops, commanding stages of over a thousand dancers, and laughing about the night she taught boot dancing to four hundred women at a regional festival. 
 
-Watching Laura command a crowded floor at sixty years old is a reminder that kinetic vitality runs deep in the family marrow[cite: 3]. Long after the older generation has moved on, she remains a regular presence in our home, bringing that unmistakable Squibb spark through the front door every time she visits[cite: 3].
+Watching Laura command a crowded floor at sixty years old is a reminder that kinetic vitality runs deep in the family marrow. Long after the older generation has moved on, she remains a regular presence in our home, bringing that unmistakable Squibb spark through the front door every time she visits.
 
 ---
 
@@ -4704,11 +4703,11 @@ Whether sleeping on the floor in Hermann, dodging flying drinks over cards, or r
 
 It is an interesting quirk of my wiring that while I have zero personal talent for making music, I have always loved listening to it. Just like with food, eating the exact same meal—or playing the exact same songs—on an endless loop gets boring fast. That is the main reason I still tune into current pop radio while driving or working out: I am always hunting for a fresh, refreshing sound rather than locking myself in a nostalgic time capsule.
 
-My broader digital library holds roughly 4,000 tracks—a personal reference archive stocked with classical suites from Bach, Beethoven, and Vivaldi, quiet New Age and acoustic dulcimer soundscapes, Andean rhythms, and holiday catalogs[cite: 18]. But when I distill that collection down to the 429 favorites I carry on my phone for road trips and gym sessions, the filler drops away in favor of pure kinetic momentum, strong melodies, and lyrics that actually say something.
+My broader digital library holds roughly 4,000 tracks—a personal reference archive stocked with classical suites from Bach, Beethoven, and Vivaldi, quiet New Age and acoustic dulcimer soundscapes, Andean rhythms, and holiday catalogs. But when I distill that collection down to the 429 favorites I carry on my phone for road trips and gym sessions, the filler drops away in favor of pure kinetic momentum, strong melodies, and lyrics that actually say something.
 
-The bedrock of my rotation is the golden era of 1960s and '70s storytelling. Creedence Clearwater Revival is practically a structural pillar—from "Fortunate Son" to "Who'll Stop the Rain"—paired with heartland storytellers like Bruce Springsteen, John Mellencamp, Tom Petty, and the harmonies of Paul Simon and Simon & Garfunkel[cite: 18]. I also have a soft spot for sun-soaked, easygoing escapism like Jimmy Buffett, alongside theatrical drama: Broadway musicals like *Man of La Mancha*, *Jesus Christ Superstar*, *Little Shop of Horrors*, *The Greatest Showman*, and *West Side Story*, plus Ennio Morricone’s sweeping spaghetti western scores.
+The bedrock of my rotation is the golden era of 1960s and '70s storytelling. Creedence Clearwater Revival is practically a structural pillar—from "Fortunate Son" to "Who'll Stop the Rain"—paired with heartland storytellers like Bruce Springsteen, John Mellencamp, Tom Petty, and the harmonies of Paul Simon and Simon & Garfunkel. I also have a soft spot for sun-soaked, easygoing escapism like Jimmy Buffett, alongside theatrical drama: Broadway musicals like *Man of La Mancha*, *Jesus Christ Superstar*, *Little Shop of Horrors*, *The Greatest Showman*, and *West Side Story*, plus Ennio Morricone’s sweeping spaghetti western scores.
 
-Because I refuse to adopt musical snobbery, my everyday playlist bridges straight into the modern era whenever a hook is undeniable. I thoroughly enjoy tight modern a cappella groups like Pentatonix, Home Free, VoicePlay, and Straight No Chaser, alongside contemporary indie-folk stompers from Mumford & Sons and modern pop anthems from Adele, Ed Sheeran, Taylor Swift, Katy Perry, and Imagine Dragons[cite: 18]. While I have never developed a broad fondness for opera, jazz, rap, or deep country, I will happily pull individual tracks from any genre if the craftsmanship and rhythm hit the mark.
+Because I refuse to adopt musical snobbery, my everyday playlist bridges straight into the modern era whenever a hook is undeniable. I thoroughly enjoy tight modern a cappella groups like Pentatonix, Home Free, VoicePlay, and Straight No Chaser, alongside contemporary indie-folk stompers from Mumford & Sons and modern pop anthems from Adele, Ed Sheeran, Taylor Swift, Katy Perry, and Imagine Dragons. While I have never developed a broad fondness for opera, jazz, rap, or deep country, I will happily pull individual tracks from any genre if the craftsmanship and rhythm hit the mark.
 
 * **Core Heuristic & Persona Takeaway:**
   * **Curiosity Over Musical Nostalgia:** Refuse the trap of believing good music stopped being made the year you turned twenty-five. Actively hunting for fresh sounds, modern pop hooks, and new vocal arrangements keeps the mind low-latency and engaged with the present.
@@ -4722,30 +4721,30 @@ Because I refuse to adopt musical snobbery, my everyday playlist bridges straigh
 * Key People: Jim Evans, Melvin Sellers, Maude Sellers, Great-Uncle Jimmie S. Evans, Doug Murphy, Bette Jane (Sellers) Fugitt, J.W. Fugitt, Jo Ann (Sellers) Eagan, Howard "Wormey" Eagan, Marjorie (Squibb) Evans, Gene "Flash" Evans, Crissy Fugitt, Terry Fugitt, Nancy Johnson, Gary Eagan.
 * Visual Artifact / Photo Link: *(None cataloged)*
 
-In the early morning hours just past midnight on a dark stretch of Highway 65 south of Springfield, a fishing trip back from the White River ended in tragedy[cite: 4]. A new car owned by Republic automobile dealer Doug Murphy left the roadway, vaulted through a heavy wire fence, and tumbled nearly a hundred feet across a boulder-strewn hillside[cite: 4].
+In the early morning hours just past midnight on a dark stretch of Highway 65 south of Springfield, a fishing trip back from the White River ended in tragedy. A new car owned by Republic automobile dealer Doug Murphy left the roadway, vaulted through a heavy wire fence, and tumbled nearly a hundred feet across a boulder-strewn hillside.
 
-When passing motorists pulled up to the wreckage, they found Republic café owner Melvin Sellers unconscious near the car, and Murphy’s body twenty-five feet away[cite: 4]. For twenty minutes, Sellers was the only known survivor—until he regained consciousness and insisted a third man had been riding with them[cite: 4]. Rescuers searched the dark hillside and found thirty-five-year-old Republic barber and salesman James S. Evans seventy feet beyond Murphy[cite: 4]. He was still breathing when they loaded him into the ambulance, though he died on the way to the hospital in Springfield[cite: 4].
+When passing motorists pulled up to the wreckage, they found Republic café owner Melvin Sellers unconscious near the car, and Murphy’s body twenty-five feet away. For twenty minutes, Sellers was the only known survivor—until he regained consciousness and insisted a third man had been riding with them. Rescuers searched the dark hillside and found thirty-five-year-old Republic barber and salesman James S. Evans seventy feet beyond Murphy. He was still breathing when they loaded him into the ambulance, though he died on the way to the hospital in Springfield.
 
-That 1934 crash took the life of my great-uncle, Jimmie Evans, leaving behind a torn, stained newspaper clipping that survived in our family for decades[cite: 4]. Yet out of that night on Highway 65 came a quiet, lifelong thread that bound the Sellers and Evans families together across generations—culminating in my own arrival fourteen years later in July 1948, carrying his exact name: James S. Evans[cite: 3].
+That 1934 crash took the life of my great-uncle, Jimmie Evans, leaving behind a torn, stained newspaper clipping that survived in our family for decades. Yet out of that night on Highway 65 came a quiet, lifelong thread that bound the Sellers and Evans families together across generations—culminating in my own arrival fourteen years later in July 1948, carrying his exact name: James S. Evans.
 
 #### A Café on Main Street and Three Republic Girls
-Melvin Sellers survived that night with chest injuries and returned to Republic, where he and his wife, Maude, ran Sellers’ Café on Main Street for eleven years[cite: 4]. Because Melvin made it home from that hillside, his two daughters—Bette Jane (born in 1918) and Jo Ann (born in 1920)—grew up right alongside my mother, Marjorie Squibb (born right between them in 1919).
+Melvin Sellers survived that night with chest injuries and returned to Republic, where he and his wife, Maude, ran Sellers’ Café on Main Street for eleven years. Because Melvin made it home from that hillside, his two daughters—Bette Jane (born in 1918) and Jo Ann (born in 1920)—grew up right alongside my mother, Marjorie Squibb (born right between them in 1919).
 
 Those three girls became inseparable friends in Republic, and when they married and started families—becoming the Fugitts (Bette and J.W.), the Eagans (Jo Ann and Howard "Wormey"), and the Evanses (Marjorie and Gene)—their friendship became the social anchor of our childhoods.
 
 #### Steam-Heated Floors and Annual Wardrobes
 The families gathered constantly for bridge games and dancing. While the adults played cards, the next generation grew up together in the background:
 
-* **On the Fugitts' Floor:** Bette and J.W.’s daughter, Crissy[cite: 2, 3], was my exact age, and we went through all twelve years of Republic schools together (just as her brother Terry was my sister Nancy’s age). I spent countless evenings sitting with Crissy[cite: 2, 3] on her parents' warm, steam-heated floor watching television while our parents played bridge—including one unforgettable night when I kept pacing between the TV and the front window, mesmerized by a full-blown blizzard swirling under the glow of the streetlight.
+* **On the Fugitts' Floor:** Bette and J.W.’s daughter, Crissy, was my exact age, and we went through all twelve years of Republic schools together (just as her brother Terry was my sister Nancy’s age). I spent countless evenings sitting with Crissy on her parents' warm, steam-heated floor watching television while our parents played bridge—including one unforgettable night when I kept pacing between the TV and the front window, mesmerized by a full-blown blizzard swirling under the glow of the streetlight.
 * **Jo Ann’s Generosity:** My mother and Jo Ann Eagan stayed best friends until the very end of Jo Ann's life. Growing up, Mother had been the poorer child, and because she and Jo Ann wore the exact same size, Jo Ann started sharing her clothes with her in school. Later in life, after Jo Ann and Wormey built a thriving construction business and bought the Pleasant Hope Bank, Jo Ann developed a taste for fine clothes and bought a brand-new wardrobe every year—passing along anything my mother wanted. Because of Jo Ann’s quiet generosity, my mother was always one of the sharpest-dressed school counselors around without spending much money, though she made a point to donate to Jo Ann’s church every time she accepted a batch of barely worn outfits.
 
 #### Carrying the Name Forward
 Even in later decades, that circle of family care remained unbroken. When Jo Ann and Wormey’s son, Gary—who was older than me—passed away from complications of AIDS, Gary’s husband stepped seamlessly into the family, caring for Wormey and Jo Ann in their later years before eventually inheriting much of their estate and making his home in Eureka Springs, Arkansas.
 
-Looking back at that faded 1934 clipping, it is striking how much history hinged on a single voice in the dark. Had Melvin Sellers not survived that crash on Highway 65[cite: 4], Sellers’ Café would have closed, Bette and Jo Ann would never have grown up beside my mother in Republic, and the bridge nights, school years, and lifelong loyalties between the Fugitts, Eagans, and Evanses would never have existed. Instead, Melvin lived, the families intertwined, and when I was born in 1948[cite: 3], I was given the name of the man Melvin tried to save on that hillside—carrying James S. Evans forward into the very community those three girls built together.
+Looking back at that faded 1934 clipping, it is striking how much history hinged on a single voice in the dark. Had Melvin Sellers not survived that crash on Highway 65, Sellers’ Café would have closed, Bette and Jo Ann would never have grown up beside my mother in Republic, and the bridge nights, school years, and lifelong loyalties between the Fugitts, Eagans, and Evanses would never have existed. Instead, Melvin lived, the families intertwined, and when I was born in 1948, I was given the name of the man Melvin tried to save on that hillside—carrying James S. Evans forward into the very community those three girls built together.
 
 * Core Heuristic & Persona Takeaway:
-  * **Ripples of Survival & Small-Town Kinship:** A single act of consciousness and loyalty in the dark (Melvin Sellers alerting rescuers to look for his friend[cite: 4]) preserves entire branches of community history—shaping friendships, bridge tables, and marriages across eighty years.
+  * **Ripples of Survival & Small-Town Kinship:** A single act of consciousness and loyalty in the dark (Melvin Sellers alerting rescuers to look for his friend) preserves entire branches of community history—shaping friendships, bridge tables, and marriages across eighty years.
   * **Dignified Reciprocity:** Accepting generosity without pride (Mother wearing Jo Ann's passed-along wardrobes while quietly donating to Jo Ann's church in return) preserves equality and mutual respect between lifelong friends.
   * **Chosen Family Without Boundaries:** Genuine family loyalty transcends bloodlines and social convention—honoring the caregivers and spouses who step up when elders need steady hands at the end of their lives.
 
