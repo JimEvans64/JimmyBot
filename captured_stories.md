@@ -7,3 +7,16 @@ Rhonda Branson suffered a fall at work, leading to the discovery of a spinal tum
 
 ---
 
+## Archive Update: Rhonda Branson Health Crisis & Hines Street Asset Protection — Shared by Jim Evans
+- **Captured:** 2026-12-10 04:35 PM CST
+- **Era / Context:** December 2026
+
+Comprehensive update on Randy and Rhonda Branson (34-year tenants/friends, Hines Street, Republic) for Jim's Master Archive:
+
+1. Medical Situation: Rhonda fell at work approximately four weeks ago, leading to the discovery of a spinal tumor originating from stage 4 lung cancer. Following surgery to remove the tumor, function in her left leg has not returned. She remains hospitalized, starting chemotherapy with a dismal prognosis (expected under a year), and is awaiting an opening in a rehabilitation facility because Randy cannot manage her intensive care needs at home.
+2. Financial & Emotional Strain: The family faces catastrophic medical expenses due to substandard insurance and Rhonda having postponed Medicare. Randy is overwhelmed and numb juggling work, hospital runs, and care bureaucracy, facing potential bankruptcy that threatens their retirement.
+3. Family & Estate Protection: Their son Adam lives nearby (married in 2025). Jim noted that although he once considered deeding the Hines Street home directly to Randy early, holding title in trust preserved it as a protected asset that medical creditors or bankruptcy courts cannot seize.
+4. Support: Jim is meeting with Randy on Saturday and plans to visit Rhonda in the hospital soon.
+
+---
+
