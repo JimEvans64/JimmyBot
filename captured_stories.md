@@ -20,3 +20,11 @@ Comprehensive update on Randy and Rhonda Branson (34-year tenants/friends, Hines
 
 ---
 
+## Interactive Video Avatar Upgrade Roadmap (Simli Test Bench) — Shared by Jim Evans (Creator / The Human Version)
+- **Captured:** 2026-12-10 08:28 PM CST
+- **Era / Context:** December 2026
+
+Jim and Jimmybot outlined the development roadmap for upgrading Jimmybot into an interactive, real-time talking, listening, and reacting avatar. Jim plans to use a hosted, low-cost platform (evaluating Simli for sub-second WebRTC streaming from a single portrait, alongside HeyGen and D-ID). The visual model will start from a still photograph of a younger Jim (such as the Central High teaching era or 2012 campaign portrait). The implementation strategy follows a breadboard approach: build a simple, standalone web test-bench first to dial in audio latency and lip-sync fidelity before embedding the widget or component onto the main personal site.
+
+---
+
