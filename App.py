@@ -1,5 +1,6 @@
 import base64
 from datetime import datetime
+import json
 import os
 import re
 from typing import Optional
@@ -9,6 +10,7 @@ from google import genai
 from google.genai import types
 import requests
 import streamlit as st
+import streamlit.components.v1 as components
 
 # ==========================================
 # 1. API & GITHUB CONFIGURATION (STREAMLIT SECRETS)
@@ -16,6 +18,8 @@ import streamlit as st
 GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 ELEVENLABS_API_KEY = st.secrets["ELEVENLABS_API_KEY"]
 GITHUB_TOKEN = st.secrets.get("GITHUB_TOKEN", "")
+SIMLI_API_KEY = st.secrets.get("SIMLI_API_KEY", "")
+SIMLI_FACE_ID = st.secrets.get("SIMLI_FACE_ID", "9fcd5739-bf66-49a5-b525-d02d7f0bc2fc")
 
 VOICE_ID = "4ezS5THHJxyoqIHUs9q7"
 GITHUB_REPO = "JimEvans64/jimmybot"
@@ -156,7 +160,7 @@ def save_interview_story(
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
-def clean_for_speech(text):
+def clean_for_speech(text: str) -> str:
     clean = re.sub(
         r"\[(?:View Photo:\s*)?([^\]]+)\]\(https?://[^\)]+\)", r"\1", text
     )
@@ -165,12 +169,96 @@ def clean_for_speech(text):
     return clean.strip()
 
 
-def load_text_file(filename):
+@st.cache_data
+def load_text_file(filename: str) -> str:
     filepath = os.path.join(BASE_DIR, filename)
     if os.path.exists(filepath):
         with open(filepath, "r", encoding="utf-8") as f:
             return f.read()
     return ""
+
+
+def create_simli_session_token() -> str:
+    resp = requests.post(
+        "https://api.simli.ai/compose/token",
+        headers={
+            "x-simli-api-key": SIMLI_API_KEY,
+            "Content-Type": "application/json",
+        },
+        json={
+            "faceId": SIMLI_FACE_ID,
+            "handleSilence": True,
+            "maxSessionLength": 120,
+            "maxIdleTime": 30,
+        },
+        timeout=15,
+    )
+    resp.raise_for_status()
+    return resp.json()["session_token"]
+
+
+def render_simli_avatar(session_token: str, pcm_bytes: bytes) -> None:
+    audio_b64 = base64.b64encode(pcm_bytes).decode("utf-8")
+    html_code = f"""
+    <div style="display:flex; flex-direction:column; align-items:center; font-family:sans-serif;">
+      <video id="simli_video" autoplay playsinline style="width:100%; max-width:420px; border-radius:12px; background:#111;"></video>
+      <audio id="simli_audio" autoplay></audio>
+      <div style="display:flex; align-items:center; gap:10px; margin-top:6px;">
+        <span id="status" style="font-size:0.85rem; color:#aaa;">Connecting Hank...</span>
+        <button id="stop_btn" style="padding:4px 10px; border-radius:6px; border:none; background:#d9534f; color:white; font-size:0.8rem; cursor:pointer;">
+          End Avatar
+        </button>
+      </div>
+    </div>
+
+    <script type="module">
+      import {{ SimliClient, LogLevel }} from "https://esm.sh/simli-client@latest";
+
+      const statusEl = document.getElementById("status");
+      const videoEl = document.getElementById("simli_video");
+      const audioEl = document.getElementById("simli_audio");
+      const stopBtn = document.getElementById("stop_btn");
+
+      const client = new SimliClient(
+        {json.dumps(session_token)},
+        videoEl,
+        audioEl,
+        null,
+        LogLevel.ERROR
+      );
+
+      stopBtn.onclick = async () => {{
+        await client.stop();
+        statusEl.textContent = "Avatar stopped.";
+      }};
+
+      client.on("stop", () => {{
+        statusEl.textContent = "Session ended.";
+      }});
+
+      client.on("error", (err) => {{
+        statusEl.textContent = "Avatar error: " + err;
+      }});
+
+      async function run() {{
+        try {{
+          await client.start();
+          statusEl.textContent = "Speaking...";
+          const binaryStr = atob("{audio_b64}");
+          const bytes = new Uint8Array(binaryStr.length);
+          for (let i = 0; i < binaryStr.length; i++) {{
+            bytes[i] = binaryStr.charCodeAt(i);
+          }}
+          client.sendAudioData(bytes);
+        }} catch (e) {{
+          statusEl.textContent = "Failed to connect: " + e;
+        }}
+      }}
+
+      run();
+    </script>
+    """
+    components.html(html_code, height=480)
 
 
 system_instructions_content = load_text_file("system_instructions.txt")
@@ -197,7 +285,6 @@ MASTER_SYSTEM_PROMPT = f"""
 {archive_content}
 """
 
-# Configure Gemini 3.8 Flash with Python tools AND live Google Search
 GEMINI_CONFIG = types.GenerateContentConfig(
     system_instruction=MASTER_SYSTEM_PROMPT,
     tools=[
@@ -215,12 +302,10 @@ st.set_page_config(page_title="Jimmybot Voice", page_icon="🎙️")
 st.markdown(
     """
    <style>
-/* Hide Streamlit's top toolbar so scrolled text doesn't tuck behind it */
 header[data-testid="stHeader"] {
     display: none !important;
 }
 
-/* Reclaim Streamlit's oversized top and bottom padding */
 .block-container {
     padding-top: 0.45rem !important;
     padding-bottom: 0.45rem !important;
@@ -229,13 +314,11 @@ header[data-testid="stHeader"] {
     max-width: 100% !important;
 }
 
-/* Let ONLY Streamlit's main view container scroll cleanly on Android/iOS */
 [data-testid="stAppViewContainer"] {
     overflow-y: auto !important;
     -webkit-overflow-scrolling: touch !important;
 }
 
-/* Force the title and Voice toggle to stay on ONE horizontal line on phones */
 [data-testid="stHorizontalBlock"] {
     flex-wrap: nowrap !important;
     align-items: center !important;
@@ -253,7 +336,6 @@ header[data-testid="stHeader"] {
     min-width: fit-content !important;
 }
 
-/* Keep the title compact so it never wraps onto two lines on narrow screens */
 h1 {
     font-size: 1.2rem !important;
     margin-top: 0 !important;
@@ -263,14 +345,12 @@ h1 {
     white-space: nowrap !important;
 }
 
-/* Hide subtitle caption on phone screens to save vertical reading room */
 @media (max-width: 640px) {
     [data-testid="stCaptionContainer"] {
         display: none !important;
     }
 }
 
-/* Tighten chat message bubbles and bottom input bar */
 [data-testid="stChatMessage"] {
     padding: 0.35rem 0.5rem !important;
     margin-bottom: 0.25rem !important;
@@ -285,14 +365,19 @@ h1 {
     unsafe_allow_html=True,
 )
 
-header_col, voice_col = st.columns([3, 1])
+header_col, mode_col = st.columns([2, 2])
 with header_col:
     st.title("🎙️ Jimmybot")
     st.caption(
         "Pull up a chair—visit with Jim, share a story, or ask a question."
     )
-with voice_col:
-    voice_enabled = st.toggle("🔊 Voice", value=False)
+with mode_col:
+    output_mode = st.selectbox(
+        "Output",
+        options=["Text Only", "🔊 Voice", "🧑 Avatar"],
+        index=0,
+        label_visibility="collapsed",
+    )
 
 if not os.path.exists(os.path.join(BASE_DIR, "system_instructions.txt")):
     st.warning(
@@ -323,42 +408,86 @@ if "chat_session" not in st.session_state:
         config=GEMINI_CONFIG,
     )
 
+if "last_audio_hash" not in st.session_state:
+    st.session_state.last_audio_hash = None
+
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
         st.markdown(message["content"])
 
-user_input = st.chat_input("Say hello or tell Jim what's on your mind...")
+# Optional direct microphone input (works with your Maybesta mic)
+mic_audio = st.audio_input("🎤 Speak to Jim", label_visibility="collapsed")
+typed_input = st.chat_input("Say hello or tell Jim what's on your mind...")
 
-if user_input:
-    st.session_state.messages.append({"role": "user", "content": user_input})
+audio_part = None
+user_display_text = None
+
+if mic_audio is not None:
+    raw_mic_bytes = mic_audio.getvalue()
+    mic_hash = hash(raw_mic_bytes)
+    if mic_hash != st.session_state.last_audio_hash:
+        st.session_state.last_audio_hash = mic_hash
+        user_display_text = "🎤 *(Voice message)*"
+        audio_part = types.Part.from_bytes(
+            data=raw_mic_bytes,
+            mime_type=mic_audio.type or "audio/wav",
+        )
+elif typed_input:
+    user_display_text = typed_input
+
+if user_display_text:
+    st.session_state.messages.append({"role": "user", "content": user_display_text})
     with st.chat_message("user"):
-        st.markdown(user_input)
+        st.markdown(user_display_text)
 
     current_time_str = datetime.now(LOCAL_TZ).strftime(
         "%A, %B %d, %Y at %I:%M %p %Z"
     )
-    prompt_with_time = (
-        f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
-        f"User question: {user_input}"
-    )
+
+    if audio_part is not None:
+        message_payload = [
+            f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
+            "Listen to the visitor's spoken audio message and reply naturally as Jim.",
+            audio_part,
+        ]
+    else:
+        message_payload = (
+            f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
+            f"User question: {typed_input}"
+        )
 
     with st.chat_message("assistant"):
         with st.spinner("Thinking..."):
-            response = st.session_state.chat_session.send_message(prompt_with_time)
+            response = st.session_state.chat_session.send_message(message_payload)
             bot_text = response.text
             st.markdown(bot_text)
 
-        if voice_enabled:
+        if output_mode == "🔊 Voice":
             with st.spinner("Generating voice..."):
                 spoken_text = clean_for_speech(bot_text)
-
                 audio_generator = eleven_client.text_to_speech.convert(
                     text=spoken_text,
                     voice_id=VOICE_ID,
                     model_id="eleven_multilingual_v2",
                 )
+                st.audio(b"".join(audio_generator), format="audio/mp3", autoplay=True)
 
-                audio_bytes = b"".join(audio_generator)
-                st.audio(audio_bytes, format="audio/mp3", autoplay=True)
+        elif output_mode == "🧑 Avatar":
+            if not SIMLI_API_KEY:
+                st.error("SIMLI_API_KEY is missing from Streamlit Secrets.")
+            else:
+                with st.spinner("Connecting Hank & generating voice..."):
+                    try:
+                        spoken_text = clean_for_speech(bot_text)
+                        session_token = create_simli_session_token()
+                        audio_generator = eleven_client.text_to_speech.convert(
+                            text=spoken_text,
+                            voice_id=VOICE_ID,
+                            model_id="eleven_multilingual_v2",
+                            output_format="pcm_16000",
+                        )
+                        render_simli_avatar(session_token, b"".join(audio_generator))
+                    except Exception as exc:
+                        st.error(f"Avatar error: {exc}")
 
     st.session_state.messages.append({"role": "assistant", "content": bot_text})
