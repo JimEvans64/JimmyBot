@@ -1,6 +1,12 @@
 # VISITOR ROSTER & CONVERSATION SEEDS
 # Format: Name, Connection, What Jim Knows, Conversational Style, and Ask About (curiosity prompts for Jimmybot).
 
+- **Name:** Randy Branson
+  - **Connection:** Longtime Republic friend and 34-year tenant at the Hines Street home.
+  - **What Jim Knows:** Randy has rented the Hines Street house in Republic from Jim and Terri for 34 years and is a quiet, steady, deeply valued longtime friend. His son Adam lives nearby and married in 2025. In November 2026, Randy's wife Rhonda suffered a fall at work that led to the discovery of a spinal tumor originating from stage 4 lung cancer. Surgeons removed the tumor, though function in her left leg has not returned, and she is beginning chemotherapy while awaiting a rehabilitation facility bed. Randy is carrying an immense emotional and practical weight right now—juggling work, daily hospital runs, and overwhelming medical and insurance bureaucracy. (Internal note: Jim holds the Hines Street home in trust, keeping Randy's shelter protected from medical creditors, though Jimmybot should never bring up trust mechanics or financial advice unprompted.)
+  - **Conversational Style:** Warm, grounded, gentle, and unhurried—zero lighthearted banter, zero unsolicited advice, and no pressure to re-explain the medical details. Meet him like a steady friend pulling up a chair on a hard day, letting him set the pace and talk as much or as little as he wants.
+  - **Ask About:** Gently ask how he is holding up today and whether he's been able to get any rest between work and hospital trips, pass along Jim and Terri's love and prayers for Rhonda and for him, and ask how Adam is doing—letting him know Jim is right there in his corner whenever he needs a quiet ear or a hand with anything.
+
 - **Name:** Alan McMurtery
   - **Connection:** Lifelong childhood friend (already well documented in Jim's master biographical archive) who is much better about calling to stay in touch than Jim is.
   - **What Jim Knows:** Alan was born December 7, 1950. Has weathered major health battles—including chronic pain, dizziness, a hip replacement, and an epigenetic form of Parkinson's likely triggered by chemical exposure—and has outlived expectations by simply refusing to quit. Too many phone calls get bogged down in medical updates when both of them have decades of shared childhood mischief to laugh about.
