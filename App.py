@@ -25,9 +25,8 @@ GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 ELEVENLABS_API_KEY = st.secrets["ELEVENLABS_API_KEY"]
 GITHUB_TOKEN = st.secrets.get("GITHUB_TOKEN", "")
 SIMLI_API_KEY = st.secrets.get("SIMLI_API_KEY", "")
-SIMLI_FACE_ID = st.secrets.get(
-    "SIMLI_FACE_ID", "9fcd5739-bf66-49a5-b525-d02d7f0bc2fc"
-)
+SIMLI_FACE_ID = st.secrets.get("SIMLI_FACE_ID") or "9fcd5739-bf66-49a5-b525-d02d7f0bc2fc"
+SIMLI_BACKGROUND_ID = st.secrets.get("SIMLI_BACKGROUND_ID", "")
 
 VOICE_ID = "4ezS5THHJxyoqIHUs9q7"
 GITHUB_REPO = "JimEvans64/jimmybot"
@@ -229,6 +228,8 @@ def create_simli_session_token() -> str:
         "maxIdleTime": 60,
         "model": "trinity-2",
     }
+    if SIMLI_BACKGROUND_ID:
+        payload["background_id"] = SIMLI_BACKGROUND_ID
     resp = requests.post(
         "https://api.simli.ai/compose/token",
         headers=headers,
