@@ -444,17 +444,24 @@ with right_col:
             with st.chat_message(message["role"]):
                 st.markdown(message["content"])
 
-    # Inline typed fallback right under the chat box
-    with st.form("typed_form", clear_on_submit=True):
-        txt_col, btn_col = st.columns([4, 1])
-        with txt_col:
-            typed_input = st.text_input(
-                "Message",
-                placeholder="Or type a message to Jim...",
-                label_visibility="collapsed",
-            )
-        with btn_col:
-            send_clicked = st.form_submit_button("Send", use_container_width=True)
+    # Inline typed fallback right under the chat box (Enter or Send both work)
+    def handle_typed_submit():
+        text_val = st.session_state.get("typed_box", "").strip()
+        if text_val:
+            st.session_state.pending_text = text_val
+            st.session_state.typed_box = ""
+
+    txt_col, btn_col = st.columns([4, 1])
+    with txt_col:
+        st.text_input(
+            "Message",
+            key="typed_box",
+            placeholder="Or type a message to Jim and press Enter...",
+            label_visibility="collapsed",
+            on_change=handle_typed_submit,
+        )
+    with btn_col:
+        st.button("Send", use_container_width=True, on_click=handle_typed_submit)
 
 audio_part = None
 user_display_text = None
@@ -469,58 +476,5 @@ if mic_audio is not None:
             data=raw_mic_bytes,
             mime_type=mic_audio.type or "audio/wav",
         )
-elif send_clicked and typed_input.strip():
-    user_display_text = typed_input.strip()
-
-if user_display_text:
-    st.session_state.messages.append({"role": "user", "content": user_display_text})
-    with chat_box:
-        with st.chat_message("user"):
-            st.markdown(user_display_text)
-
-    current_time_str = datetime.now(LOCAL_TZ).strftime(
-        "%A, %B %d, %Y at %I:%M %p %Z"
-    )
-
-    if audio_part is not None:
-        message_payload = [
-            f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
-            "Listen carefully to the visitor's spoken audio message and reply naturally as Jim.",
-            audio_part,
-        ]
-    else:
-        message_payload = (
-            f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
-            f"User question: {user_display_text}"
-        )
-
-    with chat_box:
-        with st.chat_message("assistant"):
-            with st.spinner("Thinking..."):
-                response = st.session_state.chat_session.send_message(message_payload)
-                bot_text = response.text
-                st.markdown(bot_text)
-
-            if output_mode == "🔊 Voice":
-                with st.spinner("Generating voice..."):
-                    spoken_text = clean_for_speech(bot_text)
-                    audio_generator = eleven_client.text_to_speech.convert(
-                        text=spoken_text,
-                        voice_id=VOICE_ID,
-                        model_id="eleven_multilingual_v2",
-                    )
-                    st.audio(
-                        b"".join(audio_generator), format="audio/mp3", autoplay=True
-                    )
-
-            elif output_mode == "🧑 Avatar" and SIMLI_API_KEY:
-                with st.spinner("Sending reply to Hank..."):
-                    try:
-                        pcm_data = generate_elevenlabs_pcm(bot_text)
-                        token = create_simli_session_token()
-                        with avatar_stage:
-                            render_pinned_avatar(token, pcm_data)
-                    except Exception as exc:
-                        st.error(f"Avatar error: {exc}")
-
-    st.session_state.messages.append({"role": "assistant", "content": bot_text})
+elif st.session_state.get("pending_text"):
+    user_display_text = st.session_state.pop("pending_text")
