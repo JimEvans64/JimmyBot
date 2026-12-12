@@ -188,8 +188,8 @@ def create_simli_session_token() -> str:
         json={
             "faceId": SIMLI_FACE_ID,
             "handleSilence": True,
-            "maxSessionLength": 120,
-            "maxIdleTime": 30,
+            "maxSessionLength": 180,
+            "maxIdleTime": 60,
         },
         timeout=15,
     )
@@ -197,15 +197,15 @@ def create_simli_session_token() -> str:
     return resp.json()["session_token"]
 
 
-def render_simli_avatar(session_token: str, pcm_bytes: bytes) -> None:
-    audio_b64 = base64.b64encode(pcm_bytes).decode("utf-8")
+def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) -> None:
+    audio_b64 = base64.b64encode(pcm_bytes).decode("utf-8") if pcm_bytes else ""
     html_code = f"""
-    <div style="display:flex; flex-direction:column; align-items:center; font-family:sans-serif;">
-      <video id="simli_video" autoplay playsinline style="width:100%; max-width:420px; border-radius:12px; background:#111;"></video>
+    <div style="display:flex; flex-direction:column; align-items:center; font-family:sans-serif; background:#0e1117; padding:6px; border-radius:12px;">
+      <video id="simli_video" autoplay playsinline style="width:100%; max-width:340px; max-height:240px; object-fit:cover; border-radius:10px; background:#111;"></video>
       <audio id="simli_audio" autoplay></audio>
-      <div style="display:flex; align-items:center; gap:10px; margin-top:6px;">
-        <span id="status" style="font-size:0.85rem; color:#aaa;">Connecting Hank...</span>
-        <button id="stop_btn" style="padding:4px 10px; border-radius:6px; border:none; background:#d9534f; color:white; font-size:0.8rem; cursor:pointer;">
+      <div style="display:flex; align-items:center; gap:10px; margin-top:4px;">
+        <span id="status" style="font-size:0.8rem; color:#aaa;">Hank ready</span>
+        <button id="stop_btn" style="padding:3px 10px; border-radius:6px; border:none; background:#d9534f; color:white; font-size:0.75rem; cursor:pointer;">
           End Avatar
         </button>
       </div>
@@ -243,13 +243,18 @@ def render_simli_avatar(session_token: str, pcm_bytes: bytes) -> None:
       async function run() {{
         try {{
           await client.start();
-          statusEl.textContent = "Speaking...";
-          const binaryStr = atob("{audio_b64}");
-          const bytes = new Uint8Array(binaryStr.length);
-          for (let i = 0; i < binaryStr.length; i++) {{
-            bytes[i] = binaryStr.charCodeAt(i);
+          const b64 = "{audio_b64}";
+          if (b64.length > 0) {{
+            statusEl.textContent = "Speaking...";
+            const binaryStr = atob(b64);
+            const bytes = new Uint8Array(binaryStr.length);
+            for (let i = 0; i < binaryStr.length; i++) {{
+              bytes[i] = binaryStr.charCodeAt(i);
+            }}
+            client.sendAudioData(bytes);
+          }} else {{
+            statusEl.textContent = "Listening — click mic below to talk";
           }}
-          client.sendAudioData(bytes);
         }} catch (e) {{
           statusEl.textContent = "Failed to connect: " + e;
         }}
@@ -258,7 +263,7 @@ def render_simli_avatar(session_token: str, pcm_bytes: bytes) -> None:
       run();
     </script>
     """
-    components.html(html_code, height=480)
+    components.html(html_code, height=285)
 
 
 system_instructions_content = load_text_file("system_instructions.txt")
@@ -314,11 +319,6 @@ header[data-testid="stHeader"] {
     max-width: 100% !important;
 }
 
-[data-testid="stAppViewContainer"] {
-    overflow-y: auto !important;
-    -webkit-overflow-scrolling: touch !important;
-}
-
 [data-testid="stHorizontalBlock"] {
     flex-wrap: nowrap !important;
     align-items: center !important;
@@ -365,6 +365,7 @@ h1 {
     unsafe_allow_html=True,
 )
 
+# --- TOP HEADER BAR ---
 header_col, mode_col = st.columns([2, 2])
 with header_col:
     st.title("🎙️ Jimmybot")
@@ -379,18 +380,7 @@ with mode_col:
         label_visibility="collapsed",
     )
 
-if not os.path.exists(os.path.join(BASE_DIR, "system_instructions.txt")):
-    st.warning(
-        "⚠️ Warning: 'system_instructions.txt' not found in this folder."
-        " Running with fallback persona."
-    )
-
-if not archive_content:
-    st.warning(
-        "⚠️ Warning: 'jimmybot_master_archive.txt' not found in this folder."
-        " Jimmybot is running with basic memory."
-    )
-
+# --- SESSION STATE INIT ---
 if "messages" not in st.session_state:
     st.session_state.messages = [
         {
@@ -411,13 +401,35 @@ if "chat_session" not in st.session_state:
 if "last_audio_hash" not in st.session_state:
     st.session_state.last_audio_hash = None
 
-for message in st.session_state.messages:
-    with st.chat_message(message["role"]):
-        st.markdown(message["content"])
+if "latest_pcm_bytes" not in st.session_state:
+    st.session_state.latest_pcm_bytes = None
 
-# Optional direct microphone input (works with your Maybesta mic)
-mic_audio = st.audio_input("🎤 Speak to Jim", label_visibility="collapsed")
-typed_input = st.chat_input("Say hello or tell Jim what's on your mind...")
+# --- PINNED STAGE AT TOP (NEVER SCROLLS OFF SCREEN) ---
+avatar_stage = st.empty()
+if output_mode == "🧑 Avatar":
+    if not SIMLI_API_KEY:
+        st.error("SIMLI_API_KEY is missing from Streamlit Secrets.")
+    else:
+        try:
+            token = create_simli_session_token()
+            with avatar_stage.container():
+                render_pinned_avatar(token, st.session_state.latest_pcm_bytes)
+        except Exception as exc:
+            st.error(f"Could not connect Hank: {exc}")
+
+# --- PROMINENT MIC INPUT BAR RIGHT UNDER HANK ---
+mic_audio = st.audio_input("🎤 Click the microphone to talk to Jim, then click stop to send")
+
+# --- SCROLLABLE CHAT CONTAINER (CONVERSATION SCROLLS INSIDE HERE) ---
+chat_height = 240 if output_mode == "🧑 Avatar" else 440
+chat_box = st.container(height=chat_height)
+with chat_box:
+    for message in st.session_state.messages:
+        with st.chat_message(message["role"]):
+            st.markdown(message["content"])
+
+# --- BOTTOM TEXT FALLBACK ---
+typed_input = st.chat_input("Or type a message to Jim...")
 
 audio_part = None
 user_display_text = None
@@ -427,7 +439,7 @@ if mic_audio is not None:
     mic_hash = hash(raw_mic_bytes)
     if mic_hash != st.session_state.last_audio_hash:
         st.session_state.last_audio_hash = mic_hash
-        user_display_text = "🎤 *(Voice message)*"
+        user_display_text = "🎤 *(Spoken message)*"
         audio_part = types.Part.from_bytes(
             data=raw_mic_bytes,
             mime_type=mic_audio.type or "audio/wav",
@@ -437,8 +449,9 @@ elif typed_input:
 
 if user_display_text:
     st.session_state.messages.append({"role": "user", "content": user_display_text})
-    with st.chat_message("user"):
-        st.markdown(user_display_text)
+    with chat_box:
+        with st.chat_message("user"):
+            st.markdown(user_display_text)
 
     current_time_str = datetime.now(LOCAL_TZ).strftime(
         "%A, %B %d, %Y at %I:%M %p %Z"
@@ -447,7 +460,7 @@ if user_display_text:
     if audio_part is not None:
         message_payload = [
             f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
-            "Listen to the visitor's spoken audio message and reply naturally as Jim.",
+            "Listen carefully to the visitor's spoken audio message and reply naturally as Jim.",
             audio_part,
         ]
     else:
@@ -456,37 +469,38 @@ if user_display_text:
             f"User question: {typed_input}"
         )
 
-    with st.chat_message("assistant"):
-        with st.spinner("Thinking..."):
-            response = st.session_state.chat_session.send_message(message_payload)
-            bot_text = response.text
-            st.markdown(bot_text)
+    with chat_box:
+        with st.chat_message("assistant"):
+            with st.spinner("Thinking..."):
+                response = st.session_state.chat_session.send_message(message_payload)
+                bot_text = response.text
+                st.markdown(bot_text)
 
-        if output_mode == "🔊 Voice":
-            with st.spinner("Generating voice..."):
-                spoken_text = clean_for_speech(bot_text)
-                audio_generator = eleven_client.text_to_speech.convert(
-                    text=spoken_text,
-                    voice_id=VOICE_ID,
-                    model_id="eleven_multilingual_v2",
-                )
-                st.audio(b"".join(audio_generator), format="audio/mp3", autoplay=True)
+            if output_mode == "🔊 Voice":
+                with st.spinner("Generating voice..."):
+                    spoken_text = clean_for_speech(bot_text)
+                    audio_generator = eleven_client.text_to_speech.convert(
+                        text=spoken_text,
+                        voice_id=VOICE_ID,
+                        model_id="eleven_multilingual_v2",
+                    )
+                    st.audio(b"".join(audio_generator), format="audio/mp3", autoplay=True)
 
-        elif output_mode == "🧑 Avatar":
-            if not SIMLI_API_KEY:
-                st.error("SIMLI_API_KEY is missing from Streamlit Secrets.")
-            else:
-                with st.spinner("Connecting Hank & generating voice..."):
+            elif output_mode == "🧑 Avatar" and SIMLI_API_KEY:
+                with st.spinner("Sending reply to Hank..."):
                     try:
                         spoken_text = clean_for_speech(bot_text)
-                        session_token = create_simli_session_token()
                         audio_generator = eleven_client.text_to_speech.convert(
                             text=spoken_text,
                             voice_id=VOICE_ID,
                             model_id="eleven_multilingual_v2",
                             output_format="pcm_16000",
                         )
-                        render_simli_avatar(session_token, b"".join(audio_generator))
+                        pcm_data = b"".join(audio_generator)
+                        st.session_state.latest_pcm_bytes = pcm_data
+                        token = create_simli_session_token()
+                        with avatar_stage.container():
+                            render_pinned_avatar(token, pcm_data)
                     except Exception as exc:
                         st.error(f"Avatar error: {exc}")
 
