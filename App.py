@@ -376,17 +376,6 @@ if "last_audio_hash" not in st.session_state:
 if "avatar_welcomed" not in st.session_state:
     st.session_state.avatar_welcomed = False
 
-if "pending_text" not in st.session_state:
-    st.session_state.pending_text = ""
-
-
-def submit_typed_text():
-    val = st.session_state.get("typed_input_box", "").strip()
-    if val:
-        st.session_state.pending_text = val
-        st.session_state.typed_input_box = ""
-
-
 # --- TOP HEADER BAR ---
 header_col, mode_col = st.columns([3, 1])
 with header_col:
@@ -405,7 +394,7 @@ with mode_col:
 if output_mode != "🧑 Avatar":
     st.session_state.avatar_welcomed = False
 
-# --- AVATAR STAGE (ONLY SHOWN IN AVATAR MODE, NEVER REMOUNTS THE MIC) ---
+# --- AVATAR STAGE (ONLY SHOWN IN AVATAR MODE) ---
 if output_mode == "🧑 Avatar":
     left_col, right_col = st.columns([1.05, 1.45], gap="medium")
     with left_col:
@@ -440,30 +429,32 @@ else:
 
 # --- SCROLLABLE CONVERSATION HISTORY (COMPACT HEIGHT SO INPUT BAR FITS ON TV) ---
 with chat_parent:
-    chat_box = st.container(height=290)
+    chat_box = st.container(height=275)
     with chat_box:
         for message in st.session_state.messages:
             with st.chat_message(message["role"]):
                 st.markdown(message["content"])
 
-# --- UNIFIED BOTTOM INPUT BAR (FIXED POSITION SO MIC NEVER ERRORS ON MODE SWITCH) ---
-mic_col, text_col, send_col = st.columns([1.4, 2.2, 0.6], gap="small")
+# --- UNIFIED BOTTOM INPUT BAR (POPOVER MIC + SINGLE FORM) ---
+mic_col, form_col = st.columns([1, 4], gap="small")
 with mic_col:
-    mic_audio = st.audio_input(
-        "Voice",
-        key="jimmybot_mic",
-        label_visibility="collapsed",
-    )
-with text_col:
-    st.text_input(
-        "Message",
-        key="typed_input_box",
-        placeholder="Type a message and press Enter...",
-        label_visibility="collapsed",
-        on_change=submit_typed_text,
-    )
-with send_col:
-    st.button("Send", use_container_width=True, on_click=submit_typed_text)
+    with st.popover("🎤 Speak", use_container_width=True):
+        mic_audio = st.audio_input(
+            "Click mic to record, click stop to send",
+            key="jimmybot_mic",
+        )
+
+with form_col:
+    with st.form("chat_form", clear_on_submit=True):
+        in_col, btn_col = st.columns([5, 1], gap="small")
+        with in_col:
+            typed_val = st.text_input(
+                "Message",
+                placeholder="Type a message and press Enter...",
+                label_visibility="collapsed",
+            )
+        with btn_col:
+            send_pressed = st.form_submit_button("Send", use_container_width=True)
 
 # --- DETECT INPUT (SINGLE SOURCE OF TRUTH, NO DUPLICATE BUBBLES) ---
 audio_part = None
@@ -482,9 +473,8 @@ if mic_audio is not None:
             mime_type=mic_audio.type or "audio/wav",
         )
 
-if not has_new_voice and st.session_state.pending_text:
-    user_display_text = st.session_state.pending_text
-    st.session_state.pending_text = ""
+if not has_new_voice and send_pressed and typed_val.strip():
+    user_display_text = typed_val.strip()
 
 # --- PROCESS & RESPOND ---
 if user_display_text:
