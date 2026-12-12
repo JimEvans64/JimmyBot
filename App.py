@@ -263,4 +263,4 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
       run();
     </script>
     """
-    components.html(html_code, height=28
+    components.html(html_code, height=285)
