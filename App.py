@@ -223,7 +223,7 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
     audio_b64 = base64.b64encode(pcm_bytes).decode("utf-8") if pcm_bytes else ""
     html_code = f"""
     <div style="display:flex; flex-direction:column; align-items:center; font-family:sans-serif; background:#0e1117; padding:8px; border-radius:12px;">
-      <video id="simli_video" autoplay playsinline style="width:100%; max-width:360px; height:250px; object-fit:cover; border-radius:10px; background:#111;"></video>
+      <video id="simli_video" autoplay playsinline style="width:100%; max-width:340px; height:240px; object-fit:cover; border-radius:10px; background:#111;"></video>
       <audio id="simli_audio" autoplay></audio>
       <div style="display:flex; align-items:center; gap:10px; margin-top:6px;">
         <span id="status" style="font-size:0.82rem; color:#aaa;">Connecting Hank...</span>
@@ -285,7 +285,7 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
       run();
     </script>
     """
-    components.html(html_code, height=300)
+    components.html(html_code, height=290)
 
 
 system_instructions_content = load_text_file("system_instructions.txt")
@@ -333,15 +333,15 @@ header[data-testid="stHeader"] {
 }
 
 .block-container {
-    padding-top: 0.45rem !important;
-    padding-bottom: 0.45rem !important;
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
     padding-left: 0.8rem !important;
     padding-right: 0.8rem !important;
     max-width: 100% !important;
 }
 
 h1 {
-    font-size: 1.35rem !important;
+    font-size: 1.3rem !important;
     margin-top: 0 !important;
     margin-bottom: 0 !important;
     padding-top: 0 !important;
@@ -350,8 +350,8 @@ h1 {
 }
 
 [data-testid="stChatMessage"] {
-    padding: 0.4rem 0.6rem !important;
-    margin-bottom: 0.3rem !important;
+    padding: 0.35rem 0.55rem !important;
+    margin-bottom: 0.25rem !important;
 }
 </style>
     """,
@@ -380,11 +380,11 @@ if "pending_text" not in st.session_state:
     st.session_state.pending_text = ""
 
 
-def handle_typed_submit():
-    text_val = st.session_state.get("typed_box", "").strip()
-    if text_val:
-        st.session_state.pending_text = text_val
-        st.session_state.typed_box = ""
+def submit_typed_text():
+    val = st.session_state.get("typed_input_box", "").strip()
+    if val:
+        st.session_state.pending_text = val
+        st.session_state.typed_input_box = ""
 
 
 # --- TOP HEADER BAR ---
@@ -405,17 +405,11 @@ with mode_col:
 if output_mode != "🧑 Avatar":
     st.session_state.avatar_welcomed = False
 
-# --- MAIN STAGE ---
+# --- AVATAR STAGE (ONLY SHOWN IN AVATAR MODE, NEVER REMOUNTS THE MIC) ---
 if output_mode == "🧑 Avatar":
-    left_col, right_col = st.columns([1.1, 1.4], gap="medium")
-else:
-    left_col = st.container()
-    right_col = left_col
-
-with left_col:
-    avatar_stage = st.empty()
-
-    if output_mode == "🧑 Avatar":
+    left_col, right_col = st.columns([1.05, 1.45], gap="medium")
+    with left_col:
+        avatar_stage = st.empty()
         if not SIMLI_API_KEY:
             st.error("SIMLI_API_KEY is missing from Streamlit Secrets.")
         elif not st.session_state.avatar_welcomed:
@@ -432,42 +426,50 @@ with left_col:
             avatar_stage.markdown(
                 """
                 <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;
-                            height:300px; background:#0e1117; border-radius:12px; color:#aaa; font-family:sans-serif;">
+                            height:290px; background:#0e1117; border-radius:12px; color:#aaa; font-family:sans-serif;">
                   <div style="font-size:2.2rem; margin-bottom:6px;">🧑</div>
-                  <div style="font-size:0.9rem;">Hank is listening — speak into the mic below</div>
+                  <div style="font-size:0.9rem;">Hank is listening — speak or type below</div>
                 </div>
                 """,
                 unsafe_allow_html=True,
             )
+    chat_parent = right_col
+else:
+    avatar_stage = None
+    chat_parent = st.container()
 
-    mic_audio = st.audio_input(
-        "🎤 Click mic to speak, then click stop to send"
-    )
-
-with right_col:
-    chat_box = st.container(height=340)
+# --- SCROLLABLE CONVERSATION HISTORY (COMPACT HEIGHT SO INPUT BAR FITS ON TV) ---
+with chat_parent:
+    chat_box = st.container(height=290)
     with chat_box:
         for message in st.session_state.messages:
             with st.chat_message(message["role"]):
                 st.markdown(message["content"])
 
-    txt_col, btn_col = st.columns([4, 1])
-    with txt_col:
-        st.text_input(
-            "Message",
-            key="typed_box",
-            placeholder="Or type a message to Jim and press Enter...",
-            label_visibility="collapsed",
-            on_change=handle_typed_submit,
-        )
-    with btn_col:
-        st.button("Send", use_container_width=True, on_click=handle_typed_submit)
+# --- UNIFIED BOTTOM INPUT BAR (FIXED POSITION SO MIC NEVER ERRORS ON MODE SWITCH) ---
+mic_col, text_col, send_col = st.columns([1.4, 2.2, 0.6], gap="small")
+with mic_col:
+    mic_audio = st.audio_input(
+        "Voice",
+        key="jimmybot_mic",
+        label_visibility="collapsed",
+    )
+with text_col:
+    st.text_input(
+        "Message",
+        key="typed_input_box",
+        placeholder="Type a message and press Enter...",
+        label_visibility="collapsed",
+        on_change=submit_typed_text,
+    )
+with send_col:
+    st.button("Send", use_container_width=True, on_click=submit_typed_text)
 
-# --- INPUT DETECTION (VOICE AND TEXT BOTH WORK INDEPENDENTLY) ---
+# --- DETECT INPUT (SINGLE SOURCE OF TRUTH, NO DUPLICATE BUBBLES) ---
 audio_part = None
 user_display_text = None
-
 has_new_voice = False
+
 if mic_audio is not None:
     raw_mic_bytes = mic_audio.getvalue()
     mic_hash = hash(raw_mic_bytes)
@@ -487,6 +489,8 @@ if not has_new_voice and st.session_state.pending_text:
 # --- PROCESS & RESPOND ---
 if user_display_text:
     st.session_state.messages.append({"role": "user", "content": user_display_text})
+
+    # Render user bubble once inside chat_box
     with chat_box:
         with st.chat_message("user"):
             st.markdown(user_display_text)
@@ -526,7 +530,7 @@ if user_display_text:
                         b"".join(audio_generator), format="audio/mp3", autoplay=True
                     )
 
-            elif output_mode == "🧑 Avatar" and SIMLI_API_KEY:
+            elif output_mode == "🧑 Avatar" and SIMLI_API_KEY and avatar_stage is not None:
                 with st.spinner("Sending reply to Hank..."):
                     try:
                         pcm_data = generate_elevenlabs_pcm(bot_text)
