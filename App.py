@@ -5,6 +5,7 @@ import os
 import re
 from typing import Optional
 from zoneinfo import ZoneInfo
+from elevenlabs import VoiceSettings
 from elevenlabs.client import ElevenLabs
 from google import genai
 from google.genai import types
@@ -36,6 +37,14 @@ LOCAL_TZ = ZoneInfo("America/Chicago")
 WELCOME_TEXT = (
     "Hey there—pull up a chair. I'm Jim. What's your name, and"
     " what's been keeping you busy lately?"
+)
+
+# Tuned for warm, natural storytelling inflection while preserving Jim's voice timbre
+JIM_VOICE_SETTINGS = VoiceSettings(
+    stability=0.45,
+    similarity_boost=0.80,
+    style=0.40,
+    use_speaker_boost=True,
 )
 
 client = genai.Client(api_key=GEMINI_API_KEY)
@@ -172,11 +181,18 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
 def clean_for_speech(text: str) -> str:
+    # Convert markdown links to spoken label
     clean = re.sub(
         r"\[(?:View Photo:\s*)?([^\]]+)\]\(https?://[^\)]+\)", r"\1", text
     )
+    # Remove bare URLs and markdown bullets/asterisks
     clean = re.sub(r"https?://\S+", "", clean)
-    clean = clean.replace("*", "")
+    clean = re.sub(r"^\s*[-*•]\s+", "", clean, flags=re.MULTILINE)
+    clean = clean.replace("*", "").replace("#", "")
+    # Turn em-dashes and paragraph breaks into natural breath pauses
+    clean = clean.replace("—", ", ")
+    clean = re.sub(r"\n{2,}", ". ", clean)
+    clean = re.sub(r"\s+", " ", clean)
     return clean.strip()
 
 
@@ -189,32 +205,57 @@ def load_text_file(filename: str) -> str:
     return ""
 
 
-def generate_elevenlabs_pcm(text: str) -> bytes:
+def generate_elevenlabs_audio(
+    text: str,
+    output_format: str = "mp3_44100_128",
+    stability: float = 0.45,
+    similarity_boost: float = 0.80,
+    style: float = 0.40,
+) -> bytes:
     spoken_text = clean_for_speech(text)
+    settings = VoiceSettings(
+        stability=stability,
+        similarity_boost=similarity_boost,
+        style=style,
+        use_speaker_boost=True,
+    )
     audio_generator = eleven_client.text_to_speech.convert(
         text=spoken_text,
         voice_id=VOICE_ID,
         model_id="eleven_multilingual_v2",
-        output_format="pcm_16000",
+        output_format=output_format,
+        voice_settings=settings,
     )
     return b"".join(audio_generator)
 
 
 def create_simli_session_token() -> str:
+    headers = {
+        "x-simli-api-key": SIMLI_API_KEY,
+        "Content-Type": "application/json",
+    }
+    payload = {
+        "faceId": SIMLI_FACE_ID,
+        "handleSilence": True,
+        "maxSessionLength": 180,
+        "maxIdleTime": 60,
+        "model": "trinity-2",
+    }
     resp = requests.post(
         "https://api.simli.ai/compose/token",
-        headers={
-            "x-simli-api-key": SIMLI_API_KEY,
-            "Content-Type": "application/json",
-        },
-        json={
-            "faceId": SIMLI_FACE_ID,
-            "handleSilence": True,
-            "maxSessionLength": 180,
-            "maxIdleTime": 60,
-        },
+        headers=headers,
+        json=payload,
         timeout=15,
     )
+    # Fallback without explicit model key if Simli endpoint rejects model field
+    if resp.status_code == 400 or resp.status_code == 422:
+        payload.pop("model", None)
+        resp = requests.post(
+            "https://api.simli.ai/compose/token",
+            headers=headers,
+            json=payload,
+            timeout=15,
+        )
     resp.raise_for_status()
     return resp.json()["session_token"]
 
@@ -226,7 +267,7 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
       <video id="simli_video" autoplay playsinline style="width:100%; max-width:340px; height:240px; object-fit:cover; border-radius:10px; background:#111;"></video>
       <audio id="simli_audio" autoplay></audio>
       <div style="display:flex; align-items:center; gap:10px; margin-top:6px;">
-        <span id="status" style="font-size:0.82rem; color:#aaa;">Connecting Hank...</span>
+        <span id="status" style="font-size:0.82rem; color:#aaa;">Connecting...</span>
         <button id="stop_btn" style="padding:3px 10px; border-radius:6px; border:none; background:#d9534f; color:white; font-size:0.75rem; cursor:pointer;">
           End Avatar
         </button>
@@ -377,7 +418,7 @@ if "avatar_welcomed" not in st.session_state:
     st.session_state.avatar_welcomed = False
 
 # --- TOP HEADER BAR ---
-header_col, mode_col = st.columns([3, 1])
+header_col, mode_col, tune_col = st.columns([2.6, 1.0, 0.7], gap="small")
 with header_col:
     st.title("🎙️ Jimmybot")
     st.caption(
@@ -390,6 +431,29 @@ with mode_col:
         index=0,
         label_visibility="collapsed",
     )
+with tune_col:
+    with st.popover("🎚️ Voice", use_container_width=True):
+        voice_stability = st.slider(
+            "Stability (lower = livelier)",
+            min_value=0.20,
+            max_value=0.85,
+            value=0.45,
+            step=0.05,
+        )
+        voice_style = st.slider(
+            "Warmth / Style",
+            min_value=0.0,
+            max_value=0.80,
+            value=0.40,
+            step=0.05,
+        )
+        voice_similarity = st.slider(
+            "Voice Match",
+            min_value=0.50,
+            max_value=1.0,
+            value=0.80,
+            step=0.05,
+        )
 
 if output_mode != "🧑 Avatar":
     st.session_state.avatar_welcomed = False
@@ -403,21 +467,27 @@ if output_mode == "🧑 Avatar":
             st.error("SIMLI_API_KEY is missing from Streamlit Secrets.")
         elif not st.session_state.avatar_welcomed:
             st.session_state.avatar_welcomed = True
-            with st.spinner("Waking up Hank..."):
+            with st.spinner("Waking up Jim..."):
                 try:
-                    welcome_pcm = generate_elevenlabs_pcm(WELCOME_TEXT)
+                    welcome_pcm = generate_elevenlabs_audio(
+                        WELCOME_TEXT,
+                        output_format="pcm_16000",
+                        stability=voice_stability,
+                        similarity_boost=voice_similarity,
+                        style=voice_style,
+                    )
                     token = create_simli_session_token()
                     with avatar_stage:
                         render_pinned_avatar(token, welcome_pcm)
                 except Exception as exc:
-                    st.error(f"Could not start Hank: {exc}")
+                    st.error(f"Could not start avatar: {exc}")
         else:
             avatar_stage.markdown(
                 """
                 <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;
                             height:290px; background:#0e1117; border-radius:12px; color:#aaa; font-family:sans-serif;">
                   <div style="font-size:2.2rem; margin-bottom:6px;">🧑</div>
-                  <div style="font-size:0.9rem;">Hank is listening — speak or type below</div>
+                  <div style="font-size:0.9rem;">Avatar is listening — speak or type below</div>
                 </div>
                 """,
                 unsafe_allow_html=True,
@@ -427,7 +497,7 @@ else:
     avatar_stage = None
     chat_parent = st.container()
 
-# --- SCROLLABLE CONVERSATION HISTORY (COMPACT HEIGHT SO INPUT BAR FITS ON TV) ---
+# --- SCROLLABLE CONVERSATION HISTORY ---
 with chat_parent:
     chat_box = st.container(height=275)
     with chat_box:
@@ -435,7 +505,7 @@ with chat_parent:
             with st.chat_message(message["role"]):
                 st.markdown(message["content"])
 
-# --- UNIFIED BOTTOM INPUT BAR (POPOVER MIC + SINGLE FORM) ---
+# --- UNIFIED BOTTOM INPUT BAR ---
 mic_col, form_col = st.columns([1, 4], gap="small")
 with mic_col:
     with st.popover("🎤 Speak", use_container_width=True):
@@ -456,7 +526,7 @@ with form_col:
         with btn_col:
             send_pressed = st.form_submit_button("Send", use_container_width=True)
 
-# --- DETECT INPUT (SINGLE SOURCE OF TRUTH, NO DUPLICATE BUBBLES) ---
+# --- DETECT INPUT ---
 audio_part = None
 user_display_text = None
 has_new_voice = False
@@ -480,7 +550,6 @@ if not has_new_voice and send_pressed and typed_val.strip():
 if user_display_text:
     st.session_state.messages.append({"role": "user", "content": user_display_text})
 
-    # Render user bubble once inside chat_box
     with chat_box:
         with st.chat_message("user"):
             st.markdown(user_display_text)
@@ -510,20 +579,25 @@ if user_display_text:
 
             if output_mode == "🔊 Voice":
                 with st.spinner("Generating voice..."):
-                    spoken_text = clean_for_speech(bot_text)
-                    audio_generator = eleven_client.text_to_speech.convert(
-                        text=spoken_text,
-                        voice_id=VOICE_ID,
-                        model_id="eleven_multilingual_v2",
+                    mp3_bytes = generate_elevenlabs_audio(
+                        bot_text,
+                        output_format="mp3_44100_128",
+                        stability=voice_stability,
+                        similarity_boost=voice_similarity,
+                        style=voice_style,
                     )
-                    st.audio(
-                        b"".join(audio_generator), format="audio/mp3", autoplay=True
-                    )
+                    st.audio(mp3_bytes, format="audio/mp3", autoplay=True)
 
             elif output_mode == "🧑 Avatar" and SIMLI_API_KEY and avatar_stage is not None:
-                with st.spinner("Sending reply to Hank..."):
+                with st.spinner("Sending reply to avatar..."):
                     try:
-                        pcm_data = generate_elevenlabs_pcm(bot_text)
+                        pcm_data = generate_elevenlabs_audio(
+                            bot_text,
+                            output_format="pcm_16000",
+                            stability=voice_stability,
+                            similarity_boost=voice_similarity,
+                            style=voice_style,
+                        )
                         token = create_simli_session_token()
                         with avatar_stage:
                             render_pinned_avatar(token, pcm_data)
