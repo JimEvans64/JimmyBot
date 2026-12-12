@@ -39,11 +39,11 @@ WELCOME_TEXT = (
     " what's been keeping you busy lately?"
 )
 
-# Tuned for warm, natural storytelling inflection while preserving Jim's voice timbre
+# Locked-in vocal tuning for Jim's cloned voice
 JIM_VOICE_SETTINGS = VoiceSettings(
-    stability=0.45,
-    similarity_boost=0.80,
-    style=0.40,
+    stability=0.35,
+    similarity_boost=0.75,
+    style=0.45,
     use_speaker_boost=True,
 )
 
@@ -181,15 +181,12 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
 def clean_for_speech(text: str) -> str:
-    # Convert markdown links to spoken label
     clean = re.sub(
         r"\[(?:View Photo:\s*)?([^\]]+)\]\(https?://[^\)]+\)", r"\1", text
     )
-    # Remove bare URLs and markdown bullets/asterisks
     clean = re.sub(r"https?://\S+", "", clean)
     clean = re.sub(r"^\s*[-*•]\s+", "", clean, flags=re.MULTILINE)
     clean = clean.replace("*", "").replace("#", "")
-    # Turn em-dashes and paragraph breaks into natural breath pauses
     clean = clean.replace("—", ", ")
     clean = re.sub(r"\n{2,}", ". ", clean)
     clean = re.sub(r"\s+", " ", clean)
@@ -208,23 +205,14 @@ def load_text_file(filename: str) -> str:
 def generate_elevenlabs_audio(
     text: str,
     output_format: str = "mp3_44100_128",
-    stability: float = 0.45,
-    similarity_boost: float = 0.80,
-    style: float = 0.40,
 ) -> bytes:
     spoken_text = clean_for_speech(text)
-    settings = VoiceSettings(
-        stability=stability,
-        similarity_boost=similarity_boost,
-        style=style,
-        use_speaker_boost=True,
-    )
     audio_generator = eleven_client.text_to_speech.convert(
         text=spoken_text,
         voice_id=VOICE_ID,
         model_id="eleven_multilingual_v2",
         output_format=output_format,
-        voice_settings=settings,
+        voice_settings=JIM_VOICE_SETTINGS,
     )
     return b"".join(audio_generator)
 
@@ -247,8 +235,7 @@ def create_simli_session_token() -> str:
         json=payload,
         timeout=15,
     )
-    # Fallback without explicit model key if Simli endpoint rejects model field
-    if resp.status_code == 400 or resp.status_code == 422:
+    if resp.status_code in (400, 422):
         payload.pop("model", None)
         resp = requests.post(
             "https://api.simli.ai/compose/token",
@@ -418,7 +405,7 @@ if "avatar_welcomed" not in st.session_state:
     st.session_state.avatar_welcomed = False
 
 # --- TOP HEADER BAR ---
-header_col, mode_col, tune_col = st.columns([2.6, 1.0, 0.7], gap="small")
+header_col, mode_col = st.columns([3, 1], gap="small")
 with header_col:
     st.title("🎙️ Jimmybot")
     st.caption(
@@ -431,29 +418,6 @@ with mode_col:
         index=0,
         label_visibility="collapsed",
     )
-with tune_col:
-    with st.popover("🎚️ Voice", use_container_width=True):
-        voice_stability = st.slider(
-            "Stability (lower = livelier)",
-            min_value=0.20,
-            max_value=0.85,
-            value=0.45,
-            step=0.05,
-        )
-        voice_style = st.slider(
-            "Warmth / Style",
-            min_value=0.0,
-            max_value=0.80,
-            value=0.40,
-            step=0.05,
-        )
-        voice_similarity = st.slider(
-            "Voice Match",
-            min_value=0.50,
-            max_value=1.0,
-            value=0.80,
-            step=0.05,
-        )
 
 if output_mode != "🧑 Avatar":
     st.session_state.avatar_welcomed = False
@@ -472,9 +436,6 @@ if output_mode == "🧑 Avatar":
                     welcome_pcm = generate_elevenlabs_audio(
                         WELCOME_TEXT,
                         output_format="pcm_16000",
-                        stability=voice_stability,
-                        similarity_boost=voice_similarity,
-                        style=voice_style,
                     )
                     token = create_simli_session_token()
                     with avatar_stage:
@@ -582,9 +543,6 @@ if user_display_text:
                     mp3_bytes = generate_elevenlabs_audio(
                         bot_text,
                         output_format="mp3_44100_128",
-                        stability=voice_stability,
-                        similarity_boost=voice_similarity,
-                        style=voice_style,
                     )
                     st.audio(mp3_bytes, format="audio/mp3", autoplay=True)
 
@@ -594,9 +552,6 @@ if user_display_text:
                         pcm_data = generate_elevenlabs_audio(
                             bot_text,
                             output_format="pcm_16000",
-                            stability=voice_stability,
-                            similarity_boost=voice_similarity,
-                            style=voice_style,
                         )
                         token = create_simli_session_token()
                         with avatar_stage:
