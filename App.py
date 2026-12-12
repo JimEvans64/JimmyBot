@@ -376,7 +376,18 @@ if "last_audio_hash" not in st.session_state:
 if "avatar_welcomed" not in st.session_state:
     st.session_state.avatar_welcomed = False
 
-# --- TOP HEADER BAR (ALWAYS STAYS AT TOP ON LAUNCH) ---
+if "pending_text" not in st.session_state:
+    st.session_state.pending_text = ""
+
+
+def handle_typed_submit():
+    text_val = st.session_state.get("typed_box", "").strip()
+    if text_val:
+        st.session_state.pending_text = text_val
+        st.session_state.typed_box = ""
+
+
+# --- TOP HEADER BAR ---
 header_col, mode_col = st.columns([3, 1])
 with header_col:
     st.title("🎙️ Jimmybot")
@@ -391,11 +402,10 @@ with mode_col:
         label_visibility="collapsed",
     )
 
-# Reset welcome flag if user turns Avatar off so it welcomes again next time it's turned on
 if output_mode != "🧑 Avatar":
     st.session_state.avatar_welcomed = False
 
-# --- MAIN TWO-COLUMN STAGE (KEEPS AVATAR, MIC, AND CHAT ALL ON SCREEN) ---
+# --- MAIN STAGE ---
 if output_mode == "🧑 Avatar":
     left_col, right_col = st.columns([1.1, 1.4], gap="medium")
 else:
@@ -405,7 +415,6 @@ else:
 with left_col:
     avatar_stage = st.empty()
 
-    # ISSUE 2 FIX: Speak welcome message immediately when Avatar mode is first chosen
     if output_mode == "🧑 Avatar":
         if not SIMLI_API_KEY:
             st.error("SIMLI_API_KEY is missing from Streamlit Secrets.")
@@ -431,25 +440,16 @@ with left_col:
                 unsafe_allow_html=True,
             )
 
-    # ISSUE 1 & 3 FIX: Mic recorder stays pinned right below Hank in the left column
     mic_audio = st.audio_input(
         "🎤 Click mic to speak, then click stop to send"
     )
 
 with right_col:
-    # Scrollable conversation box (no st.chat_input() so page never auto-scrolls away from top)
     chat_box = st.container(height=340)
     with chat_box:
         for message in st.session_state.messages:
             with st.chat_message(message["role"]):
                 st.markdown(message["content"])
-
-    # Inline typed fallback right under the chat box (Enter or Send both work)
-    def handle_typed_submit():
-        text_val = st.session_state.get("typed_box", "").strip()
-        if text_val:
-            st.session_state.pending_text = text_val
-            st.session_state.typed_box = ""
 
     txt_col, btn_col = st.columns([4, 1])
     with txt_col:
@@ -463,18 +463,77 @@ with right_col:
     with btn_col:
         st.button("Send", use_container_width=True, on_click=handle_typed_submit)
 
+# --- INPUT DETECTION (VOICE AND TEXT BOTH WORK INDEPENDENTLY) ---
 audio_part = None
 user_display_text = None
 
+has_new_voice = False
 if mic_audio is not None:
     raw_mic_bytes = mic_audio.getvalue()
     mic_hash = hash(raw_mic_bytes)
     if mic_hash != st.session_state.last_audio_hash:
         st.session_state.last_audio_hash = mic_hash
+        has_new_voice = True
         user_display_text = "🎤 *(Spoken message)*"
         audio_part = types.Part.from_bytes(
             data=raw_mic_bytes,
             mime_type=mic_audio.type or "audio/wav",
         )
-elif st.session_state.get("pending_text"):
-    user_display_text = st.session_state.pop("pending_text")
+
+if not has_new_voice and st.session_state.pending_text:
+    user_display_text = st.session_state.pending_text
+    st.session_state.pending_text = ""
+
+# --- PROCESS & RESPOND ---
+if user_display_text:
+    st.session_state.messages.append({"role": "user", "content": user_display_text})
+    with chat_box:
+        with st.chat_message("user"):
+            st.markdown(user_display_text)
+
+    current_time_str = datetime.now(LOCAL_TZ).strftime(
+        "%A, %B %d, %Y at %I:%M %p %Z"
+    )
+
+    if audio_part is not None:
+        message_payload = [
+            f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
+            "Listen carefully to the visitor's spoken audio message and reply naturally as Jim.",
+            audio_part,
+        ]
+    else:
+        message_payload = (
+            f"[Current local date and time in Springfield, MO: {current_time_str}]\n\n"
+            f"User question: {user_display_text}"
+        )
+
+    with chat_box:
+        with st.chat_message("assistant"):
+            with st.spinner("Thinking..."):
+                response = st.session_state.chat_session.send_message(message_payload)
+                bot_text = response.text
+                st.markdown(bot_text)
+
+            if output_mode == "🔊 Voice":
+                with st.spinner("Generating voice..."):
+                    spoken_text = clean_for_speech(bot_text)
+                    audio_generator = eleven_client.text_to_speech.convert(
+                        text=spoken_text,
+                        voice_id=VOICE_ID,
+                        model_id="eleven_multilingual_v2",
+                    )
+                    st.audio(
+                        b"".join(audio_generator), format="audio/mp3", autoplay=True
+                    )
+
+            elif output_mode == "🧑 Avatar" and SIMLI_API_KEY:
+                with st.spinner("Sending reply to Hank..."):
+                    try:
+                        pcm_data = generate_elevenlabs_pcm(bot_text)
+                        token = create_simli_session_token()
+                        with avatar_stage:
+                            render_pinned_avatar(token, pcm_data)
+                    except Exception as exc:
+                        st.error(f"Avatar error: {exc}")
+
+    st.session_state.messages.append({"role": "assistant", "content": bot_text})
