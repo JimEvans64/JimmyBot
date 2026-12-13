@@ -24,9 +24,9 @@ st.set_page_config(page_title="Jimmybot Voice", page_icon="🎙️", layout="wid
 GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 ELEVENLABS_API_KEY = st.secrets["ELEVENLABS_API_KEY"]
 GITHUB_TOKEN = st.secrets.get("GITHUB_TOKEN", "")
-SIMLI_API_KEY = st.secrets.get("SIMLI_API_KEY", "")
-SIMLI_FACE_ID = st.secrets.get("SIMLI_FACE_ID") or "9fcd5739-bf66-49a5-b525-d02d7f0bc2fc"
-SIMLI_BACKGROUND_ID = st.secrets.get("SIMLI_BACKGROUND_ID", "")
+SIMLI_API_KEY = st.secrets.get("SIMLI_API_KEY", "").strip()
+SIMLI_FACE_ID = st.secrets.get("SIMLI_FACE_ID", "").strip()
+SIMLI_BACKGROUND_ID = st.secrets.get("SIMLI_BACKGROUND_ID", "").strip()
 
 VOICE_ID = "4ezS5THHJxyoqIHUs9q7"
 GITHUB_REPO = "JimEvans64/jimmybot"
@@ -180,16 +180,43 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
 def clean_for_speech(text: str) -> str:
-    clean = re.sub(
-        r"\[(?:View Photo:\s*)?([^\]]+)\]\(https?://[^\)]+\)", r"\1", text
-    )
+    # Remove [View Photo: ...] links (with or without URL) so TTS never reads them aloud
+    clean = re.sub(r"\[View Photo:[^\]]*\](?:\([^\)]+\))?", "", text)
+    # Keep normal markdown link text for non-photo links
+    clean = re.sub(r"\[([^\]]+)\]\(https?://[^\)]+\)", r"\1", clean)
     clean = re.sub(r"https?://\S+", "", clean)
     clean = re.sub(r"^\s*[-*•]\s+", "", clean, flags=re.MULTILINE)
     clean = clean.replace("*", "").replace("#", "")
     clean = clean.replace("—", ", ")
+    clean = re.sub(r"\s+([.,!?])", r"\1", clean)
     clean = re.sub(r"\n{2,}", ". ", clean)
     clean = re.sub(r"\s+", " ", clean)
     return clean.strip()
+
+
+@st.cache_data(ttl=3600)
+def fetch_photo_bytes(url: str) -> Optional[bytes]:
+    """Fetches and caches image bytes server-side to avoid browser Referer 503 blocks."""
+    try:
+        resp = requests.get(
+            url,
+            headers={"User-Agent": "Mozilla/5.0"},
+            timeout=10,
+        )
+        if resp.ok and resp.content:
+            return resp.content
+    except Exception:
+        pass
+    return None
+
+
+def render_inline_photos(text: str) -> None:
+    """Finds [View Photo: Title](url) links and displays them inline in the chat bubble."""
+    matches = re.findall(r"\[View Photo:\s*([^\]]+)\]\((https?://[^\)]+)\)", text)
+    for caption, url in matches:
+        img_bytes = fetch_photo_bytes(url)
+        if img_bytes:
+            st.image(img_bytes, caption=caption.strip(), width=260)
 
 
 @st.cache_data
@@ -466,6 +493,8 @@ with chat_parent:
         for message in st.session_state.messages:
             with st.chat_message(message["role"]):
                 st.markdown(message["content"])
+                if message["role"] == "assistant":
+                    render_inline_photos(message["content"])
 
 # --- UNIFIED BOTTOM INPUT BAR ---
 mic_col, form_col = st.columns([1, 4], gap="small")
@@ -538,6 +567,7 @@ if user_display_text:
                 response = st.session_state.chat_session.send_message(message_payload)
                 bot_text = response.text
                 st.markdown(bot_text)
+                render_inline_photos(bot_text)
 
             if output_mode == "🔊 Voice":
                 with st.spinner("Generating voice..."):
