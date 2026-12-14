@@ -28,3 +28,11 @@ Jim and Jimmybot outlined the development roadmap for upgrading Jimmybot into an
 
 ---
 
+## Michael's Marriage to Brandi and Sibling Dynamics with Rebeka — Shared by Jim Evans (Human Jim)
+- **Captured:** 2026-12-14 07:43 AM CST
+- **Era / Context:** 2020s
+
+Michael moved from OKC to South Dakota to get out of Oklahoma City and be closer to his sister Rebeka. After living there for a while, he met and married Brandi. Since his marriage to Brandi, his relationship with Rebeka has become somewhat strained.
+
+---
+
