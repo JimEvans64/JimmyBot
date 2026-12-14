@@ -44,3 +44,11 @@ Michael and Brandi live in Gettysburg, South Dakota, while Michael's sister Rebe
 
 ---
 
+## Michael and Brandi Wedding (Thanksgiving Cruise Conflict) — Shared by Jim Evans (Human Jim)
+- **Captured:** 2026-12-14 07:47 AM CST
+- **Era / Context:** c. 2025–2026
+
+Michael married Brandi in November around Thanksgiving. Jim and Terri missed the wedding because they were away on their Thanksgiving cruise at the time, and as of late 2026, they have not yet traveled up to visit Michael and Brandi in Gettysburg.
+
+---
+
