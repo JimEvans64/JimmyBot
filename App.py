@@ -621,4 +621,33 @@ if user_display_text:
     with chat_box:
         with st.chat_message("assistant"):
             with st.spinner("Thinking..."):
-                response = st.session_state.chat_
+                response = st.session_state.chat_session.send_message(message_payload)
+                bot_text = response.text
+                st.markdown(bot_text)
+                render_inline_photos(bot_text)
+
+            if output_mode == "🔊 Voice":
+                with st.spinner("Generating voice..."):
+                    mp3_bytes = generate_elevenlabs_audio(
+                        bot_text,
+                        output_format="mp3_44100_128",
+                    )
+                    st.audio(mp3_bytes, format="audio/mp3", autoplay=True)
+
+            elif output_mode == "🧑 Avatar" and SIMLI_API_KEY:
+                with st.spinner("Sending reply to avatar..."):
+                    try:
+                        pcm_data = generate_elevenlabs_audio(
+                            bot_text,
+                            output_format="pcm_16000",
+                        )
+                        st.session_state.simli_turn_counter += 1
+                        st.session_state.simli_last_activity = time.time()
+                        send_audio_to_avatar(
+                            pcm_data,
+                            st.session_state.simli_turn_counter,
+                        )
+                    except Exception as exc:
+                        st.error(f"Avatar error: {exc}")
+
+    st.session_state.messages.append({"role": "assistant", "content": bot_text})
