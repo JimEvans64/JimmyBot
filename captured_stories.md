@@ -36,3 +36,11 @@ Michael moved from OKC to South Dakota to get out of Oklahoma City and be closer
 
 ---
 
+## South Dakota Locations for Michael and Rebeka (Gettysburg and Agar) — Shared by Jim Evans (Human Jim)
+- **Captured:** 2026-12-14 07:45 AM CST
+- **Era / Context:** 2020s
+
+Michael and Brandi live in Gettysburg, South Dakota, while Michael's sister Rebeka lives roughly fifteen miles away in Agar, South Dakota.
+
+---
+
