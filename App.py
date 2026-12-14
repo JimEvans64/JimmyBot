@@ -275,9 +275,8 @@ def create_simli_session_token() -> str:
     resp.raise_for_status()
     return resp.json()["session_token"]
 
-
 def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) -> None:
-    """Mounts the persistent Simli WebRTC stage once per session with chunked PCM streaming."""
+    """Mounts the persistent Simli WebRTC stage. Called with identical args on every rerun so Streamlit never unmounts it."""
     audio_b64 = base64.b64encode(pcm_bytes).decode("utf-8") if pcm_bytes else ""
     html_code = f"""
     <div id="jimmybot-simli-root" style="display:flex; flex-direction:column; align-items:center; font-family:sans-serif; background:#0e1117; padding:8px; border-radius:12px;">
@@ -294,7 +293,6 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
     <script type="module">
       import {{ SimliClient, LogLevel }} from "https://esm.sh/simli-client@latest";
 
-      // Tag this iframe so subsequent turns can locate it via window.parent
       if (window.frameElement) {{
         window.frameElement.id = "jimmybot-simli-iframe";
       }}
@@ -304,8 +302,9 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
       const audioEl = document.getElementById("simli_audio");
       const stopBtn = document.getElementById("stop_btn");
 
+      const TOKEN = {json.dumps(session_token)};
       const client = new SimliClient(
-        {json.dumps(session_token)},
+        TOKEN,
         videoEl,
         audioEl,
         null,
@@ -324,7 +323,6 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
         }}
         statusEl.textContent = "Speaking...";
 
-        // Feed in 4,096-byte (128ms) chunks so Simli's WebRTC audio buffer never overflows or glitches
         const CHUNK_SIZE = 4096;
         for (let offset = 0; offset < bytes.length; offset += CHUNK_SIZE) {{
           const chunk = bytes.slice(offset, offset + CHUNK_SIZE);
@@ -332,7 +330,6 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
         }}
       }}
 
-      // Listen for new PCM audio chunks pushed from subsequent Streamlit turns
       window.addEventListener("message", (event) => {{
         if (event.data && event.data.type === "JIMMYBOT_SPEAK") {{
           if (isReady) {{
@@ -362,11 +359,13 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
         try {{
           await client.start();
           isReady = true;
+          const welcomeKey = "simli_welcomed_" + TOKEN;
           const initialB64 = "{audio_b64}";
-          if (initialB64.length > 0) {{
+          if (initialB64.length > 0 && !sessionStorage.getItem(welcomeKey)) {{
+            sessionStorage.setItem(welcomeKey, "1");
             pushPcmBase64(initialB64);
           }} else {{
-            statusEl.textContent = "Listening — use mic below to talk";
+            statusEl.textContent = "Listening — type or use mic below";
           }}
           while (pendingQueue.length > 0) {{
             pushPcmBase64(pendingQueue.shift());
@@ -471,28 +470,14 @@ h1 {
 )
 
 # --- SESSION STATE INIT ---
-if "messages" not in st.session_state:
-    st.session_state.messages = [
-        {"role": "assistant", "content": WELCOME_TEXT}
-    ]
+if "simli_token" not in st.session_state:
+    st.session_state.simli_token = None
 
-if "chat_session" not in st.session_state:
-    st.session_state.chat_session = client.chats.create(
-        model="gemini-3.8-flash",
-        config=GEMINI_CONFIG,
-    )
-
-if "last_audio_hash" not in st.session_state:
-    st.session_state.last_audio_hash = None
-
-if "simli_session_active" not in st.session_state:
-    st.session_state.simli_session_active = False
+if "simli_welcome_pcm" not in st.session_state:
+    st.session_state.simli_welcome_pcm = None
 
 if "simli_started_at" not in st.session_state:
     st.session_state.simli_started_at = 0.0
-
-if "simli_last_activity" not in st.session_state:
-    st.session_state.simli_last_activity = 0.0
 
 if "simli_turn_counter" not in st.session_state:
     st.session_state.simli_turn_counter = 0
@@ -513,40 +498,43 @@ with mode_col:
     )
 
 if output_mode != "🧑 Avatar":
-    st.session_state.simli_session_active = False
+    st.session_state.simli_token = None
+    st.session_state.simli_welcome_pcm = None
 
 # --- AVATAR STAGE (ONLY SHOWN IN AVATAR MODE) ---
 if output_mode == "🧑 Avatar":
     left_col, right_col = st.columns([1.05, 1.45], gap="medium")
     with left_col:
-        avatar_stage = st.empty()
         now = time.time()
         session_expired = (
-            (now - st.session_state.simli_started_at > 165)
-            or (now - st.session_state.simli_last_activity > 165)
+            st.session_state.simli_token is not None
+            and (now - st.session_state.simli_started_at > 165)
         )
 
         if not SIMLI_API_KEY:
             st.error("SIMLI_API_KEY is missing from Streamlit Secrets.")
-        elif not st.session_state.simli_session_active or session_expired:
-            with st.spinner("Waking up Jim..."):
-                try:
-                    welcome_pcm = (
-                        generate_elevenlabs_audio(
-                            WELCOME_TEXT,
-                            output_format="pcm_16000",
-                        )
-                        if not st.session_state.simli_session_active
-                        else None
-                    )
-                    token = create_simli_session_token()
-                    with avatar_stage:
-                        render_pinned_avatar(token, welcome_pcm)
-                    st.session_state.simli_session_active = True
-                    st.session_state.simli_started_at = now
-                    st.session_state.simli_last_activity = now
-                except Exception as exc:
-                    st.error(f"Could not start avatar: {exc}")
+        else:
+            if st.session_state.simli_token is None or session_expired:
+                with st.spinner("Waking up Jim..."):
+                    try:
+                        if st.session_state.simli_token is None:
+                            st.session_state.simli_welcome_pcm = generate_elevenlabs_audio(
+                                WELCOME_TEXT,
+                                output_format="pcm_16000",
+                            )
+                        else:
+                            st.session_state.simli_welcome_pcm = None
+                        st.session_state.simli_token = create_simli_session_token()
+                        st.session_state.simli_started_at = now
+                    except Exception as exc:
+                        st.error(f"Could not start avatar: {exc}")
+
+            if st.session_state.simli_token:
+                # Always call with identical args across reruns so Streamlit preserves the iframe
+                render_pinned_avatar(
+                    st.session_state.simli_token,
+                    st.session_state.simli_welcome_pcm,
+                )
     chat_parent = right_col
 else:
     chat_parent = st.container()
