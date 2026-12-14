@@ -253,7 +253,7 @@ def create_simli_session_token() -> str:
         "faceId": SIMLI_FACE_ID,
         "handleSilence": True,
         "maxSessionLength": 180,
-        "maxIdleTime": 60,
+        "maxIdleTime": 180,
         "model": "trinity-2",
     }
     if SIMLI_BACKGROUND_ID:
@@ -277,7 +277,7 @@ def create_simli_session_token() -> str:
 
 
 def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) -> None:
-    """Mounts the persistent Simli WebRTC stage once per session."""
+    """Mounts the persistent Simli WebRTC stage once per session with chunked PCM streaming."""
     audio_b64 = base64.b64encode(pcm_bytes).decode("utf-8") if pcm_bytes else ""
     html_code = f"""
     <div id="jimmybot-simli-root" style="display:flex; flex-direction:column; align-items:center; font-family:sans-serif; background:#0e1117; padding:8px; border-radius:12px;">
@@ -323,7 +323,13 @@ def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) 
           bytes[i] = binaryStr.charCodeAt(i);
         }}
         statusEl.textContent = "Speaking...";
-        client.sendAudioData(bytes);
+
+        // Feed in 4,096-byte (128ms) chunks so Simli's WebRTC audio buffer never overflows or glitches
+        const CHUNK_SIZE = 4096;
+        for (let offset = 0; offset < bytes.length; offset += CHUNK_SIZE) {{
+          const chunk = bytes.slice(offset, offset + CHUNK_SIZE);
+          client.sendAudioData(chunk);
+        }}
       }}
 
       // Listen for new PCM audio chunks pushed from subsequent Streamlit turns
@@ -513,10 +519,11 @@ if output_mode != "🧑 Avatar":
 if output_mode == "🧑 Avatar":
     left_col, right_col = st.columns([1.05, 1.45], gap="medium")
     with left_col:
+        avatar_stage = st.empty()
         now = time.time()
         session_expired = (
             (now - st.session_state.simli_started_at > 165)
-            or (now - st.session_state.simli_last_activity > 55)
+            or (now - st.session_state.simli_last_activity > 165)
         )
 
         if not SIMLI_API_KEY:
@@ -533,7 +540,8 @@ if output_mode == "🧑 Avatar":
                         else None
                     )
                     token = create_simli_session_token()
-                    render_pinned_avatar(token, welcome_pcm)
+                    with avatar_stage:
+                        render_pinned_avatar(token, welcome_pcm)
                     st.session_state.simli_session_active = True
                     st.session_state.simli_started_at = now
                     st.session_state.simli_last_activity = now
