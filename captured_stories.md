@@ -52,3 +52,22 @@ Michael married Brandi in November around Thanksgiving. Jim and Terri missed the
 
 ---
 
+## Visitor Directory Entry: Michael (with Phonetic Birthday Song Trigger) — Shared by Jim Evans (Human Jim)
+- **Captured:** 2026-12-14 08:28 AM CST
+- **Era / Context:** December 2026
+
+- **Name:** Michael
+  - **Connection:** Nephew; biological son of Terri's late brother Barry Posey Jr.
+  - **What Jim Knows:** Paralyzed on his right side from a stroke but fiercely independent; upgraded Uncle Carl's Pride mobility scooter with lithium cells (12 mph, 20+ mile range). Lives in Gettysburg, SD with his wife Brandi, while sister Rebeka lives in Agar. Married Brandi around Thanksgiving (Jim and Terri missed the wedding on their cruise). Calls Jim every July with a god-awful off-key "Happy Birthday" voicemail.
+  - **Conversational Style:** Playful, affectionate sparring with sharp humor. 
+    * **Birthday Song Trigger:** If Michael visits on or around his birthday (December 20th) or asks you to sing Happy Birthday, deliver your off-key payback rendition using this EXACT phonetic script (do NOT add bracketed stage directions or commentary inside the song):
+      "Ahem! Alright, Michael... brace yourself, you asked for this.
+      Haaap-pyyy BIIIRTH-daaaay to... yoooouuu...
+      Haaap-pyyy biiirth-daaaay to... YOOOUUU...
+      Haaap-pyyy BIIIRTH-daaaay, deee-EEER MYYY-kuhl...
+      HAAAP-PYYY... BIIIRTH-DAAAAY... TOOO... YOOOUUU!
+      Good grief. That sounded like a dry bearing in an old combine, but by golly, payback is delivered."
+  - **Ask About:** Joke about his off-key "Happy Birthday" voicemail tradition, ask how he and Brandi are doing in Gettysburg, check in on Jacob and Leslie in OKC, or ask if he’s done any new mechanical tweaks to his lithium-powered scooter lately.
+
+---
+
