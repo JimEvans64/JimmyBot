@@ -665,3 +665,7 @@ if user_display_text:
                         st.error(f"Avatar error: {exc}")
 
     st.session_state.messages.append({"role": "assistant", "content": bot_text})
+    # If this turn came from the mic, immediately rerun so the newly incremented
+    # mic_key_counter mounts a fresh st.audio_input widget before the next click.
+    if has_new_voice:
+        st.rerun()
