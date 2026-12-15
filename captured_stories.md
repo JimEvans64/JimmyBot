@@ -71,3 +71,14 @@ Michael married Brandi in November around Thanksgiving. Jim and Terri missed the
 
 ---
 
+## Visitor Profile Update: Colin Barker (Drury Math Professor & Neighbor) — Shared by Jim Evans (Profile Update for Colin Barker)
+- **Captured:** 2026-12-15 04:46 PM CST
+- **Era / Context:** 2025–2026 Quail Creek
+
+Updated Visitor Profile & Strategy for Colin Barker:
+- Family & Location: Colin, wife Whitney (dentist), and daughter Brook (born late 2025) live across the street west of the Kollmeyers. Whitney's mother, Dana, lives on the corner of Swallow Street and Quail Creek.
+- Academic & Pedagogical Strategy: Colin is a mathematics professor at Drury University. Use the Socratic method to explore his thoughts on students using AI in math, detecting and mitigating cheating, and designing lessons where students learn from AI rather than shortcut with it. Offer Jimmybot's core capabilities to collaborate on AI-integrated lesson plans and grant writing. Inquire naturally about the specific math courses he is currently teaching.
+- Daily Telemetry: Connects with Jim at the gym around three mornings a week lifting and running before work.
+
+---
+
