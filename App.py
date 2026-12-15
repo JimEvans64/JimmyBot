@@ -36,9 +36,17 @@ LOCAL_TZ = ZoneInfo("America/Chicago")
 
 WELCOME_TEXT = (
     "Hey there—pull up a chair. I'm Jim. What's your name, and"
-    " what's been keeping you busy lately?"
+    " what's been keeping you busy lately?\n\n"
+    "*(Tip: Switch modes in the top-right corner for Voice or Avatar, "
+    "and if you use the mic, tap once to start talking and tap stop to send. "
+    "On a phone, scroll down slightly after the video loads to bring the mic bar into view.)*"
 )
 
+AVATAR_GREETING_INITIAL = (
+    "Well, there we go—picture's up and I'm right here with you. "
+    "Pull up a chair and go ahead whenever you're ready."
+)
+ 
 # Locked-in vocal tuning for Jim's cloned voice
 JIM_VOICE_SETTINGS = VoiceSettings(
     stability=0.35,
@@ -542,8 +550,37 @@ if output_mode == "🧑 Avatar":
                 with st.spinner("Waking up Jim..."):
                     try:
                         if st.session_state.simli_token is None:
+                            if len(st.session_state.messages) > 1:
+                                recent_turns = "\n".join(
+                                    f"{m['role']}: {m['content'][:250]}"
+                                    for m in st.session_state.messages[-3:]
+                                )
+                                try:
+                                    transition_resp = client.models.generate_content(
+                                        model="gemini-3.8-flash",
+                                        contents=(
+                                            "You are Jim Evans. The visitor just turned on your live video avatar "
+                                            "in the middle of an ongoing conversation. Say ONE brief, warm, natural "
+                                            "spoken sentence (under 20 words, plain text only, no markdown) "
+                                            "acknowledging that video is on and inviting them to continue with the "
+                                            "specific topic you were just discussing (e.g., 'Picture's up—let's "
+                                            "continue with...').\n\n"
+                                            f"Recent chat context:\n{recent_turns}"
+                                        ),
+                                    )
+                                    greeting_to_speak = (
+                                        transition_resp.text.strip()
+                                        or AVATAR_GREETING_INITIAL
+                                    )
+                                except Exception:
+                                    greeting_to_speak = (
+                                        "Picture's up and good to see you—let's continue with where we left off."
+                                    )
+                            else:
+                                greeting_to_speak = AVATAR_GREETING_INITIAL
+
                             st.session_state.simli_welcome_pcm = generate_elevenlabs_audio(
-                                WELCOME_TEXT,
+                                greeting_to_speak,
                                 output_format="pcm_16000",
                             )
                         else:
