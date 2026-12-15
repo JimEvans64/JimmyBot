@@ -100,3 +100,20 @@ Additional historical details on Jim Evans at Drury University:
 
 ---
 
+## Story 8.16: The Drury Arc — Route M, the Visual Basic Bridge, and COVID Hybrid Calculus — Shared by Jim Evans (Master Archive Story 8.16 Draft)
+- **Captured:** 2026-12-15 05:04 PM CST
+- **Era / Context:** 1966–2021
+
+Story 8.16: The Drury Arc — From Lost Scholarships to the Visual Basic Exchange Bridge and COVID Hybrid Calculus (1966–2021)
+
+- Search Triggers / Alternate Titles: Drury University adjunct teaching, Drury and Central High School proximity, 1966 Drury swimming scholarship loss, 2005 Visual Basic Microsoft Exchange integration, automated student email welcome script, unified Math and Computer Science department, COVID-19 hybrid Business Calculus, sit-down and quarantine remote learning.
+- Key People: Jim Evans, Drury Mathematics & Computer Science Department Chair (c. 2005), Drury Business Calculus students, Colin Barker.
+- Narrative Summary:
+Drury University sits directly adjacent to Central High School in center-city Springfield. Jim's connection to the campus spans fifty-five years, beginning in 1966 when a violent rollover crash in a 1966 VW Bug on Route M crushed three thoracic vertebrae, ending his competitive swimming career and evaporating his Drury swim scholarship. Nearly forty years later, Jim returned to Drury as an adjunct educator and IT developer. Around 2005, when Mathematics and Computer Science operated as a single unified department, Jim spent time on campus engineering a custom integration in Visual Basic linking Drury's student records system directly to Microsoft Exchange. Whenever a student registered, the script automatically provisioned their university email account and dispatched an automated welcome message. Over the years, Jim taught various adjunct courses. During the COVID-19 pandemic (2020–2021), Jim taught Business Calculus under a demanding hybrid format—instructing in-person 'sit-down' students while simultaneously streaming and supporting quarantined remote students so neither group fell behind.
+- Core Heuristic & Persona Takeaway:
+  - Full-Circle Redirection: A door closed by physical trauma at eighteen (losing a Drury swim scholarship) can circle back decades later through intellectual craft, IT engineering, and veteran classroom mentorship.
+  - Asymmetric Automation: Connecting disjointed institutional systems with lean, direct code (Visual Basic to Exchange) eliminates administrative friction permanently.
+  - Adaptive Crisis Pedagogy: True instruction meets students across physical disruptions, refusing to let pandemic quarantines derail foundational mathematics.
+
+---
+
