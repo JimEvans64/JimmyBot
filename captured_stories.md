@@ -90,3 +90,13 @@ Jim Evans taught as an adjunct instructor at Drury University—located directly
 
 ---
 
+## Drury Unified Math/CS Department & COVID Hybrid Business Calculus — Shared by Jim Evans (Biographical Addition)
+- **Captured:** 2026-12-15 05:01 PM CST
+- **Era / Context:** c. 2005 & 2020–2021
+
+Additional historical details on Jim Evans at Drury University:
+- Department History: Mathematics and Computer Science operated as a single combined department when Jim did his early adjunct and IT work there (the department head who originally hired Jim has since departed).
+- COVID-Era Instruction: During the COVID-19 pandemic, Jim taught Business Calculus at Drury as a hybrid format—balancing in-person ('sit-down') students with remote learners who were quarantined at home so both groups could learn simultaneously.
+
+---
+
