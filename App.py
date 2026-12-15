@@ -485,6 +485,9 @@ if "chat_session" not in st.session_state:
 if "last_audio_hash" not in st.session_state:
     st.session_state.last_audio_hash = None
 
+if "mic_key_counter" not in st.session_state:
+    st.session_state.mic_key_counter = 0
+
 if "simli_token" not in st.session_state:
     st.session_state.simli_token = None
 
@@ -565,13 +568,13 @@ with chat_parent:
                     render_inline_photos(message["content"])
 
 # --- UNIFIED BOTTOM INPUT BAR ---
-mic_col, form_col = st.columns([1, 4], gap="small")
+mic_col, form_col = st.columns([1.4, 3.6], gap="small")
 with mic_col:
-    with st.popover("🎤 Speak", use_container_width=True):
-        mic_audio = st.audio_input(
-            "Click mic to record, click stop to send",
-            key="jimmybot_mic",
-        )
+    mic_audio = st.audio_input(
+        "Speak",
+        key=f"jimmybot_mic_{st.session_state.mic_key_counter}",
+        label_visibility="collapsed",
+    )
 
 with form_col:
     with st.form("chat_form", clear_on_submit=True):
@@ -595,12 +598,13 @@ if mic_audio is not None:
     mic_hash = hash(raw_mic_bytes)
     if mic_hash != st.session_state.last_audio_hash:
         st.session_state.last_audio_hash = mic_hash
+        st.session_state.mic_key_counter += 1
         has_new_voice = True
         user_display_text = "🎤 *(Spoken message)*"
         audio_part = types.Part.from_bytes(
             data=raw_mic_bytes,
             mime_type=mic_audio.type or "audio/wav",
-        )
+         )
 
 if not has_new_voice and send_pressed and typed_val.strip():
     user_display_text = typed_val.strip()
