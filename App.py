@@ -471,6 +471,12 @@ h1 {
 )
 
 # --- SESSION STATE INIT ---
+if "pending_voice_mp3" not in st.session_state:
+    st.session_state.pending_voice_mp3 = None
+
+if "pending_avatar_pcm" not in st.session_state:
+    st.session_state.pending_avatar_pcm = None
+
 if "messages" not in st.session_state:
     st.session_state.messages = [
         {"role": "assistant", "content": WELCOME_TEXT}
@@ -643,29 +649,38 @@ if user_display_text:
 
             if output_mode == "🔊 Voice":
                 with st.spinner("Generating voice..."):
-                    mp3_bytes = generate_elevenlabs_audio(
+                    st.session_state.pending_voice_mp3 = generate_elevenlabs_audio(
                         bot_text,
                         output_format="mp3_44100_128",
                     )
-                    st.audio(mp3_bytes, format="audio/mp3", autoplay=True)
 
             elif output_mode == "🧑 Avatar" and SIMLI_API_KEY:
-                with st.spinner("Sending reply to avatar..."):
+                with st.spinner("Preparing avatar speech..."):
                     try:
-                        pcm_data = generate_elevenlabs_audio(
+                        st.session_state.pending_avatar_pcm = generate_elevenlabs_audio(
                             bot_text,
                             output_format="pcm_16000",
-                        )
-                        st.session_state.simli_turn_counter += 1
-                        send_audio_to_avatar(
-                            pcm_data,
-                            st.session_state.simli_turn_counter,
                         )
                     except Exception as exc:
                         st.error(f"Avatar error: {exc}")
 
     st.session_state.messages.append({"role": "assistant", "content": bot_text})
-    # If this turn came from the mic, immediately rerun so the newly incremented
-    # mic_key_counter mounts a fresh st.audio_input widget before the next click.
+
+    # Reset the mic widget cleanly before playing the queued audio
     if has_new_voice:
         st.rerun()
+
+# --- PLAY ANY QUEUED AUDIO (RUNS AFTER ANY MIC RERUN SO NOTHING CUTS IT OFF) ---
+if st.session_state.pending_voice_mp3 is not None:
+    mp3_to_play = st.session_state.pending_voice_mp3
+    st.session_state.pending_voice_mp3 = None
+    st.audio(mp3_to_play, format="audio/mp3", autoplay=True)
+
+if st.session_state.pending_avatar_pcm is not None and output_mode == "🧑 Avatar" and SIMLI_API_KEY:
+    pcm_to_play = st.session_state.pending_avatar_pcm
+    st.session_state.pending_avatar_pcm = None
+    st.session_state.simli_turn_counter += 1
+    send_audio_to_avatar(
+        pcm_to_play,
+        st.session_state.simli_turn_counter,
+    )
