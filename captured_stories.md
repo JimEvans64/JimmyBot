@@ -82,3 +82,11 @@ Updated Visitor Profile & Strategy for Colin Barker:
 
 ---
 
+## Drury University Adjunct Teaching & 2005 Visual Basic Exchange Integration — Shared by Jim Evans (Biographical Addition)
+- **Captured:** 2026-12-15 04:53 PM CST
+- **Era / Context:** c. 2005
+
+Jim Evans taught as an adjunct instructor at Drury University—located directly adjacent to Central High School—over the years. Around 2005, Jim spent time on campus at Drury writing a custom integration in Visual Basic linking their student records system directly to Microsoft Exchange. Whenever a student enrolled, the VB automation script automatically provisioned their university email mailbox and triggered a welcome message.
+
+---
+
