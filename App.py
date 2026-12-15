@@ -275,6 +275,7 @@ def create_simli_session_token() -> str:
     resp.raise_for_status()
     return resp.json()["session_token"]
 
+
 def render_pinned_avatar(session_token: str, pcm_bytes: Optional[bytes] = None) -> None:
     """Mounts the persistent Simli WebRTC stage. Called with identical args on every rerun so Streamlit never unmounts it."""
     audio_b64 = base64.b64encode(pcm_bytes).decode("utf-8") if pcm_bytes else ""
@@ -470,6 +471,20 @@ h1 {
 )
 
 # --- SESSION STATE INIT ---
+if "messages" not in st.session_state:
+    st.session_state.messages = [
+        {"role": "assistant", "content": WELCOME_TEXT}
+    ]
+
+if "chat_session" not in st.session_state:
+    st.session_state.chat_session = client.chats.create(
+        model="gemini-3.8-flash",
+        config=GEMINI_CONFIG,
+    )
+
+if "last_audio_hash" not in st.session_state:
+    st.session_state.last_audio_hash = None
+
 if "simli_token" not in st.session_state:
     st.session_state.simli_token = None
 
@@ -638,7 +653,6 @@ if user_display_text:
                             output_format="pcm_16000",
                         )
                         st.session_state.simli_turn_counter += 1
-                        st.session_state.simli_last_activity = time.time()
                         send_audio_to_avatar(
                             pcm_data,
                             st.session_state.simli_turn_counter,
