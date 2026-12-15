@@ -583,6 +583,20 @@ if output_mode == "🧑 Avatar":
                                 greeting_to_speak,
                                 output_format="pcm_16000",
                             )
+
+                            # Sync the avatar's spoken wake-up line into both the chat display
+                            # and Gemini's conversation history so Jim remembers what he just said.
+                            if len(st.session_state.messages) > 1:
+                                st.session_state.messages.append(
+                                    {"role": "assistant", "content": greeting_to_speak}
+                                )
+                                if hasattr(st.session_state.chat_session, "_curated_history"):
+                                    st.session_state.chat_session._curated_history.append(
+                                        types.Content(
+                                            role="model",
+                                            parts=[types.Part.from_text(text=greeting_to_speak)],
+                                        )
+                                    )
                         else:
                             st.session_state.simli_welcome_pcm = None
                         st.session_state.simli_token = create_simli_session_token()
