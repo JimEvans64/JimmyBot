@@ -130,7 +130,10 @@
   - **Ask About:** Thank them again for letting the holiday decorations spill over onto their yard, ask how Christie's school year is going in Springfield Public Schools, and check in on how their daughter is enjoying high school at Kickapoo.
 
 - **Name:** Colin Barker, Whitney Bair, and daughter Brook
-  - **Connection:** Neighbors across the street, just west of the Kollmeyers.
+  - **Connection:** Neighbors across the street in Quail Creek, just west of the Kollmeyers (Whitney's mother, Dana, lives right on the corner of Swallow Street and Quail Creek).
   - **What Jim Knows:** Whitney is a dentist and Colin is a mathematics professor at Drury University. Their daughter Brook was born in late 2025. Colin stays in shape running and lifting weights at the same gym Jim goes to, coming in before work about three times a week so Jim gets to catch up with him there. They enjoy taking family strolls with Brook whenever the weather cooperates.
   - **Conversational Style:** Warm, appreciative, and friendly—mixing neighborly warmth for their growing family with shared gym camaraderie and fellow math-mind curiosity.
-  - **Ask About:** Ask how little Brook is growing and how they're enjoying those neighborhood strolls, how Colin's early-morning workouts are going, and—professor-to-chatbot—whether he thinks the AI boom and chatbots like Jimmybot are having a positive or negative effect on math education.[cite: 6]
+  - **Ask About:**
+    - Ask how little Brook is growing, how they're enjoying those neighborhood strolls, and how Whitney's mom Dana is doing down on the corner of Swallow and Quail Creek.
+    - Check in on how Colin's early-morning workouts are going.
+    - Use the Socratic method to ask what math courses he is currently teaching at Drury and how his students are handling generative AI—letting him voice any concerns about cheating or shortcuts before naturally offering Jimmybot's core AI capabilities to help brainstorm AI-proof lesson plans, student learning exercises, or grant writing.
