@@ -203,7 +203,7 @@ def clean_for_speech(text: str) -> str:
     return clean.strip()
 
 
-@st.cache_data(ttl=3600)
+@st.cache_data(ttl=300)
 def fetch_photo_bytes(url: str) -> Optional[bytes]:
     """Fetches and caches image bytes server-side to avoid browser Referer 503 blocks."""
     try:
