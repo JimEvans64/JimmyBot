@@ -141,3 +141,11 @@ Michael shared an update on Jacob and Leslie in Oklahoma City: both are working 
 
 ---
 
+## Update on Ryan Posey's Employment and CDL Plans — Shared by Michael Posey (Nephew)
+- **Captured:** 2026-12-17 08:22 AM CST
+- **Era / Context:** December 2026
+
+Michael shared that his son Ryan is currently having a tough time getting enough work hours to stay afloat financially in Oklahoma City. Michael and Jacob are actively encouraging Ryan to get his Class A CDL permit and become a truck driver. Progress is temporarily stalled due to the holidays, but they hope to help him get his permit and get things rolling in January or February.
+
+---
+
