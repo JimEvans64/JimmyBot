@@ -117,3 +117,11 @@ Drury University sits directly adjacent to Central High School in center-city Sp
 
 ---
 
+## Michael's Pulley Release Hand Surgery — Shared by Michael Posey (Nephew)
+- **Captured:** 2026-12-16 08:51 PM CST
+- **Era / Context:** December 2026
+
+Michael shared that he is scheduled to have pulley release surgery on his thumb and two fingers on Friday, December 18, 2026. With his left-side paralysis, keeping full function in that good hand is vital.
+
+---
+
