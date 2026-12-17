@@ -125,3 +125,11 @@ Michael shared that he is scheduled to have pulley release surgery on his thumb 
 
 ---
 
+## Maintenance Update on Uncle Carl's Mobility Scooter — Shared by Michael Posey (Nephew)
+- **Captured:** 2026-12-17 08:16 AM CST
+- **Era / Context:** December 2026
+
+Michael shared an update on the Pride mobility scooter Jim and Terri gave him (originally Uncle Carl's). He recently replaced a couple of bushings, replaced the steering tie rod end, cleaned out the electric motor, and installed new brushes. He said he still uses the scooter almost every day and expressed heartfelt gratitude to Jim and Terri for giving it to him.
+
+---
+
