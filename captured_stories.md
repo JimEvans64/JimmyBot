@@ -133,3 +133,11 @@ Michael shared an update on the Pride mobility scooter Jim and Terri gave him (o
 
 ---
 
+## Family Update on Jacob and Leslie in OKC — Shared by Michael Posey (Nephew)
+- **Captured:** 2026-12-17 08:18 AM CST
+- **Era / Context:** November-December 2026
+
+Michael shared an update on Jacob and Leslie in Oklahoma City: both are working and enjoying their jobs, and their lives have improved immensely. Jacob is trying to get hired at Tinker Air Force Base to work on aircraft alongside his father-in-law. Jacob and Leslie visited Michael and Brandi in South Dakota for the week of Thanksgiving, and they had a wonderful time together.
+
+---
+
