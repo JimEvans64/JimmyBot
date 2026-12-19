@@ -33,6 +33,7 @@ VOICE_ID = "4ezS5THHJxyoqIHUs9q7"
 GITHUB_REPO = "JimEvans64/jimmybot"
 STAGING_FILE = "captured_stories.md"
 LOCAL_TZ = ZoneInfo("America/Chicago")
+MAX_TURNS_PER_SESSION = 40
 
 WELCOME_TEXT = (
     "Hey there—pull up a chair. I'm Jim. What's your name, and"
@@ -46,7 +47,7 @@ AVATAR_GREETING_INITIAL = (
     "Well, there we go—picture's up and I'm right here with you. "
     "Pull up a chair and go ahead whenever you're ready."
 )
- 
+
 # Locked-in vocal tuning for Jim's cloned voice
 JIM_VOICE_SETTINGS = VoiceSettings(
     stability=0.35,
@@ -58,9 +59,56 @@ JIM_VOICE_SETTINGS = VoiceSettings(
 client = genai.Client(api_key=GEMINI_API_KEY)
 eleven_client = ElevenLabs(api_key=ELEVENLABS_API_KEY)
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 
 # ==========================================
-# 3. PYTHON TOOLS (CALCULATOR & INTERVIEW CAPTURE)
+# 3. FILE LOADERS & CACHING (TTL=300)
+# ==========================================
+@st.cache_data(ttl=300)
+def load_text_file(filename: str) -> str:
+    filepath = os.path.join(BASE_DIR, filename)
+    if os.path.exists(filepath):
+        with open(filepath, "r", encoding="utf-8") as f:
+            return f.read()
+    return ""
+
+
+@st.cache_data(ttl=300)
+def load_photo_dict(filename: str = "photos.txt") -> dict[str, str]:
+    """Parses '* Title: https://...' into {title: url} in memory."""
+    raw = load_text_file(filename)
+    photo_map: dict[str, str] = {}
+    for line in raw.splitlines():
+        line = line.strip()
+        if line.startswith("* ") and ":http" in line.replace(": http", ":http"):
+            title_part, url_part = re.split(r":\s*(?=https?://)", line[2:], maxsplit=1)
+            photo_map[title_part.strip()] = url_part.strip()
+    return photo_map
+
+
+@st.cache_data(ttl=300)
+def parse_archive_sections(filename: str = "jimmybot_master_archive.txt") -> dict[str, str]:
+    """Splits the master archive by '### Story ...' or '### Framework ...' headers."""
+    text = load_text_file(filename)
+    sections: dict[str, str] = {}
+    parts = re.split(r"(?m)^(?=###\s+(?:Story|Framework)\s+)", text)
+    for part in parts:
+        part = part.strip()
+        if not part.startswith("### "):
+            continue
+        first_line = part.splitlines()[0]
+        m = re.search(r"(?:Story|Framework)\s+([\dA-Za-z.]+)", first_line)
+        key = m.group(1).rstrip(":") if m else first_line
+        sections[key] = part
+    return sections
+
+
+PHOTO_MAP = load_photo_dict("photos.txt")
+
+
+# ==========================================
+# 4. PYTHON TOOLS (CALCULATOR, CAPTURE, ARCHIVE & PHOTO LOOKUP)
 # ==========================================
 def calculate_lift_metrics(
     weight: float,
@@ -182,12 +230,43 @@ def save_interview_story(
         return {"status": "error", "message": str(e)}
 
 
-# ==========================================
-# 4. HELPER FUNCTIONS & ARCHIVE LOADING
-# ==========================================
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+def lookup_archive_entry(query: str) -> dict:
+    """Fetches the full text of a specific Story or Framework from Jim's Master Archive.
+
+    Call this tool whenever a visitor asks about a specific story, person, event,
+    or framework listed in the Catalog Index (e.g., query="1.6", query="7.F2", or query="Kitty Clover").
+    """
+    sections = parse_archive_sections()
+    q = query.strip().lower()
+
+    # Exact ID match first (e.g., "1.6", "8.16", "7.F2")
+    for key, body in sections.items():
+        if key.lower() == q:
+            return {"found": True, "id": key, "content": body}
+
+    # Keyword / title search fallback (returns up to 2 best matches to keep tokens low)
+    matches = []
+    for key, body in sections.items():
+        if q in body.lower():
+            matches.append({"id": key, "content": body[:3500]})
+            if len(matches) >= 2:
+                break
+
+    if matches:
+        return {"found": True, "matches": matches}
+    return {"found": False, "message": f"No archive entry matched '{query}'."}
 
 
+def lookup_photo_titles(keyword: str) -> dict:
+    """Searches the photo directory by keyword and returns exact matching photo titles."""
+    kw = keyword.strip().lower()
+    matches = [title for title in PHOTO_MAP.keys() if kw in title.lower()]
+    return {"count": len(matches), "titles": matches[:25]}
+
+
+# ==========================================
+# 5. HELPER FUNCTIONS (SPEECH, PHOTOS, AVATAR)
+# ==========================================
 def clean_for_speech(text: str) -> str:
     # Remove [View Photo: ...] links (with or without URL) so TTS never reads them aloud
     clean = re.sub(r"\[View Photo:[^\]]*\](?:\([^\)]+\))?", "", text)
@@ -203,7 +282,7 @@ def clean_for_speech(text: str) -> str:
     return clean.strip()
 
 
-@st.cache_data(ttl=300)
+@st.cache_data(ttl=3600)
 def fetch_photo_bytes(url: str) -> Optional[bytes]:
     """Fetches and caches image bytes server-side to avoid browser Referer 503 blocks."""
     try:
@@ -220,21 +299,26 @@ def fetch_photo_bytes(url: str) -> Optional[bytes]:
 
 
 def render_inline_photos(text: str) -> None:
-    """Finds [View Photo: Title](url) links and displays them inline in the chat bubble."""
-    matches = re.findall(r"\[View Photo:\s*([^\]]+)\]\((https?://[^\)]+)\)", text)
-    for caption, url in matches:
+    """Finds [View Photo: Title](url) OR [View Photo: Title] and displays them inline."""
+    # Case 1: Model included full markdown link
+    for caption, url in re.findall(r"\[View Photo:\s*([^\]]+)\]\((https?://[^\)]+)\)", text):
         img_bytes = fetch_photo_bytes(url)
         if img_bytes:
             st.image(img_bytes, caption=caption.strip(), width=260)
 
-
-@st.cache_data
-def load_text_file(filename: str) -> str:
-    filepath = os.path.join(BASE_DIR, filename)
-    if os.path.exists(filepath):
-        with open(filepath, "r", encoding="utf-8") as f:
-            return f.read()
-    return ""
+    # Case 2: Model wrote [View Photo: Title] (resolved locally via PHOTO_MAP)
+    for caption in re.findall(r"\[View Photo:\s*([^\]]+)\](?!\()", text):
+        title = caption.strip()
+        url = PHOTO_MAP.get(title)
+        if not url:
+            for k, v in PHOTO_MAP.items():
+                if k.lower() == title.lower():
+                    url = v
+                    break
+        if url:
+            img_bytes = fetch_photo_bytes(url)
+            if img_bytes:
+                st.image(img_bytes, caption=title, width=260)
 
 
 def generate_elevenlabs_audio(
@@ -408,10 +492,19 @@ def send_audio_to_avatar(pcm_bytes: bytes, turn_id: int) -> None:
     components.html(bridge_script, height=0)
 
 
+# ==========================================
+# 6. BUILD LEAN SYSTEM PROMPT & GEMINI CONFIG
+# ==========================================
 system_instructions_content = load_text_file("system_instructions.txt")
-archive_content = load_text_file("jimmybot_master_archive.txt")
-photos_content = load_text_file("photos.txt")
+archive_full = load_text_file("jimmybot_master_archive.txt")
 visitors_content = load_text_file("visitors.txt")
+
+# Extract compact catalog (everything before the first "### Story " or "### Framework " full-text section)
+split_match = re.search(r"(?m)^###\s+(?:Story|Framework)\s+", archive_full)
+archive_catalog = archive_full[: split_match.start()].strip() if split_match else archive_full[:12000]
+
+# Titles only (removes repeated raw.githubusercontent.com URLs from every prompt)
+photo_titles_list = "\n".join(f"* {title}" for title in PHOTO_MAP.keys())
 
 if not system_instructions_content:
     system_instructions_content = (
@@ -422,14 +515,18 @@ if not system_instructions_content:
 MASTER_SYSTEM_PROMPT = f"""
 {system_instructions_content}
 
+IMPORTANT TOOL RULE:
+- The section below contains your compact Archive Catalog Index. Whenever you need the full narrative details of a Story or Framework, call `lookup_archive_entry(query)` using its ID (e.g., "1.6", "7.F2") or a keyword.
+- When showing photos to the visitor, output ONLY `[View Photo: Exact Title]` (do NOT output raw GitHub URLs; the app attaches the URLs automatically).
+
 === VISITOR DIRECTORY (KNOWN FRIENDS & ACQUAINTANCES) ===
 {visitors_content}
 
-=== PHOTO DIRECTORY ===
-{photos_content}
+=== PHOTO DIRECTORY (TITLES ONLY) ===
+{photo_titles_list}
 
-=== MASTER BIOGRAPHICAL & BUILD ARCHIVE ===
-{archive_content}
+=== MASTER ARCHIVE CATALOG INDEX ===
+{archive_catalog}
 """
 
 GEMINI_CONFIG = types.GenerateContentConfig(
@@ -437,13 +534,15 @@ GEMINI_CONFIG = types.GenerateContentConfig(
     tools=[
         calculate_lift_metrics,
         save_interview_story,
+        lookup_archive_entry,
+        lookup_photo_titles,
         {"google_search": {}},
     ],
     tool_config=types.ToolConfig(include_server_side_tool_invocations=True),
 )
 
 # ==========================================
-# 5. STREAMLIT USER INTERFACE
+# 7. STREAMLIT USER INTERFACE
 # ==========================================
 st.markdown(
     """
@@ -557,7 +656,7 @@ if output_mode == "🧑 Avatar":
                                 )
                                 try:
                                     transition_resp = client.models.generate_content(
-                                        model="gemini-3.8-flash",
+                                        model="gemini-2.5-flash-lite",
                                         contents=(
                                             "You are Jim Evans. The visitor just turned on your live video avatar "
                                             "in the middle of an ongoing conversation. Say ONE brief, warm, natural "
@@ -584,8 +683,6 @@ if output_mode == "🧑 Avatar":
                                 output_format="pcm_16000",
                             )
 
-                            # Sync the avatar's spoken wake-up line into both the chat display
-                            # and Gemini's conversation history so Jim remembers what he just said.
                             if len(st.session_state.messages) > 1:
                                 st.session_state.messages.append(
                                     {"role": "assistant", "content": greeting_to_speak}
@@ -605,7 +702,6 @@ if output_mode == "🧑 Avatar":
                         st.error(f"Could not start avatar: {exc}")
 
             if st.session_state.simli_token:
-                # Always call with identical args across reruns so Streamlit preserves the iframe
                 render_pinned_avatar(
                     st.session_state.simli_token,
                     st.session_state.simli_welcome_pcm,
@@ -661,10 +757,15 @@ if mic_audio is not None:
         audio_part = types.Part.from_bytes(
             data=raw_mic_bytes,
             mime_type=mic_audio.type or "audio/wav",
-         )
+        )
 
 if not has_new_voice and send_pressed and typed_val.strip():
     user_display_text = typed_val.strip()
+
+# --- SOFT TURN CAP GUARD ---
+if user_display_text and len(st.session_state.messages) >= MAX_TURNS_PER_SESSION * 2:
+    st.warning("This visit has reached the session limit. Refresh the page to start a fresh chat with Jim!")
+    st.stop()
 
 # --- PROCESS & RESPOND ---
 if user_display_text:
@@ -717,11 +818,10 @@ if user_display_text:
 
     st.session_state.messages.append({"role": "assistant", "content": bot_text})
 
-    # Reset the mic widget cleanly before playing the queued audio
     if has_new_voice:
         st.rerun()
 
-# --- PLAY ANY QUEUED AUDIO (RUNS AFTER ANY MIC RERUN SO NOTHING CUTS IT OFF) ---
+# --- PLAY ANY QUEUED AUDIO ---
 if st.session_state.pending_voice_mp3 is not None:
     mp3_to_play = st.session_state.pending_voice_mp3
     st.session_state.pending_voice_mp3 = None
