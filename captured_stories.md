@@ -149,3 +149,15 @@ Michael shared that his son Ryan is currently having a tough time getting enough
 
 ---
 
+## December 2026 Updates: Hand Surgery, Scooter Maintenance, Jacob & Leslie, and Ryan's CDL Plans — Shared by Michael Posey (Nephew)
+- **Captured:** 2026-12-19 11:19 AM CST
+- **Era / Context:** December 2026
+
+Michael shared four updates in December 2026:
+1. Hand Surgery: Scheduled for pulley release surgery on his thumb and two fingers on Friday, December 18, 2026; preserving function in his good right hand is vital given left-side paralysis.
+2. Scooter Maintenance: Replaced bushings, steering tie rod end, cleaned the electric motor, and installed new brushes on Uncle Carl's Pride mobility scooter, which he still drives daily with deep gratitude.
+3. Jacob & Leslie: Both working happily in OKC; Jacob is applying to work on aircraft at Tinker AFB alongside his father-in-law. They had a great Thanksgiving visit with Michael and Brandi in South Dakota.
+4. Ryan: Struggling for work hours in OKC; Michael and Jacob are helping him get his Class A CDL permit in January/February to drive trucks.
+
+---
+
