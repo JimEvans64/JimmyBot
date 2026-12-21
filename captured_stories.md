@@ -161,3 +161,11 @@ Michael shared four updates in December 2026:
 
 ---
 
+## Michael's 52nd Birthday, Hand Surgery Recovery, and Gettysburg Updates — Shared by Michael Posey (Nephew)
+- **Captured:** 2026-12-20 07:37 PM CST
+- **Era / Context:** December 2026
+
+Michael celebrated his 52nd birthday staying in at home in Gettysburg, SD while recovering from hand surgery. Brandi cooked him a waffle breakfast, Steve and Diane baked him a pineapple cake, and they had grilled cheese and tomato soup for dinner to keep things easy for him to feed himself during recovery.
+
+---
+
