@@ -177,3 +177,11 @@ On Christmas Eve morning 2026, Jim reflected on an email exchange with an AI nam
 
 ---
 
+## Posey Family Clarification: Sharyl's Son Mike and Grandsons Justin, Dylan, and Preston — Shared by Unidentified Posey Family Member / Visitor
+- **Captured:** 2026-12-24 07:42 PM CST
+- **Era / Context:** Present / Posey Family Lineage
+
+Visitor corrected family tree details regarding Terri's sister Sharyl Posey: Sharyl has a son named Mike. Mike has a son named Justin and twin sons named Dylan and Preston (clarifying the family photo reference 'Preston Dillon Shari' where Dylan and Preston are Mike's twins / Sharyl's grandsons).
+
+---
+
