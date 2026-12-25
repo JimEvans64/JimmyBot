@@ -201,3 +201,11 @@ Mike shared an update on Christmas Eve 2026: he drives semi-trucks for a living 
 
 ---
 
+## Mike's Semi-Truck Lighting Build: Watermelons, Underglow, and Custom Circuits — Shared by Mike (Sharyl Posey's son, Jim & Terri's nephew)
+- **Captured:** 2026-12-24 07:52 PM CST
+- **Era / Context:** 2026 / Present
+
+Mike shared detailed specs on his semi-truck custom LED lighting rig: he runs dual-color amber and blue Legendary Extreme glass watermelon lights (preferring their real glass over Partsam) mounted across both air breathers, mirrors, behind the front bumper, on the tail light board, across the back of the sleeper, inside the cab, and down the frame rails for road/chassis underglow.
+
+---
+
