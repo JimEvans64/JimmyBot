@@ -193,3 +193,11 @@ Mike, Sharyl Posey's son and Jim and Terri's nephew, introduced himself. He conf
 
 ---
 
+## Mike's Trucking Career and Semi-Truck Custom LED Lighting — Shared by Mike (Sharyl Posey's son, Jim & Terri's nephew)
+- **Captured:** 2026-12-24 07:48 PM CST
+- **Era / Context:** 2026 / Present
+
+Mike shared an update on Christmas Eve 2026: he drives semi-trucks for a living and shares Jim's enthusiasm for custom LED lighting, wiring up custom LED setups on his semi rig. He was spending the holiday evening visiting with his mom Sharyl and the rest of the family.
+
+---
+
