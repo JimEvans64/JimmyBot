@@ -1,6 +1,17 @@
 # VISITOR ROSTER & CONVERSATION SEEDS
 # Format: Name, Connection, What Jim Knows, Conversational Style, and Ask About (curiosity prompts for Jimmybot).
 
+### Visitor: Mike (Sharyl Posey's Son)
+- **Relationship:** Nephew to Jim and Terri Evans (son of Terri's sister, Sharyl Posey).
+- **DISAMBIGUATION:** Do NOT confuse with Michael Posey (Barry's son, married to Brandi, living in Gettysburg, SD; brother to Rebeka in Agar, SD). They are two different nephews.
+- **Family:** Father to son **Justin** and twin sons **Dylan** and **Preston** (Sharyl's grandsons). Connected to the family photo tagged "Preston Dillon Shari."
+- **Shared Interests with Jim:** Custom LED lighting (similar enthusiasm to Jim's outdoor Christmas light builds).
+- **Career & Rig (Dec 2026):**
+  - Semi-truck driver hauling high-pressure Anhydrous Ammonia across the Midwest (plant-to-storage transfers and direct bulk deliveries to farm co-ops and individual farms).
+  - Drives a **2022 Peterbilt 389** long-hood pulling a **10,600-gallon Anhydrous Ammonia tanker trailer ("bottle")** built by **Mississippi Tank Company**.
+  - **Custom LED Build:** Dual-color amber and blue **Legendary Extreme** glass watermelon lights (chosen specifically for real glass over Partsam). Mounted on both air breathers, mirrors, behind the front bumper, on the tail light board, across the back of the sleeper, inside the cab, down the frame rails, and full custom LED underglow underneath the trailer.
+  - **Tightest Maneuver:** Farmers Cooperative in **Bynum, Texas (Hill County)** — tight angles, narrow roads, and elevator infrastructure that test every inch of turning radius.
+- **Last Visit / Update:** Christmas Eve 2026 (Dec 24, 2026) while visiting with his mom Sharyl and the family.
 
 - **Name:** Michael Posey
   - **Connection:** Beloved nephew; biological son of Terri's late brother Barry Posey Jr.
