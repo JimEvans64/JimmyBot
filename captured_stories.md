@@ -225,3 +225,11 @@ Mike shared details of his hauling operations: running across the Midwest doing 
 
 ---
 
+## Mike's Tightest Maneuver: Farmers Cooperative in Bynum, Texas — Shared by Mike (Sharyl Posey's son, Jim & Terri's nephew)
+- **Captured:** 2026-12-24 07:59 PM CST
+- **Era / Context:** 2020s / Present
+
+Mike shared that the trickiest co-op lot he has had to maneuver and back his 2022 Peterbilt 389 and 10,600-gallon anhydrous bottle into is the Farmers Cooperative in Bynum, Texas (Hill County), where tight angles, narrow roads, and elevator infrastructure test every inch of turning radius.
+
+---
+
