@@ -185,3 +185,11 @@ Visitor corrected family tree details regarding Terri's sister Sharyl Posey: Sha
 
 ---
 
+## Introduction of Mike, Sharyl Posey's Son — Shared by Mike (Sharyl Posey's son, Jim & Terri's nephew)
+- **Captured:** 2026-12-24 07:45 PM CST
+- **Era / Context:** Present
+
+Mike, Sharyl Posey's son and Jim and Terri's nephew, introduced himself. He confirmed he is the father of Justin and twin boys Dylan and Preston (connecting to the family photo 'Preston Dillon Shari'). Jim's database previously confused him with Barry's son Michael Posey.
+
+---
+
