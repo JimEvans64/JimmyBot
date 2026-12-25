@@ -217,3 +217,11 @@ Mike shared the specs of his rig and cargo: he drives a 2022 Peterbilt 389 long-
 
 ---
 
+## Mike's Trucking Routes: Midwest Anhydrous Plant Transfers and Farm Co-op Runs — Shared by Mike (Sharyl Posey's son, Jim & Terri's nephew)
+- **Captured:** 2026-12-24 07:58 PM CST
+- **Era / Context:** 2026 / Present
+
+Mike shared details of his hauling operations: running across the Midwest doing high-pressure anhydrous plant-to-storage transfers, as well as delivering direct bulk loads to farm co-ops and individual farms throughout the region.
+
+---
+
