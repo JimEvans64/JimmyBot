@@ -209,3 +209,11 @@ Mike shared detailed specs on his semi-truck custom LED lighting rig: he runs du
 
 ---
 
+## Mike's Rig: 2022 Peterbilt 389 with 10,600-Gallon Mississippi Tank Anhydrous Bottle and Full Trailer Underglow — Shared by Mike (Sharyl Posey's son, Jim & Terri's nephew)
+- **Captured:** 2026-12-24 07:55 PM CST
+- **Era / Context:** 2026 / Present
+
+Mike shared the specs of his rig and cargo: he drives a 2022 Peterbilt 389 long-hood pulling a 10,600-gallon Anhydrous Ammonia tanker trailer ('bottle') manufactured by Mississippi Tank Company. In addition to lighting the cab and tractor, he wired custom LEDs all underneath the trailer for complete rig underglow.
+
+---
+
